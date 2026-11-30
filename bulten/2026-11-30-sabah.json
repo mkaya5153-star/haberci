@@ -1,67 +1,107 @@
 {
  "tarih": "2026-11-30",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "Günün öne çıkan başlığı İspanya'da sağ bloğun sekiz yıllık Sánchez dönemini sona erdiren seçim zaferi. Orta Doğu'da Gazze'ye yabancı gücün pilot girişi onaylanırken Hürmüz Boğazı'nda tanker patlamaları ve Husi saldırıları gerilimi sürdürüyor. Yurt içinde İstanbul'daki sel ve asgari ücret görüşmelerinin başlayacağı haberi öne çıkıyor.",
  "one_cikanlar": [
   {
-   "baslik": "İsrailli Eisenkot, Netanyahu ile görüştükten sonra birlik hükümeti seçeneğini küçümsedi",
-   "ozet": "",
+   "baslik": "İspanya'da seçimi sağ blok kazandı, Sánchez dönemi sona erdi",
+   "ozet": "Anadolu Ajansı'na göre erken genel seçimi ana muhalefetteki Halk Partisi (PP) kazandı; PP'nin aşırı sağ Vox ile hükümet kurmaya yetecek meclis çoğunluğunu sağladığı belirtiliyor. Associated Press ve France 24, sekiz yıldır azınlık hükümetleriyle yönetmiş olan Başbakan Pedro Sánchez'in yenilgiyi kabul ettiğini aktardı. Seçimde 1970'lerden bu yana en yüksek katılım kaydedildi (BBC Türkçe).",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5"
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/ispanya-daki-secimi-sag-blok-onde-goturuyor-3931092"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": "Avrupa'daki seçim dalgasında sağa kayışın yeni bir örneği olarak görülüyor; ABD Başkanı Trump da sonucu 'çok güzel bir şey' diye nitelendirdi."
+  },
+  {
+   "baslik": "İsrail'de Netanyahu-Eisenkot görüşmesinden ulusal birlik hükümeti çıkmadı",
+   "ozet": "Geçici Başbakan Netanyahu, hükümet kurmak için bir haftası bulunan Gadi Eisenkot ile görüştü. BBC Türkçe'nin aktardığı İsrail medyası haberlerine göre ciddi görüş ayrılıkları sürüyor; Associated Press görüşmenin anlaşmasız bittiğini bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
     },
     {
      "ad": "DW English",
      "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf"
     },
     {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
-    },
-    {
      "ad": "Euronews",
      "link": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
     },
     {
-     "ad": "Financial Times",
-     "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1"
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cry49jezjy3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/11/30/netanyahu-ile-eisenkotun-hukumet-gorusmelerinden-sonuc-cikmadi"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "İsrail'de yeni hükümetin nasıl kurulacağı Gazze ve bölge politikasını doğrudan etkiliyor."
   },
   {
-   "baslik": "Yemenli Husiler Suudi Arabistan'ın Cidde limanına saldırdıklarını açıkladı",
-   "ozet": "",
+   "baslik": "İsrail, Uluslararası İstikrar Gücü'nün Gazze'ye pilot girişine izin verdi",
+   "ozet": "Anadolu Ajansı'na göre İsrail, ABD'nin baskısı üzerine Uluslararası İstikrar Gücü'nün (ISF) ilk pilot grubunun Gazze'ye girmesine onay verdi. France 24 ve Al Jazeera, gücün Hamas'ın silahsızlandırılması bağlamında konuşlandırılacağını aktardı.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/israil-abd-baskisi-sonucunda-uluslararasi-istikrar-gucunun-gazzeye-girmesine-izin-verme-karari-aldi/4142349"
     },
     {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
     },
     {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-    },
-    {
-     "ad": "DW English",
-     "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf"
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Gazze planının ateşkesten sonraki aşamasında yabancı gücün sahaya inmesi ilk kez gündeme geliyor."
   },
   {
-   "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda bugün 3. petrol tankeri mayına çarparak patladı",
-   "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+   "baslik": "Hürmüz Boğazı'nda bugün üçüncü tanker mayına çarptı",
+   "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Umman'a ait Ganem Adası yakınında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu. Muhafızlar'a göre bu, bugün meydana gelen üçüncü patlama.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -69,75 +109,35 @@
      "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi/4142360"
     },
     {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547"
-    },
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/dunya/son-dakika-hurmuz-bogazi-nda-petrol-tankeri-patladi-3931078"
-    },
-    {
      "ad": "Sözcü",
      "link": "https://www.sozcu.com.tr/hurmuz-bogazi-tanker-patlamasi-p385401"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Küresel petrol sevkiyatının geçtiği boğazdaki güvenlik, enerji fiyatlarını ve deniz taşımacılığını etkiliyor."
   },
   {
-   "baslik": "İsviçre katı silah ihracatı kurallarını gevşetmeyi oyladı",
-   "ozet": "Hareket, savaşta olsalar bile 36 Batılı ülkeye silah satışına izin verecek, ancak muhalifler bunun ülkenin tarafsızlığını tehdit ettiği konusunda uyarıyor.",
+   "baslik": "Pakistan, Husi saldırıları sonrası Suudi Arabistan'a asker gönderiyor",
+   "ozet": "Pakistan ordusu, İslamabad'daki 'Mekke Savunma İttifakı' toplantısının ertesinde Suudi Arabistan'a asker gönderdiğini duyurdu (BBC Türkçe). Associated Press, kararın Husi saldırıları sonrasında savunmayı güçlendirmek için alındığını bildirdi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cm9w9dwgyrv0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
     },
     {
      "ad": "DW English",
-     "link": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+     "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf"
     },
     {
-     "ad": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
-    },
-    {
-     "ad": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/11/29/switzerland-votes-to-ease-restrictions-on-weapons-exports_6791347_4.html"
-    },
-    {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5"
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
     }
    ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "İspanya genel seçimleri 2026: canlı sonuçlar",
-   "ozet": "İspanya'da seçmenler, Sosyalist başbakan Pedro Sánchez'in çağrısıyla erken genel seçim için Pazar günü sandık başına gitti. Son tepki ve analiz Pazar günü her iki taraf için de seçimler yapıldı…",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "The Guardian",
-     "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
-    },
-    {
-     "ad": "New York Times",
-     "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
-    },
-    {
-     "ad": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
-    },
-    {
-     "ad": "Politico Europe",
-     "link": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373"
-    }
-   ],
-   "neden_onemli": ""
+   "neden_onemli": "Yemen kaynaklı saldırılar Körfez'in güvenlik düzenini yeni askeri ittifaklara taşıyor."
   }
  ],
  "bolumler": [
@@ -146,43 +146,13 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Sıcaklıklar 6 ila 10 derece birden düşecek: 32 ile sarı kodlu uyarı",
-     "ozet": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
+     "baslik": "İstanbul'da selde mahsur kalan 66 kişi kurtarıldı",
+     "ozet": "Gece saatlerinden itibaren etkili olan sağanak Çatalca ilçesinde sele yol açtı. Bazı bölgelerde mahsur kalan 66 kişi kurtarıldı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CTWRRTDRucDZpb05lbkl1VlJxanBvc19xeGJNQ0FycHNlMzlyd09HSm8xV0dxU2g0LVhoSENJcm1XemZucUdGZk8tYWFKZVo5WlByUF9JVTByMVFyOEFyT2FNWXd0elpOS0VOYmtXYW1mWnM0aVlJ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Mersin'de dev uyuşturucu operasyonu: 2,1 milyar TL'lik kokaine el konuldu",
-     "ozet": "İçişleri Bakanı Mustafa Çiftçi, Mersin'de gerçekleştirilen son operasyonda 136 kilogram kokainin daha yakalandığını duyurdu. Eylül ayındaki 350 kilogramlık operasyonla birlikte uluslararası…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/gundem/mersinde-dev-uyusturucu-operasyonu-21-milyar-tllik-kokaine-el-konuldu-964794.html"
-      },
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/brezilyadan-gelen-gemide-dev-uyusturucu-operasyonu-136-kilogram-kokain-ele-gecirildi-43395108"
-      }
-     ]
-    },
-    {
-     "baslik": "Çatalca'da sel felaketi: Araçlar suya gömüldü, çok sayıda kişi botlarla kurtarıldı",
-     "ozet": "İstanbul Çatalca'da etkili olan sel nedeniyle bölgede bulunan dere taştı. Karamandere'de bulunan Karatepe Çıkmazı sokak ve çevresi su altında kaldı. Taşkın nedeniyle dereye yakın bir noktada park…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/turkiye/catalcada-sel-felaketi-araclar-suya-gomuldu-cok-sayida-kisi-botlarla-kurtarildi-964807.html"
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/785847/haber/i%CC%87stanbulda-selde-mahsur-kalan-66-ki%C5%9Fi-kurtar%C4%B1ld%C4%B1"
       },
       {
        "ad": "Medyascope",
@@ -191,70 +161,69 @@
      ]
     },
     {
-     "baslik": "Vergi borçları için faiz indirimi",
-     "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar…",
-     "etiket": "teyitli",
+     "baslik": "Meteoroloji 14 il için sarı kod uyarısı verdi",
+     "ozet": "Meteoroloji'nin son tahminlerine göre Marmara ve Karadeniz'in de aralarında bulunduğu 14 ilde sağanak, fırtına ve kar bekleniyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-meteoroloji-den-14-il-icin-sari-kod-saganak-firtina-ve-kar-alarmi-30-kasim-hava-durumu-3931100"
+      }
+     ]
+    },
+    {
+     "baslik": "Asgari ücret görüşmeleri aralıkta başlıyor",
+     "ozet": "TRT Haber'e göre yeni asgari ücreti belirlemek üzere hükümet, işçi ve işveren tarafı aralık ayında görüşmelere başlayacak. BBP Genel Başkanı Mustafa Destici ise 2027 asgari ücretinin 42 bin liranın üzerinde olması gerektiğini söyledi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html"
+       "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html"
       },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdWtHTXN2TjRya1U0WjVtUGh5VmkwVXJFSEpVN1FqcENFUUhzcldiUFJHN2ctWFhycXpNZGNMZmZMMmNBcDVHelhxdkh5UUhiNGw2UTBvMWo2dS0xLTZZa0FvVm8yWFlXa3RmVXJKcHlFRi14T0ZJUVBJX3hoTlg5OFZUd0xnWjR1YjN1Q281SnMxd1lmU091T1RteW5DZnFlejNoSVFkbmNVM1ZTWmpnTlRCTG5zdUN1MWgzU0ZMZEJiQ003cDQ5UGhtZmlvbVJGbTlBbUVSX2ZvYkpVbmZIZTRkY20?oc=5"
-      },
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/maliyeden-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi/4141899"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/maliye-den-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi-3796011"
-      }
-     ]
-    },
-    {
-     "baslik": "İspanya'da merkez sağdaki Halk Partisi seçim zaferini ilan etti",
-     "ozet": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Merkez sağdaki Halk Partisi seçim zaferi ilan etti. Sosyalist Pedro Sanchez'in, Alberto Nunez Feijoo'u arayarak tebrik…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxRkxEc3pGazVtTC0yWEtMQmJiUVhLTHVIVVNtaDMtbFFiZmZiSTk1blhXTDB2LUpuYzlKVnE4N09KTlRBb3NnQ1Q2dVZGWExuNWtCbzhEcnZQRW1lT2fSAWNBVV95cUxNeDRONzhuRmg0TEFHZzJmZDFuTjQ0emd6LTdNRnFoa1pNSGVXQlR1bDN3S1NJVWpUU1VCWWtqYzNqem5GeGJFOG1zR3FmWmdBQUhKZ0hhcUtuSm5YZlFvUWU3SUE?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Pakistan, Mekke İttifakı toplantısı sonrası Suudi Arabistan'a asker gönderdi",
-     "ozet": "Pakistan ordusu, İslamabad'da gerçekleştirilen \"Mekke Savunma İttifakı\" üst düzey toplantısından bir gün sonra, Suudi Arabistan'a asker gönderildiğini duyurdu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cm9w9dwgyrv0o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/11/29/mekke-ittifaki-pakistan-suudi-arabistana-asker-gonderecegini-duyurdu"
-      }
-     ]
-    },
-    {
-     "baslik": "Trendyol Süper Lig'in 13. haftasında Fenerbahçe, Erzurumspor FK'yi 3-0 mağlup etti",
-     "ozet": "Trendyol Süper Lig'in 13. haftasında Fenerbahçe, Chobani Stadı'nda Erzurumspor FK'yi ağırladı. Karşılaşmanın ilk yarısında rakip kalede baskı kurmasına rağmen gol bulamayan sarı-lacivertliler,…",
-     "etiket": "teyitli",
-     "kaynaklar": [
       {
        "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/785850/haber/trendyol-s%C3%BCper-ligin-13-haftas%C4%B1nda-fenerbah%C3%A7e-erzurumspor-fkyi-3-0-ma%C4%9Flup-etti"
+       "link": "https://www.indyturk.com/node/785848/haber/destici-2027-y%C4%B1l%C4%B1-asgari-%C3%BCcreti-42-bin-liran%C4%B1n-%C3%BCzerinde-olmal%C4%B1"
+      }
+     ]
+    },
+    {
+     "baslik": "Sendikalardan Kartal'da ortak eylem",
+     "ozet": "DW Türkçe'ye göre farklı sendikalar ve basın örgütlerinden binlerce kişi İstanbul Kartal'da toplanarak düşük maaşlara, işçi ölümlerine ve fon krizinde ortaya çıkan yolsuzluğa tepki gösterdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Libya, Avrupa Parlamentosu'nun Türkiye-Libya deniz yetki anlaşması kararına tepki gösterdi",
+     "ozet": "Libya Ulusal Birlik Hükümeti Dışişleri Bakanlığı, Avrupa Parlamentosu Genel Kurulu'nun 2019'da imzalanan deniz yetki alanları mutabakatına ilişkin kararına tepki gösterdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/libyadan-avrupa-parlamentosunun-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki/4142256"
       },
       {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/spor/futbol/2026/11/29/son-dakika-fenerbahce-ikinci-yarida-acildi-derbi-haftasinda-erzurumspor-fkyi-maglup-etti"
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/dunya/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-964823.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İspanya seçimi sonrası Trump: 'Sánchez kaybetmeyi hak etti'",
+     "ozet": "Anadolu Ajansı'na göre ABD Başkanı Trump, Sánchez'in seçimi kaybetmesi için 'çok güzel bir şey, o kaybetmeyi hak etti' dedi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/trumptan-ispanyada-sol-iktidarin-secimleri-kaybetmesinin-cok-guzel-bir-sey-oldugu-yorumu/4142413"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/trump-tan-sanchez-e-o-kaybetmeyi-hak-etti-3931103"
       }
      ]
     }
@@ -265,99 +234,54 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Arnavutluk'ta hükümet karşıtı protestoların ikinci gününde şiddet olayları yaşanıyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5"
-      },
-      {
-       "ad": "Politico Europe",
-       "link": "https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      }
-     ]
-    },
-    {
-     "baslik": "İsrail, Uluslararası İstikrar Gücü'nün ilk pilotunun Gazze'ye girmesine izin vereceğini açıkladı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-      }
-     ]
-    },
-    {
-     "baslik": "Enkaz Russell'ın umutlarını yerle bir ederken Antonelli Katar'da kazandı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss"
-      },
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi/4142273"
-      }
-     ]
-    },
-    {
-     "baslik": "Arsenal, VAR dramasının sonunda hayatta kaldı ve Man City ile 2-2 berabere kaldı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBoNWNYWDYwdkhZUVd4a2VRQ3gzd3JsVkFkRU16R2w2clFPS2pLdG02NXFrMGdLUTQySHl2LWVfbjAyZ3RVWWM3RE1oZDF2cUxRZGhtbHpld1pLSU1BQThzbXBhTFJpLTNKRHUyZFlXOVdfYkFDMVhNLWdBMExxNWg1T0NvRnVkNjNha2NaT0toSExOZmRCYktLdk0tcnRO?oc=5"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "İspanya seçimlerinde muhafazakarlar ve aşırı sağ lider Pedro Sánchez ve müttefikleri yarım oy sayıldı",
-     "ozet": "",
+     "baslik": "Kim Jong-un, Şi Cinping'in daveti üzerine Çin'i ziyaret edecek",
+     "ozet": "Kuzey Kore lideri Kim Jong-un'un Çin Devlet Başkanı Şi Cinping'in daveti üzerine Çin'i ziyaret edeceği bildirildi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5"
       },
       {
-       "ad": "Politico Europe",
-       "link": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      },
-      {
-       "ad": "NPR",
-       "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "France 24",
-       "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez"
+       "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
       },
       {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/kuzey-kore-lideri-kim-cini-ziyaret-edecek/4142412"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/kuzey-kore-lideri-kim-cini-ziyaret-edecek-43395603"
       }
      ]
     },
     {
-     "baslik": "Musk'ın SpaceX'i, İran'ın ABD kuvvetlerine karşı Starlink'i kullandığı haberini yalanladı",
-     "ozet": "Washington Post, İran ordusunun ABD kuvvetlerine yönelik saldırıları koordine etmek için Starlink'i kullandığını bildirmişti. Elon Musk ve SpaceX bu raporları reddediyor.",
+     "baslik": "Duterte'nin UCM'deki tarihi yargılaması başladı",
+     "ozet": "BBC'ye göre Filipinler'in eski devlet başkanı Rodrigo Duterte, insanlığa karşı suçlar iddiasıyla Uluslararası Ceza Mahkemesi'nde yargılanıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+      }
+     ]
+    },
+    {
+     "baslik": "SpaceX, İran'ın Starlink'i ABD güçlerine karşı kullandığı haberini yalanladı",
+     "ozet": "Washington Post, İran ordusunun saldırıları koordine etmek için Starlink kullandığını yazmıştı. SpaceX ve Elon Musk iddiayı reddetti; Al Jazeera, şirketin iddiayı 'tamamen yanlış' diye nitelediğini aktardı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -371,17 +295,65 @@
      ]
     },
     {
-     "baslik": "PP ve aşırı sağ Vox'un parlamento çoğunluğunu elde etmesi muhtemel görünüyor",
-     "ozet": "Armen Georgian bize analizini aktarıyor.",
+     "baslik": "İsrail ilk kez bir Filistinli için idam cezası talep edecek",
+     "ozet": "France 24'e göre savcılık, bir İsrail askerini öldüren Filistinli için idam cezası talep etme kararı aldı; Ulusal Güvenlik Bakanı Ben Gvir kararı 'tarihi' olarak nitelendirdi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "France 24",
-       "link": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority"
+       "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian"
       },
       {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s"
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Bangladeş'te Hasina'nın sürgünü bitireceği açıklaması sonrası 2 ölü",
+     "ozet": "Associated Press'e göre eski Başbakan Şeyh Hasina'nın sürgüne son vereceğini açıklamasının ardından Bangladeş'te 2 kişi öldü, çok sayıda kişi yaralandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9SZzJNQnR5UzFfVXN6a1JOUXNHalNFb1Z5YjNadlJTQmFHU2xRN3dINlhQZ3RibnoxbVVId3F5Z1RONnJqNGY2Qk1tanFxNkFWRGlwQnhfeDlVX3o2dlEtMngzVzBPWkh6M2VGakZPTmVoLXpuNlRMVkdJSDNDcDdoUzBKXzFSek9XdU11NnFqSlhab1BqRg?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Tayvan yerel seçimlerini iktidardaki DPP kazandı",
+     "ozet": "Hürriyet'e göre yüksek konut fiyatları ve gelir eşitsizliğinin öne çıktığı yerel seçimlerde iktidardaki Demokratik İlerleme Partisi güçlendi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/tayvanda-yerel-secimleri-cin-karsiti-iktidar-kazandi-43395597"
+      }
+     ]
+    },
+    {
+     "baslik": "Mısır'daki tanker kazasında can kaybı 34'e yükseldi",
+     "ozet": "Kahire'nin batısındaki Giza'da çevre yolunda yakıt tankeri kazası ve ardından çıkan yangında ölenlerin sayısı 34'e çıktı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/misirdaki-tanker-kazasinda-can-kaybi-34e-yukseldi/4142257"
+      }
+     ]
+    },
+    {
+     "baslik": "İsviçre'de savaş malzemesi ihracatını esneten düzenleme halk oylamasında kabul edildi",
+     "ozet": "Anadolu Ajansı'na göre seçmenler Savaş Malzemeleri Yasası'nda esneklik sağlayan girişimi yüzde 54,3 ile kabul etti; Financial Times da oyların yüzde 54'ünden fazlasının kuralların gevşetilmesi yönünde çıktığını bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/isvicrede-savas-malzemeleri-yasasinda-esneklik-saglayan-duzenleme-halk-oylamasinda-kabul-edildi/4142202"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1"
       }
      ]
     }
@@ -392,8 +364,23 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
+     "baslik": "OPEC+ kilit konularda anlaşamadı, yeni hedefler ertelendi",
+     "ozet": "Bloomberg HT'ye göre İran savaşı ve Washington'dan gelen baskılar ittifak içinde bölünmeye yol açtı ve 2027 üretim politikasında uzlaşma sağlanamadı. Dünya Gazetesi, Irak'ın itirazı nedeniyle yeni hedeflerin ertelendiğini bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/opec-kilit-konularda-anlasmaya-varamadi-3796014"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/petrol-toplantisinda-irak-itirazi-opec-yeni-hedefleri-erteledi-haberi-849284"
+      }
+     ]
+    },
+    {
      "baslik": "Rusya akaryakıt ithalatını artırmayı planlıyor",
-     "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
+     "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, iç piyasadaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -407,58 +394,39 @@
      ]
     },
     {
-     "baslik": "TCMB'nin \"Türkiye'de Makroekonomik Görünüm ve Para Politikası\" sunumu paylaşıldı",
-     "ozet": "TCMB Başkanı Fatih Karahan tarafından gerçekleştirilen sunumda, yurt içi yerleşiklerin Türk lirası tercihinin güçlü seyretmeye devam ettiği belirtilerek, TCMB'nin altın rezervlerinin oynak sermaye…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/tcmbnin-turkiyede-makroekonomik-gorunum-ve-para-politikasi-sunumu-paylasildi/4142097"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/tcmb-nin-turkiye-de-makroekonomik-gorunum-ve-para-politikasi-sunumu-paylasildi-3796012"
-      }
-     ]
-    },
-    {
-     "baslik": "TCMB Başkanı Karahan'dan küresel oynaklığa karşı Türk lirası talebine destek vurgusu",
-     "ozet": "TCMB Başkanı Fatih Karahan, \"Rezerv görünümünde bizim için en önemli olan unsur aslında yurt içi yerleşiklerin Türk lirası talebi, özellikle de hane halkının.\" ifadesini kullandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahandan-kuresel-oynakliga-karsi-turk-lirasi-talebine-destek-vurgusu/4141942"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/tcmb-baskani-karahan-dan-turk-lirasi-talebine-destek-vurgusu-3796010"
-      }
-     ]
-    },
-    {
-     "baslik": "İspanya'da ilk verilere göre sağ blok kazanıyor",
-     "ozet": "İspanya'da bugün yapılan erken genel seçimde, bir saat geride olan Kanarya Adaları dışında tüm ülkede oy kullanma işlemi yerel saatle 20.00'de (TSİ 22.00) sona erdi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/ispanya-da-secimlere-yuksek-katilim-3796015"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/dunya/ispanya-secimlerinde-ilk-sonuclar-halk-partisi-onde-sag-blok-cogunluk-esigini-asti-haberi-849286"
-      }
-     ]
-    },
-    {
-     "baslik": "Üniversitenin insansız marketinde kasiyer yok, güvenlik yerli yapay zekaya emanet",
-     "ozet": "Erzurum Teknik Üniversitesi'nde (ETÜ) yerli yazılım ve yapay zeka algoritmalarıyla geliştirilen insansız markette, kullanıcılar karekodla giriş yaparak 7 gün 24 saat kasiyersiz alışveriş yapabiliyor.",
+     "baslik": "Pezeşkiyan: 'Paramız yok'",
+     "ozet": "Dünya Gazetesi'ne göre İran Cumhurbaşkanı Pezeşkiyan 'paramız yok' dedi; Associated Press ise İran para biriminin yeniden rekor düşük seviyeye indiğini bildirdi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/universitenin-insansiz-marketinde-kasiyer-yok-guvenlik-yerli-yapay-zekaya-emanet/4141986"
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/iran-ekonomisinde-alarm-pezeskiandan-paramiz-yok-aciklamasi-haberi-849268"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRXVHNIQ1pIMlJzak1ld3Y1QmR6TTZsR0RBN0RFeC1pZ3gwQUVxYmV4eU5Ham9XNGREb1pvZXl3bEd3NzE4N29GLU9HaXFZQm04dzhZVWx2ZEkxVU9lSG52dkxZMEhFeXhNdzd0QkxZemNiZFdlcTlMSGtHQ0ZfTGlsTFRuaXFrd3FqNzRKRUVHWTBqMWphTUdIT19nTG8?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Japonya'dan aralık ayı için faiz artışı sinyali",
+     "ozet": "Dünya Gazetesi'ne göre Japonya'dan gelen aralık faiz artışı sinyali sonrası yen değer kazandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/finans/haberler/japonyadan-aralik-ayi-icin-faiz-artisi-sinyali-yen-deger-kazandi-haberi-849290"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin sanayisi daralmadan çıkamadı",
+     "ozet": "Dünya Gazetesi'ne göre Çin'de sanayi üretimi daralma bölgesinden çıkamadı ve talep baskısı sürüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomik-veriler/cin-sanayisi-daralmadan-cikamadi-talep-baskisi-suruyor-haberi-849291"
       }
      ]
     }
@@ -469,57 +437,24 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "TUSAŞ'ın milli hava platformları için yaptığı hava çekimleri ödül getirdi",
-     "ozet": "TUSAŞ Medya Ekibi, milli hava araçlarını 20 bin feet irtifada havadan görüntülediği \"Özgürlük Kanatlarımda\" adlı çalışmasıyla 29. Zoom Uluslararası Haber Görüntüleri Yarışması'nda savunma sanayisinde…",
+     "baslik": "NASA, Northrop Grumman CRS-25 ile Uzay İstasyonu'na bilim yükü gönderdi",
+     "ozet": "NASA'ya göre CRS-25 görevinin başarılı fırlatılışının ardından Uluslararası Uzay İstasyonu'na yeni bilimsel deneyler, teknoloji gösterimleri ve mürettebat malzemeleri gönderiliyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tusasin-milli-hava-platformlari-icin-yaptigi-hava-cekimleri-odul-getirdi/4142018"
+       "ad": "NASA",
+       "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
       }
      ]
     },
     {
-     "baslik": "TİKA'dan Kırgızistan'daki Ulusal Robotik ve Mühendislik Festivali'ne destek",
-     "ozet": "Türk İşbirliği ve Koordinasyon Ajansı (TİKA), Kırgızistan Bilim, Yükseköğretim ve İnovasyon Bakanlığınca düzenlenen Ulusal Robotik ve Mühendislik Festivali'ne (İLİMFEST-2026) destek sağladı.",
+     "baslik": "Hindistanlı Astrobase, yeniden kullanılabilir roketler için 75 milyon dolar topladı",
+     "ozet": "TechCrunch'a göre Bengaluru merkezli girişim, Raptor motoruyla aynı yanma çevrimini kullanan bir motorla 2029'da ilk yörünge fırlatışını hedefliyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tikadan-kirgizistandaki-ulusal-robotik-ve-muhendislik-festivaline-destek/4141982"
-      }
-     ]
-    },
-    {
-     "baslik": "NATO'nun bilim insanı havuzuna HAVELSAN'dan 2 uzman seçildi",
-     "ozet": "NATO Bilim ve Teknoloji Organizasyonu (STO), 2026 yılı çalışma gruplarına dahil edilecek uzmanları belirledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/natonun-bilim-insani-havuzuna-havelsandan-2-uzman-secildi/4141979"
-      }
-     ]
-    },
-    {
-     "baslik": "Düşünme ve Dil İlişkisi Nedir? Bir Argümanın Yapısı Nasıl Kurulur?",
-     "ozet": "Düşünme ve dil ilişkisi, insan zihnindeki kavramlar (zihinsel tasarımlar) ile bu kavramları başkalarına aktarmaya yarayan simgesel sistem arasındaki sürekli etkileşimdir.[1][2] Ancak zihinsel…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Evrim Ağacı",
-       "link": "https://evrimagaci.org/dusunme-ve-dil-iliskisi-nedir-bir-argumanin-yapisi-nasil-kurulur-24273"
-      }
-     ]
-    },
-    {
-     "baslik": "Tarihin Doğası Nedir? Tarihçi Kanıt ve Yorumu Nasıl Kullanır?",
-     "ozet": "Tarihin doğası, geçmişte yaşanmış insan olaylarını doğrudan gözlemlemek yerine geride kalan izlerden hareketle anlamaya dayanan dolaylı bir bilgi üretim biçimidir. Geçmiş geri getirilemediği için…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Evrim Ağacı",
-       "link": "https://evrimagaci.org/tarihin-dogasi-nedir-tarihci-kanit-ve-yorumu-nasil-kullanir-24272"
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
       }
      ]
     }
@@ -530,35 +465,13 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Yalnız yemek neden yükselen bir kişisel bakım trendi?",
-     "ozet": "Catherine Smith, tek başına yemek yemenin güçlendirici bulduğunu söylüyor - ama tek kişilik masa ayırtır mıydınız?",
+     "baslik": "Kaynağı belirsiz kanserlerde kan testi (ctDNA) umut veriyor",
+     "ozet": "BBC Health'e göre ctDNA kan testi, kanserin nereden başladığına dair ipuçları verebilecek genetik materyali arıyor; test kaynağı belirsiz hastalıkla gelen hastalarda kullanılıyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Bakan, Galler'in en büyük sağlık kurulunun dağılmayacağını söyledi",
-     "ozet": "Mabon ap Gwynfor, Betsi Cadwaladr sağlık kurulunun başka bir lanetli raporun ardından \"istikrar\"a ihtiyacı olduğunu söyledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Sağlık görevlisi Prens William'la ruh sağlığını konuşuyor",
-     "ozet": "Joe Cartwright, travmayla uğraşan ön saflarda çalışanlar için daha fazla desteğe ihtiyaç olduğunu söylüyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -569,43 +482,46 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Spurs'un 10 kişilik Sunderland'e karşı kazandığı zaferde Maddison başrolde",
-     "ozet": "James Maddison, doğrudan kornerden gelen gol de dahil olmak üzere iki gol attı ve Spurs, Thomas Meunier'in düz kırmızı kartının ardından maçın büyük bölümünde Sunderland'i 10 kişiyle mağlup etti.",
-     "etiket": "teyitli",
+     "baslik": "Fransa, ilk Uluslar Şampiyonası'nı Güney Afrika'yı yenerek kazandı",
+     "ozet": "BBC Sport'a göre Fransa, Twickenham'da Güney Afrika'yı yenerek rugbide ilk kez düzenlenen Uluslar Şampiyonası'nı kazandı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
+       "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Eğlenceli Merseyside derbisinde Everton, Liverpool'u mağlup etti",
-     "ozet": "Everton, Dominik Szoboszlai'nin Liverpool'a erken bir liderlik yapmasının ardından karşılık verdi ve başka bir Merseyside derbisinde hak edilmiş bir puanı almak için Hill Dickinson Stadyumu'nda etkileyici bir gösteri sergiledi...",
-     "etiket": "teyitli",
+     "baslik": "İtalya, Davis Cup'ı üst üste dördüncü kez kazandı",
+     "ozet": "BBC Sport'a göre İtalya, belirleyici çiftler maçında Carlos Alcaraz'ın İspanya'sını yenerek dördüncü kez üst üste Davis Cup şampiyonu oldu.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league"
+       "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Yunanistan, FIBA 2027 Dünya Kupası'na katılamayacak",
-     "ozet": "2027 FIBA Dünya Kupası Avrupa Elemeleri'nde deplasmanda İspanya'ya 83-74 yenilen Yunanistan, turnuvaya katılma şansını matematiksel olarak kaybetti.",
+     "baslik": "A Milli Basketbol Takımı İzlanda'yı 101-83 yendi",
+     "ozet": "FIBA 2027 Dünya Kupası Avrupa Elemeleri 2. Tur J Grubu dördüncü maçında A Milli Erkek Basketbol Takımı konuk ettiği İzlanda'yı 101-83 yendi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/a-milli-erkek-basketbol-takimi-izlandayi-maglup-etti/4142254"
+      }
+     ]
+    },
+    {
+     "baslik": "Formula 1 Katar GP'yi Kimi Antonelli kazandı",
+     "ozet": "Sezonun 22. yarışı Katar Grand Prix'sini Mercedes'in İtalyan pilotu Kimi Antonelli kazandı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/yunanistan-fiba-2027-dunya-kupasina-katilamayacak/4142394"
+       "link": "https://www.aa.com.tr/tr/spor/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi/4142273"
       }
      ]
     }
@@ -614,87 +530,64 @@
   {
    "id": "kultur",
    "ad": "Kültür & Sanat",
-   "haberler": [
-    {
-     "baslik": "TRT ortak yapımı \"Nils ve Uçan Kaz Bulutların Ötesinde\" filminin galası yapıldı",
-     "ozet": "TRT ortak yapımı animasyon sinema filmi \"Nils ve Uçan Kaz Bulutların Ötesinde\"nin galası Biletinial Torun Center Sinemaları'nda gerçekleştirildi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-nils-ve-ucan-kaz-bulutlarin-otesinde-filminin-galasi-yapildi/4142134"
-      }
-     ]
-    },
-    {
-     "baslik": "Genç sanatçılarla ortak projeler Kamuran Akkor'un müziğini kuşaklar arası köprüye dönüştürdü",
-     "ozet": "Sagopa Kajmer ve Doğu Swag ile seslendirdiği eserlerde rap müzikle kendi yorumunu buluşturan ve çalışmaları dinleyicilerden beğeni toplayan Kamuran Akkor, gelecek dönemde de benzer projeler…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/genc-sanatcilarla-ortak-projeler-kamuran-akkorun-muzigini-kusaklar-arasi-kopruye-donusturdu/4142006"
-      }
-     ]
-    }
-   ]
+   "haberler": []
   }
  ],
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43097639",
-   "baslik_en": "Rough fracture zone as a gateway to the 2025 Mw 8.8 Kamchatka earthquake.",
-   "baslik_tr": "2025 Mw 8.8 Kamçatka depremine geçiş kapısı olarak kaba kırılma bölgesi.",
-   "dergi": "Science (New York, N.Y.)",
+   "pmid": "43098155",
+   "baslik_en": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
+   "baslik_tr": "Metastatik hormona duyarlı prostat kanserinde androjen reseptör yolu inhibitörlerinden en çok kimlerin yarar gördüğünün belirlenmesi (STOPCAP)",
+   "dergi": "Lancet (London, England)",
    "yazarlar": [
-    "Luo H",
-    "Tan F",
-    "Ma Z",
+    "Fisher DJ",
+    "Rydzewska LH",
+    "Godolphin PJ",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Rough fault segments typically terminate giant earthquakes but are rarely reported to foster them. However, rupture characteristics of the 2025 moment magnitude (Mw) 8.8 Kamchatka megathrust earthquake are consistent with initiation in a rough zone. Its early rupture was sluggish, lasting ~50 seconds with limited slip but strong, scattered high-frequency radiation. Rupture then propagated southward into a smoother segment, producing >20 meters slip with less intense high-frequency radiation. Using also the rupture characteristics of four Mw 7+ foreshocks and aftershocks, we reveal variably sized seismic patches within the rough zone.",
-   "ozet_tr": "Kaba fay bölümleri tipik olarak dev depremleri sona erdirir ancak nadiren onları güçlendirdiği rapor edilir. Bununla birlikte, 2025 moment büyüklüğü (Mw) 8,8 Kamçatka mega bindirme depreminin kırılma özellikleri, pürüzlü bir bölgedeki başlangıçla tutarlıdır. Erken yırtılması yavaştı, sınırlı kaymayla ~50 saniye sürdü, ancak güçlü, dağınık yüksek frekanslı radyasyonla. Kırılma daha sonra güneye doğru daha yumuşak bir segment halinde yayıldı ve daha az yoğun yüksek frekanslı radyasyonla 20 metreden fazla kayma üretti. Dört adet Mw 7+ öncü ve artçı şokun kopma özelliklerini de kullanarak, pürüzlü bölge içindeki değişken büyüklükteki sismik bölgeleri ortaya çıkarıyoruz.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43097639/",
-   "doi": "https://doi.org/10.1126/science.aef2089"
+   "tur": "Sistematik derleme ve bireysel katılımcı verili meta-analiz",
+   "ozet_en": "This individual participant data meta-analysis pooled seven trial comparisons (7,778 patients) of adding androgen receptor pathway inhibitors to standard care in metastatic hormone-sensitive prostate cancer. Adding these drugs improved overall survival (HR 0.66), about a 13% absolute gain at five years, with no clear variation by disease volume or docetaxel use. For abiraterone, benefit differed by age: about 15% better five-year survival under 75 years but minimal benefit at 75 or older, who also had more non-cancer deaths. Data for receptor inhibitors were limited, so age effects for that class remain uncertain.",
+   "ozet_tr": "Bu bireysel katılımcı verili meta-analiz, metastatik hormona duyarlı prostat kanserinde standart tedaviye androjen reseptör yolu inhibitörü eklenen yedi çalışma karşılaştırmasını (7.778 hasta) birleştirdi. Bu ilaçların eklenmesi genel sağkalımı iyileştirdi (HR 0,66); beş yılda yaklaşık yüzde 13'lük mutlak kazanç görüldü ve hastalık yükü ya da dosetaksel kullanımına göre belirgin fark saptanmadı. Abirateronda yarar yaşa göre değişti: 75 yaş altında beş yıllık sağkalım yaklaşık yüzde 15 artarken 75 yaş ve üzerinde yarar çok azdı ve kanser dışı ölümler arttı. Reseptör inhibitörlerine ilişkin veri sınırlı olduğundan bu grup için yaş etkisi belirsizliğini koruyor.",
+   "neden_onemli": "Prostat kanseri tedavisinde yaş ve eşlik eden hastalıkların ilaç seçiminde önemli olabileceğini gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
+   "doi": "https://doi.org/10.1016/S0140-6736(26)01483-2"
   },
   {
-   "pmid": "43097610",
-   "baslik_en": "Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice.",
-   "baslik_tr": "Nükleozom bozulma mekanizmaları epigenetik kalıtım yolu seçimini şekillendirir.",
-   "dergi": "Science (New York, N.Y.)",
+   "pmid": "43099184",
+   "baslik_en": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission.",
+   "baslik_tr": "Kızamık virüsünün evrimini ve bulaşını yüksek çözünürlükle izlemek için atık su ve klinik genomik sürveyansın birleştirilmesi",
+   "dergi": "Nature medicine",
    "yazarlar": [
-    "Willhoft O",
-    "Cvetkovic MA",
-    "Rosas Bringas FR",
+    "Gwala S",
+    "Levy JI",
+    "Mabasa V",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Maintaining cell identity requires duplicating the genome and epigenome during S phase. As DNA is copied, histones extracted from parental nucleosomes are transferred to nascent strands, which preserves the position of epigenetic marks. How the replisome coordinates these processes is unclear. Using reconstitution with purified yeast proteins, kinetic measurements, structural biology, mass spectrometry and genomics, we examined nucleosome-replisome encounter and histone transfer. Parental nucleosomes can be unwrapped ahead of the fork by the MCM helicase, aided by FACT and Ctf4, or by Tof1. Nucleosomal DNA unwrapping by MCM creates a FACT binding site, helping strip histones off DNA.",
-   "ozet_tr": "Hücre kimliğinin korunması, S fazı sırasında genomun ve epigenomun kopyalanmasını gerektirir. DNA kopyalanırken ebeveyn nükleozomlarından ekstrakte edilen histonlar, epigenetik işaretlerin konumunu koruyan yeni oluşan şeritlere aktarılır. Replisome'un bu süreçleri nasıl koordine ettiği belirsizdir. Saflaştırılmış maya proteinleri, kinetik ölçümler, yapısal biyoloji, kütle spektrometresi ve genomik ile sulandırmayı kullanarak nükleozom-replizom karşılaşmasını ve histon transferini inceledik. Ebeveyn nükleozomları, FACT ve Ctf4 veya Tof1'in yardımıyla MCM helikaz tarafından çatalın önünde açılabilir. MCM tarafından açılan nükleozomal DNA, bir FACT bağlanma bölgesi oluşturarak histonların DNA'dan ayrılmasına yardımcı olur.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43097610/",
-   "doi": "https://doi.org/10.1126/science.aek0813"
+   "tur": "Gözlemsel çalışma (atık su ve klinik genomik sürveyans)",
+   "ozet_en": "Researchers developed a workflow to concentrate measles virus from wastewater and sequence whole genomes, and applied it to 4,502 samples from all nine provinces of South Africa during the 2024-2025 outbreak. Wastewater genotype prevalence tracked clinical estimates. Combining wastewater and clinical sequences revealed geographically structured transmission and previously undetected spread between provinces, and whole-genome sequencing recovered links missed by the standard N450 approach. The authors present it as a cost-effective, scalable surveillance method.",
+   "ozet_tr": "Araştırmacılar, atık sudan kızamık virüsünü yoğunlaştırıp tüm genomunu dizileyen bir yöntem geliştirdi ve 2024-2025 salgını sırasında Güney Afrika'nın dokuz ilinden toplanan 4.502 örneğe uyguladı. Atık sudaki genotip yaygınlığı klinik tahminlerle uyumlu çıktı. Atık su ve klinik dizilerin birlikte analizi, coğrafi olarak yapılanmış bulaşı ve daha önce fark edilmeyen iller arası yayılımı ortaya koydu; tüm genom dizileme standart N450 yönteminin kaçırdığı bağlantıları yakaladı. Yazarlar yöntemi uygun maliyetli ve ölçeklenebilir bir sürveyans yaklaşımı olarak sunuyor.",
+   "neden_onemli": "Kızamık salgınlarının atık suyla daha erken ve geniş izlenebilmesi, aşılama kampanyalarının daha doğru hedeflenmesine yardımcı olabilir.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43099184/",
+   "doi": "https://doi.org/10.1038/s41591-026-04754-3"
   },
   {
-   "pmid": "43086429",
-   "baslik_en": "An extremophile transgene improves drought resistance and yield in cereals.",
-   "baslik_tr": "Ekstremofil bir transgen, tahıllarda kuraklığa dayanıklılığı ve verimi artırır.",
-   "dergi": "Nature",
+   "pmid": "43097633",
+   "baslik_en": "Abrupt surface water decline during 2023-2024 record warming.",
+   "baslik_tr": "2023-2024 rekor ısınması sırasında yüzey sularında ani düşüş",
+   "dergi": "Science (New York, N.Y.)",
    "yazarlar": [
-    "Du L",
-    "Li F",
-    "Qian X",
+    "Zhang Y",
+    "Wang X",
+    "Xia J",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Drought is a major environmental constraint limiting global crop production1,2. On average, crop productivity typically declines by 30-40% in moderate-drought years, whereas extreme droughts trigger far greater reductions3,4. As droughts become longer and more intense due to climate change, adverse effects on crop productivity are expected to escalate5. Breaking the trade-offs between stress resistance and yield is key to advancing crop genetic improvement as climate change sets in and the world population grows, but this is challenging for drought stress6.",
-   "ozet_tr": "Kuraklık, küresel mahsul üretimini sınırlayan önemli bir çevresel kısıtlamadır1,2. Ortalama olarak, orta dereceli kuraklık yıllarında mahsul verimliliği tipik olarak %30-40 oranında azalırken, aşırı kuraklıklar çok daha büyük azalmaları tetiklemektedir3,4. İklim değişikliği nedeniyle kuraklıklar uzadıkça ve yoğunlaştıkça, mahsul verimliliği üzerindeki olumsuz etkilerin de artması bekleniyor5. İklim değişikliği ortaya çıktıkça ve dünya nüfusu arttıkça, strese dayanıklılık ile verim arasındaki dengeyi bozmak, mahsulün genetik gelişimini ilerletmenin anahtarıdır, ancak bu, kuraklık stresi açısından zorlayıcıdır6.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43086429/",
-   "doi": "https://doi.org/10.1038/s41586-026-11151-w"
+   "tur": "Gözlemsel çalışma (küresel hidroloji analizi)",
+   "ozet_en": "Using streamflow data from 150 major basins and satellite data for over 1.2 million water bodies, the study found a synchronized global decline in streamflow and surface water storage during the 2023-2024 record-warm period, the largest since 1991. South America accounted for about 70% of the global streamflow decline. The authors attribute it to concurrent El Nino and tropical North Atlantic warming that amplified drought, and say even humid regions can lose water abruptly under extreme warming.",
+   "ozet_tr": "Çalışma, 150 büyük havzadan akış verileri ve 1,2 milyondan fazla su kütlesine ait uydu verileriyle, 2023-2024 rekor sıcaklık döneminde akarsu akışı ve yüzey suyu depolamasında 1991'den bu yana en büyük, eşzamanlı küresel düşüşü saptadı. Küresel akış düşüşünün yaklaşık yüzde 70'i Güney Amerika'dan kaynaklandı. Yazarlar bunu aynı anda görülen El Niño ve tropikal Kuzey Atlantik ısınmasının kuraklığı güçlendirmesine bağlıyor; aşırı ısınmanın nemli bölgelerde bile ani su kaybına yol açabileceğini belirtiyor.",
+   "neden_onemli": "Aşırı sıcaklık dönemlerinin su kaynaklarını beklenenden hızlı azaltabilmesi, su güvenliği planlaması için önem taşıyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43097633/",
+   "doi": "https://doi.org/10.1126/science.aei2575"
   }
  ]
 }
