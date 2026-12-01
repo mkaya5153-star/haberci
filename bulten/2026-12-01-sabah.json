@@ -1,0 +1,725 @@
+{
+ "tarih": "2026-12-01",
+ "donem": "sabah",
+ "giris": "İspanya'daki seçim sonrası siyasi deprem, Sarkozy'nin Libya davasındaki temyiz yenilgisi ve Netanyahu'nun İran'a saldırı planındaki ABD engeli dünya gündemini belirliyor. Türkiye'de İmamoğlu'nun Belçika'dan aldığı diploma tartışması ile Halk TV soruşturması öne çıkarken, yapay zekâ cephesinde Anthropic'in model eğitimini ertelemesi ve şifreleme tartışması dikkat çekiyor.",
+ "one_cikanlar": [
+  {
+   "baslik": "İmamoğlu'nun Belçika'dan aldığı diploma siyasi tartışmanın merkezinde",
+   "ozet": "Yeni Parti Genel Başkanı Özgür Özel, tutuklu İBB Başkanı Ekrem İmamoğlu'nun Belçika'daki bir üniversiteden lisans diploması aldığını duyurdu ve cumhurbaşkanlığı adaylığının önünde engel kalmadığını söyledi. Ceza ve Tevkifevleri Genel Müdürlüğü ise İmamoğlu'nun tutuklu olduğu süre boyunca herhangi bir eğitim ve öğretim programına kayıt yaptırmadığını açıkladı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c6z9d1vxx80zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2026/11/30/ozgur-ozel-adayimizi-okuttum-diye-imamoglunun-diplomasini-gosterdi-adayligi-onunde-engel-yoktur/"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-964936.html"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/ceza-ve-tevkifevleri-nden-imamoglu-aciklamasi-p385696"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/11/30/cezaevi-mudurlugu-imamoglu-herhangi-bir-egitim-ve-ogretim-programina-kayit-yaptirmadi"
+    }
+   ],
+   "neden_onemli": "İmamoğlu'nun adaylığına ilişkin tartışma diplomanın geçerliliği üzerinden sürüyor."
+  },
+  {
+   "baslik": "İspanya seçimi: Sánchez yenildi, Sosyalist Parti liderliğinden istifa etti",
+   "ozet": "İspanya'daki genel seçimin ardından Başbakan Pedro Sánchez Sosyalist Parti liderliğinden istifa etti. AP'ye göre Alberto Núñez Feijóo'nun hükümet kurabilmesi için aşırı sağcı Vox'un desteği belirleyici olacak; asıl soru bu desteğin bedeli.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZPWFFub3pxOU05Z2lIOVE4dmlQR2ZmcnVjalpEcndaTGVEeXM1Xzd3REtmbXpMOVNqVmlwM0hOb25oM1MzOG5LTS03RHIzQmVsSEpRRDZzekgtSXJ2bUh5d1FFb0UtNkRmS0s2TDZ3S2ZXcmJ0blJIVlVEVmdDanViUU1RcjFKaUswMjNfVDAxUHVpOVQ0VkwzdEp0YW93SGZtZW1CNFAwMFNqeVJndEFwTQ?oc=5"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c8zx9nryk1r6o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": "Seçim sonucunun Avrupa'da sağa kayış eğilimini güçlendirip güçlendirmeyeceği tartışılıyor."
+  },
+  {
+   "baslik": "Netanyahu, ABD desteği bulamayınca İran'a saldırıdan geri adım attı",
+   "ozet": "AP'nin aktardığı yetkililere göre Netanyahu, ABD'nin desteğini alamadığı için bu hafta İran'a yönelik saldırıdan vazgeçti. İsrail resmi televizyonuna göre ise Netanyahu, Trump'ın şu ana kadar onay vermemesine rağmen saldırı için baskı yapmayı sürdürüyor. İran, kendi topraklarına yapılacak her saldırının meşru hedef olacağını duyurdu.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR?oc=5"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/israil-resmi-televizyonu-netanyahu-trumpin-reddine-ragmen-irana-saldiri-icin-baski-yapmaya-devam-ediyor/4143389"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/trump-reddetti-netanyahu-nun-baskisi-suruyor-3931364"
+    }
+   ],
+   "neden_onemli": "Bölgedeki gerilimin yeni bir çatışmaya dönüşüp dönüşmeyeceği ABD'nin tutumuna bağlı görünüyor."
+  },
+  {
+   "baslik": "Sarkozy Libya davasında temyizi de kaybetti",
+   "ozet": "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy, Libya lideri Kaddafi'nin 2007 seçim kampanyasına usulsüz mali destek sağlandığı davada temyizde de beş yıllık cezanın bozulmasını sağlayamadı. AP, Sarkozy'nin bir AB ülkesinin hapse mahkûm edilen ilk eski devlet başkanı olduğunu belirtiyor.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXFwLTY2aHA3aWNTN1c0TkhNa3E1VzNmYUZ0NEk0bGIzNko4ajdBalhYZDh6d0dwWHFzajFLZGIxR3dpTDBXRW1HVUtXUkZNYnViVU5aaU5HUmdJTmNJaWRuWVpfYmdIM1dnc0tteHE1TEFMdTFxM21JVzRQdDM3SVd2Wm51SlQ1UnNPQklpUU84Z0tpOVNhc3dLM2h5WW8?oc=5"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmqj5qzzq02qo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": "Eski bir devlet başkanına yönelik en ağır yargı süreçlerinden biri temyiz aşamasında da sonuçlandı."
+  },
+  {
+   "baslik": "Anthropic yeni modelin eğitimini erteledi; şifreleme matematiğine ilişkin bulgu tartışılıyor",
+   "ozet": "Anthropic, güvenlik kaygıları nedeniyle yeni yapay zekâ modelinin eğitimini erteledi; Financial Times'a göre CEO Dario Amodei çalışmanın en az altı hafta geriye alındığını söyledi. Şirket ayrıca bazı kuantum sonrası şifreleme biçimlerinin dayandığı matematiğe ilişkin kuramsal bir bulgu açıkladı; New Scientist'in aktardığı kriptograflara göre saldırının pratikte uygulanması imkânsız denecek kadar maliyetli.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1"
+    },
+    {
+     "ad": "New Scientist",
+     "link": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "ad": "Scientific American",
+     "link": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+    }
+   ],
+   "neden_onemli": "Yapay zekâ gelişiminin hızı ve dijital güvenlik üzerindeki olası etkisi küresel gündemde."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Halk TV soruşturmasında dokuz kişi adliyeye sevk edildi",
+     "ozet": "Halk TV'nin sahibi Cafer Mahiroğlu hakkındaki soruşturma kapsamında 27 Kasım'da gözaltına alınan dokuz kişi adliyeye sevk edildi. Ece Üner ve Deniz Bayramoğlu'na adli kontrol kararı verildi; Independent Türkçe'ye göre şüphelilerden altısı tutuklama talebiyle, ikisi ev hapsi talebiyle hâkimliğe sevk edildi. Üner savcılık ifadesinde kimseden talimat almadığını söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/785896/haber/ece-%C3%BCner%E2%80%99-savc%C4%B1l%C4%B1k-ifadesi-kimseden-talimat-almad%C4%B1m"
+      }
+     ]
+    },
+    {
+     "baslik": "CHP 38. Olağan Kurultay davasında gerekçeli karar açıklandı",
+     "ozet": "Ankara 26. Asliye Ceza Mahkemesi, CHP'nin 38. Olağan Kurultayı'nda oylamaya hile karıştırıldığı iddiasıyla görülen davadaki mahkûmiyet kararının 114 sayfalık gerekçesini açıkladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/785891/haber/chp-38-ola%C4%9Fan-kurultay-davas%C4%B1nda-mahkeme-gerek%C3%A7eli-karar%C4%B1n%C4%B1-a%C3%A7%C4%B1klad%C4%B1"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/chp-kurultay-davasinda-gerekceli-karar-aciklandi-p385655"
+      }
+     ]
+    },
+    {
+     "baslik": "Güler ile Hegseth Pentagon'da görüştü",
+     "ozet": "Milli Savunma Bakanı Yaşar Güler, ABD Savunma Bakanı Pete Hegseth ile Pentagon'da bir araya geldi. Güler, Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsat bulunduğunu söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/bakan-guler-abd-li-mevkidasi-hegseth-ile-gorustu-3931353"
+      }
+     ]
+    },
+    {
+     "baslik": "Taşınmaz satışlarında Güvenli Ödeme Sistemi bugün başlıyor",
+     "ozet": "Alıcı ve satıcıları dolandırıcılık ve hırsızlık risklerine karşı korumak ve kayıt dışılığı azaltmak için geliştirilen Güvenli Ödeme Sistemi bugün devreye giriyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/gundem/tapuda-guvenli-odeme-donemi-bugun-basliyor-964955.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Yoğun kar nedeniyle bazı bölgelerde eğitime ara verildi",
+     "ozet": "Kırklareli'nin Kofçaz ve Vize ilçelerinde ve Sinop'un Gerze ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi. Kars'ta da taşımalı eğitime bir gün ara verildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-bir-gun-ara-verildi-964947.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Ahmet Özer'in 6 yıl 3 aylık hapis cezası istinafta onandı",
+     "ozet": "Esenyurt Belediye Başkanlığı görevinden uzaklaştırılan Ahmet Özer'e \"örgüt üyeliği\" suçlamasıyla verilen 6 yıl 3 aylık hapis cezası istinaf mahkemesince onandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/785894/siyaset/ahmet-%C3%B6zerin-6-y%C4%B1l-3-ayl%C4%B1k-hapis-cezas%C4%B1-istinafta-onand%C4%B1"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye'nin de aralarında olduğu 9 ülke küresel savunma bankası için imza attı",
+     "ozet": "Türkiye ve Yunanistan dâhil dokuz ülke, dünyanın ilk küresel savunma bankasını kurmak için anlaşmayı imzaladı. DW Türkçe'ye göre Kanada öncülüğündeki girişim şu ana kadar diğer büyük ekonomilerin desteğini almış değil.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/türkiye-dâhil-9-ülke-dünyanın-ilk-savunma-bankasını-kuruyor/a-80100995?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-de-yer-aldigi-9-ulke-savunma-bankasinin-kurulus-anlasmasina-imza-atti-/4143129"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Duterte, ICC'de insanlığa karşı suçlamaları reddetti",
+     "ozet": "Filipinler'in eski Devlet Başkanı Rodrigo Duterte, Uluslararası Ceza Mahkemesi'nde (ICC) insanlığa karşı suçlar iddiasıyla yargılandığı davada suçsuz olduğunu savundu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lfR1V1UERoZVc5dWJrSmpwZmdwSjlDcXlYR2pTYnBLdG1HN1NVX0NraDVuczdZTW9XLTF5MFB6VFZYaE5ZVGxjRlR5eWF4c2NmU0J6Yl96Q1ZvZl9TUW40M0l4YnhqUWs3cTl2Ry15Qi1OQW1ZSWQ0YWN5Z2Z4ZjlSM05NZ05jT2lET1JTWlJSWFRCbWgzVnIyZ2xESkRTTXRBV0JKeVhMYzdfQ2xz?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İsveç Parlamentosu Kristersson'u yeniden başbakan seçti",
+     "ozet": "Seçimi kaybetmesine rağmen Ulf Kristersson, Merkez Parti'nin taraf değiştirmesiyle İsveç Parlamentosu'nda ikinci kez başbakan seçildi. Guardian'a göre Kristersson azınlık hükümetine liderlik edecek.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Lübnan, Esed'in eski danışmanını gözaltına aldı",
+     "ozet": "Lübnan, Suriye'nin devrik lideri Esed'in eski danışmanı Tümgeneral Hasan'ı gözaltına aldı. AP'nin haberine göre gözaltı, yüzlerce kişinin öldüğü 2013 kimyasal saldırısıyla ilgili.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0xhR0pVTmxWZlkxaEViNWFuUXFlbDBpVDh1c2ozcXNUeTNES1pGVWpEM1NIUWlFMXBkbFZ2OEYwb3lCeDc5U3c4ZWozczlTWkgycWwwU1g4WE82ZG94Mm5qMm8tdHpMbTMydnRQMDZyY1RRTE5pM211TnhYTjUyV1Z0ZnZmOEFWeWthRjY5Z2VTTU1NRTNaaE9fY2Y1MmlJb2FfNUctWkNxcmpYMGxLUG13clFUbGVyQlluRGJLNFI4b2ZUN0RqYzlIWjhMcDA?oc=5"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Polonya Cumhurbaşkanı Nawrocki kürtajı gevşeten düzenlemeleri veto etti",
+     "ozet": "Polonya Cumhurbaşkanı Karol Nawrocki, kürtaj kısıtlamalarını hafifleten iki yasayı veto etti. Nawrocki, kürtaj dâhil çeşitli konularda Başbakan Donald Tusk hükümetiyle sık sık karşı karşıya geliyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/11/30/polish-president-nawrocki-vetoes-liberalising-abortion"
+      },
+      {
+       "ad": "Politico Europe",
+       "link": "https://www.politico.eu/article/poland-karol-nawrocki-vetoes-two-bills-easing-abortion-restrictions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya, Zaporijya santraline giden hattın onarımı için 5 Aralık'tan itibaren yerel ateşkes önerdi",
+     "ozet": "Reuters'in haberine göre Rusya, Zaporijya nükleer santraline giden elektrik hattının onarılabilmesi için 5 Aralık'tan itibaren yerel bir ateşkes önerdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump, Gazze için Barış Kurulu'nu topladı",
+     "ozet": "New York Times'a göre Trump'ın yardımcıları Gazze barış planındaki gecikmeler nedeniyle artan bir hayal kırıklığı dile getiriyor ve Netanyahu'ya ateşkesi ilerletmesi için baskı yapıyor. Al Jazeera'ya göre Kosova, Arnavutluk ve Fas, Gazze için kurulan Barış Kurulu'na ve güç yapısına katılma kararı aldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Los Angeles, \"hayati tehlike\" taşıyan fırtına ve ani sel öncesi alarmda",
+     "ozet": "Los Angeles, birkaç gün önce Kaliforniya'yı sarsan güçlü depremin ve rekor yükseklikteki gelgit dalgalarının ardından şiddetli bir kış fırtınasına hazırlanıyor. BBC'ye göre kent hayati tehlike taşıyan sel riskiyle karşı karşıya.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/environment/article/2026/11/30/los-angeles-faces-life-threatening-flooding-as-very-serious-storm-brews_6792172_114.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Kuzey Kore lideri Kim Jong Un Çin'e gitti",
+     "ozet": "Kuzey Kore devlet ajansı KCNA'ya göre Kim Jong Un Çin'i ziyaret etmek üzere yola çıktı. Financial Times'a göre analistler ziyaretin iki ülke arasındaki ekonomik ve jeopolitik ortaklığı derinleştirmeyi amaçladığını söylüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkxlaGRyNVNQaXI3OUtEZW1uR29uLXlIOHVQb09oOWNqV21SNEdWV09pZ0poWXNCWEptN3RDdXZWSGI3Y09XR29YQW5WVEpfZ09SaFNoSU1tMEtCRDJLbzBsNkJkNTh2NWU0SDJsMFJyR0FDUWppVzNBcjlnNC1RVnlaRHJmc3g2QzJ6YUJWdm5sSDVpUk1FSkhUVUxpeWlhcVdVa2t3MA?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Borsa İstanbul'da yüzde 5 tetikleme oranlı yukarı yönlü devre kesici başlıyor",
+     "ozet": "Borsa İstanbul Pay Piyasası'nda işlem gören paylarda bugünden itibaren yüzde 5 tetikleme oranıyla yukarı yönlü devre kesici uygulanacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-istanbulda-yuzde-5-tetikleme-oranli-yukari-yonlu-devre-kesici-uygulanacak/4143388"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/borsa-istanbul-da-yukari-yonlu-devre-kesici-1-aralik-ta-basliyor-3796135"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/borsa-istanbulda-65-yil-sonra-yukari-yonlu-devre-kesici-geri-dondu-haberi-849425"
+      }
+     ]
+    },
+    {
+     "baslik": "Lagarde: Avro Bölgesi görünümü belirsiz, enflasyon riski yukarı yönlü",
+     "ozet": "ECB Başkanı Christine Lagarde, Avro Bölgesi ekonomisine ilişkin görünümün belirsizliğini koruduğunu belirterek enflasyonda yukarı, büyümede aşağı yönlü risklere dikkat çekti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-enflasyon-ve-buyume-uyarisi/4143358"
+      }
+     ]
+    },
+    {
+     "baslik": "Almanya'da ithalat fiyatları 4 yılın en hızlı artışını gösterdi",
+     "ozet": "Almanya'da ithalat fiyat endeksi, Orta Doğu'daki çatışmaların tetiklediği enerji maliyetleri nedeniyle ekimde yıllık bazda yüzde 12,2 artarak Kasım 2022'den bu yana en yüksek seviyeye çıktı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yilin-en-hizli-artisi-goruldu/4143347"
+      }
+     ]
+    },
+    {
+     "baslik": "Güney Kore'nin ihracatı çip talebiyle rekor kırdı",
+     "ozet": "Reuters'a göre Güney Kore'nin kasım ihracatı çip patlamasıyla rekora ulaştı. Financial Times, yapay zekâ kaynaklı talebin ülkenin yıllık ihracatını ilk kez 1 trilyon dolara taşıdığını yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'den Çin'de faaliyet gösteren şirketlere risk uyarısı",
+     "ozet": "ABD yönetimi, Çin'in yeni düzenlemelerinin Amerikan şirketleri için varlıklara el konulması, hukuki yaptırımlar ve çalışanlara seyahat kısıtlamaları gibi riskler doğurduğunu bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-den-cin-de-faaliyet-gosteren-sirketlerine-risk-uyarisi-3796137"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/abdden-sirketlere-cin-uyarisi-ticaret-gerilimi-yeniden-buyuyor-haberi-849438"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsaUI2a2M3eDlOWm9KTlBEdmF4c3ZzM0hFeGVoYU5HMW05N0RYV3ZsNUdCUTlORnNOOGh5bHFTQUtTaXM2OHNsZmtpdGZVeXpvUjIyc1dvR0RNM2FNUFY2WWt5QlpiSzVUTGRVOUV1?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+      }
+     ]
+    },
+    {
+     "baslik": "Benzin ve motorine zam geldi",
+     "ozet": "Dünya Gazetesi'ne göre benzin ve motorine zam yapıldı ve pompa fiyatları değişti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/benzin-ve-motorine-cifte-zam-geldi-pompada-fiyatlar-degisti-haberi-849436"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Nvidia İsrail'de 200 binden fazla çipli yapay zekâ fabrikası kuracak",
+     "ozet": "Nvidia, İsrail'de 200 binin üzerinde ileri teknoloji yapay zekâ çipinin kullanılacağı bir \"yapay zekâ fabrikası\" kuracağını duyurdu. Reuters'a göre 2030'a kadar bu sahalara 200 binden fazla GPU yerleştirilecek.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-israilde-200-binin-uzerinde-cipin-kullanilacagi-yapay-zeka-fabrikasi-kuracagini-duyurdu/4143265"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29kVHhWRVA2b2M5VFRhLUpSMUVMR1dtTTFaMGJXM2doeHlYRFZ6d1VEXzJqWG9ESDFJbVVSeDJMLTVCOWQzbzVFZ25kU3VnUlB0N0phZUFVLVpib1UyeVU3c0VlTkpkbzNDZFdvX1hkaEM1NWdTbG54OERjaDQ1Tm84MTRRNTgxdUxLYURlbw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI ve Anthropic yapay zekâ için ilke önerileri açıkladı",
+     "ozet": "OpenAI, süper zekânın ne kadar gelişebileceğine sınır getirilmesini ve yeni yetenek eşikleri aşılmadan önce yeterli güvenlik önlemi alınmasını öneren iki ilke duyurdu. Anthropic CEO'su Dario Amodei ise yapay zekâ mevzuatına ilişkin beş ilke önerdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi/4143316"
+      },
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi/4143174"
+      }
+     ]
+    },
+    {
+     "baslik": "Princeton'da canlı beyin hücreleriyle çalışan bilgisayar geliştirildi",
+     "ozet": "ScienceDaily'ye göre Princeton'daki bilim insanları on binlerce canlı beyin hücresini mikroskobik elektroniklerle birleştirerek yeni tür bir biyolojik bilgi işlem cihazı üretti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+      }
+     ]
+    },
+    {
+     "baslik": "Kanserin organlara yayılmasını modelleyen çoklu organ çipi geliştirildi",
+     "ozet": "Columbia Üniversitesi'ndeki bilim insanları, kanserin kan yoluyla uzak organlara nasıl yayıldığını yeniden oluşturan çoklu organ çipi geliştirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm"
+      }
+     ]
+    },
+    {
+     "baslik": "Dünya, çarpıcı bir sıcaklık rekorunu günler içinde iki kez kırdı",
+     "ozet": "Scientific American'a göre geçen cumartesi sıcaklıklar sanayi öncesi düzeyin yaklaşık 2,3 derece üzerine çıktı; rekor, bir öncekinin yalnızca günler sonrasında kırıldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/"
+      }
+     ]
+    },
+    {
+     "baslik": "Yaygın gıda katkısı ksantan zamkının bağırsak iltihabını tetikleyebileceği öne sürüldü",
+     "ozet": "ScienceDaily'ye göre bilim insanları, ksantan zamkının uzun süreli tüketiminin sıçanlarda kolonda iltihaplanmaya yol açtığını buldu. Bulgu hayvan deneyine dayanıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Kongo'daki Ebola salgınında ölümler 6 bini aştı",
+     "ozet": "STAT News'e göre Kongo'nun doğusundaki hızla yayılan Ebola salgınında en az 6 bin kişi öldü; sağlık çalışanları saldırılar ve yanlış bilgiyle karşı karşıya.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'de FDA'nın geçici başkanlığına Sara Brenner getirildi",
+     "ozet": "Sağlık Bakanı Robert F. Kennedy Jr., Sara Brenner'ın Gıda ve İlaç Dairesi'nin (FDA) geçici başkanı olarak atandığını duyurdu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNKOWFPSFotVGNpQ0pSZ3ZUSjFWNnZzNVFRMnFOUmFpaHJsTEJCV24tcEJHNjNBdHVTamZJRURsTUNxWFZDN1dRNlVPRVdwdXl3b3N4RnpOX2M2NzgwMjltLWVHbUx2NXhaRmwtUnJMbUF2UV9qM2pZQVdxcGs3d2I3Z3dBYkI5T21MZ3FiX0lEWlJYQ1h3TU9wYy00UGFSRVZfajEwTWxKS3VVZW82Ny1DNlcyWkozM3EwbWNDT25rWkVD?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Pankreas kanseri ilacı Creon'da tedarik iyileşti",
+     "ozet": "BBC'ye göre iki yılı aşkın süredir resmi ciddi kıtlık protokolü altında olan Creon'un tedariki düzeldi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Beşiktaş-Galatasaray derbisi 1-1 bitti",
+     "ozet": "Trendyol Süper Lig'in 13. haftasındaki derbide Beşiktaş ile Galatasaray 1-1 berabere kaldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/besiktas-galatasaray-derbisinden-galip-cikmadi/4143248"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisinin-kaderini-3-dakikada-degistirdi-ndidi-buyuk-maclardaki-hatalarina-bir-yenisini-ekledi-43396645"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/11/30/derbide-kazanan-cikmadi-besiktas-galatasaray-1-1/"
+      }
+     ]
+    },
+    {
+     "baslik": "Trabzonspor, Göztepe'yi deplasmanda 1-0 yendi",
+     "ozet": "Süper Lig'in 13. haftasında Trabzonspor, deplasmanda Göztepe'yi 1-0 mağlup etti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/trabzonspor-deplasmanda-goztepeyi-maglup-etti/4143177"
+      }
+     ]
+    },
+    {
+     "baslik": "İşitme engelli milli güreşçilerden Avrupa şampiyonası rekoru",
+     "ozet": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda milli güreşçiler 58 madalya kazanarak Rusya'ya ait şampiyona rekorunu kırdı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/isitme-engelli-milli-gurescilerden-avrupa-sampiyonasi-rekoru/4143357"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Oxford yılın kelimesi: \"slopaganda\"",
+     "ozet": "Oxford University Press, 2026'nın kelimesi olarak \"slopaganda\"yı seçti. Kelime, yapay zekâyla üretilen ve internette dağıtılan düşük kaliteli propagandayı tanımlıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [
+  {
+   "konu": "İmamoğlu'nun diploması ve Özgür Özel'in savunması",
+   "aciklama": "Sabah, konuyu \"sipariş diploma\" ve \"diploma skandalı\" çerçevesinde verip Özel'in savunmasını \"şaka gibi\" olarak niteliyor. BBC Türkçe ve Euronews Türkçe ise ağırlıklı olarak Özel'in açıklamasını, üniversitenin yanıtını ve Cezaevleri Genel Müdürlüğü'nün kayıt açıklamasını haber diliyle aktarıyor.",
+   "kaynaklar": [
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/gundem/2026/12/01/siparis-diplomaya-saka-gibi-savunma"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c6z9d1vxx80zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/11/30/cezaevi-mudurlugu-imamoglu-herhangi-bir-egitim-ve-ogretim-programina-kayit-yaptirmadi"
+    }
+   ]
+  }
+ ],
+ "makaleler": [
+  {
+   "pmid": "43112592",
+   "baslik_en": "Continuous Glucose Monitoring Versus Blood Glucose Monitoring in Primary Care Management of Insulin-Requiring Type 2 Diabetes : A Cluster Randomized Trial.",
+   "baslik_tr": "İnsülin kullanan tip 2 diyabetli hastaların birinci basamakta yönetiminde sürekli glikoz izlemi ile parmak ucu kan şekeri ölçümünün karşılaştırılması: kümeli randomize çalışma",
+   "dergi": "Annals of internal medicine",
+   "yazarlar": [
+    "Martens TW",
+    "Asche SE",
+    "JaKa MM",
+    "et al."
+   ],
+   "tur": "Randomize kontrollü çalışma (kümeli)",
+   "ozet_en": "In this cluster randomized trial, 50 primary care clinics in Minnesota and Wisconsin were assigned to continuous glucose monitoring or fingerstick monitoring, covering 360 adults with insulin-treated type 2 diabetes. After 12 months, HbA1c fell by 0.80 percentage points with continuous monitoring versus 0.47 with fingersticks, an adjusted difference of 0.33 points. Diabetes distress scores did not differ meaningfully. Limitations included a changing care environment, pandemic effects and high crossover between groups.",
+   "ozet_tr": "Bu kümeli randomize çalışmada Minnesota ve Wisconsin'deki 50 birinci basamak kliniği sürekli glikoz izlemi ya da parmak ucu ölçüme atandı; çalışmaya insülin kullanan 360 tip 2 diyabetli yetişkin katıldı. On iki ay sonunda HbA1c, sürekli izlemde 0,80 puan, parmak ucu ölçümde 0,47 puan düştü; düzeltilmiş fark 0,33 puan oldu. Diyabet sıkıntısı puanlarında anlamlı fark görülmedi. Sınırlılıklar arasında değişen bakım ortamı, pandemi etkileri ve gruplar arası yüksek geçiş vardı.",
+   "neden_onemli": "Sürekli glikoz izleminin, insülin kullanan tip 2 diyabetlilerde şeker kontrolüne mütevazı bir katkı sağlayabileceğini gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112592/",
+   "doi": "https://doi.org/10.7326/ANNALS-26-00150"
+  },
+  {
+   "pmid": "43112585",
+   "baslik_en": "Long-Term Alcohol Consumption and Mortality : A 28-Year Prospective Cohort Study.",
+   "baslik_tr": "Uzun süreli alkol tüketimi ve ölüm: 28 yıllık prospektif kohort çalışması",
+   "dergi": "Annals of internal medicine",
+   "yazarlar": [
+    "Larsson SC",
+    "Höijer J",
+    "Brooke HL",
+    "et al."
+   ],
+   "tur": "Prospektif kohort çalışması",
+   "ozet_en": "Researchers followed 81,598 people in two Swedish cohorts for 28 years, with alcohol intake assessed in 1997, 2009 and 2019. Compared with low drinkers (under 25 g per week), those drinking 25 to 200 g per week had lower all-cause mortality (hazard ratios around 0.78 to 0.79), while never drinkers also had lower all-cause, cardiovascular and cancer mortality than low drinkers. Intake of 200 g or more per week was linked to higher liver disease mortality (HR 2.95). Limitations include self-reported intake and mostly Scandinavian participants.",
+   "ozet_tr": "Araştırmacılar iki İsveç kohortundaki 81.598 kişiyi 28 yıl boyunca izledi; alkol alımı 1997, 2009 ve 2019'da ölçüldü. Düşük miktarda içenlere (haftada 25 g'ın altı) kıyasla haftada 25-200 g içenlerde tüm nedenlere bağlı ölüm daha düşüktü (risk oranları yaklaşık 0,78-0,79); hiç içmeyenlerde de düşük miktarda içenlere göre tüm nedenlere bağlı, kalp-damar ve kanser kaynaklı ölüm daha düşüktü. Haftada 200 g ve üzeri alım, karaciğer hastalığı ölümlerinin artışıyla ilişkiliydi (HR 2,95). Sınırlılıklar: alkol alımı kişilerin kendi beyanına dayanıyor ve katılımcıların çoğu İskandinav kökenli.",
+   "neden_onemli": "Alkolün ölüm riskiyle ilişkisine dair uzun süreli veri sunuyor; gözlemsel bir çalışma olduğu için neden-sonuç kanıtlamaz.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112585/",
+   "doi": "https://doi.org/10.7326/ANNALS-26-01509"
+  },
+  {
+   "pmid": "43111415",
+   "baslik_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
+   "baslik_tr": "ER-pozitif, HER2-negatif erken evre meme kanserinin tedavisinde giredestrant",
+   "dergi": "The New England journal of medicine",
+   "yazarlar": [
+    "Geyer CE",
+    "Bardia A",
+    "Hurvitz SA",
+    "et al."
+   ],
+   "tur": "Randomize kontrollü çalışma (faz 3)",
+   "ozet_en": "In this phase 3 open-label trial, 4,170 patients with ER-positive, HER2-negative early breast cancer were randomized to giredestrant, a new oral ER degrader, or standard endocrine therapy. At an interim analysis with median follow-up of 32.3 months, invasive disease recurrence or death occurred in 6.7% of the giredestrant group and 9.4% of the standard group (hazard ratio 0.70). Overall adverse event rates were similar, though bradycardia was more frequent with giredestrant. Overall survival data were still immature and the trial was open-label.",
+   "ozet_tr": "Bu faz 3, açık etiketli çalışmada ER-pozitif, HER2-negatif erken evre meme kanserli 4.170 hasta, yeni bir oral ER yıkıcı olan giredestrant ya da standart endokrin tedaviye randomize edildi. Ortanca 32,3 aylık izlemin ara analizinde invazif hastalık nüksü veya ölüm giredestrant grubunda %6,7, standart grupta %9,4 oranında görüldü (risk oranı 0,70). Genel yan etki oranları benzerdi; ancak giredestrant ile bradikardi daha sık görüldü. Genel sağkalım verileri henüz olgunlaşmamıştı ve çalışma açık etiketliydi.",
+   "neden_onemli": "Erken evre hormona duyarlı meme kanserinde nüksü azaltan yeni bir oral tedavi seçeneğine işaret ediyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+   "doi": "https://doi.org/10.1056/NEJMoa2608669"
+  }
+ ]
+}
