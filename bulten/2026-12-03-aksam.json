@@ -1,0 +1,648 @@
+{
+ "tarih": "2026-12-03",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "İmamoğlu'nun diplomasına ilişkin Belçika'ya 19 soru",
+   "ozet": "Ekrem İmamoğlu'na Belçika'daki üniversite tarafından diploma verilmesine ilişkin soruşturma kapsamında Belçika'dan adli istinabe talebinde bulunuldu. Vrije Universiteit Brussel'den, 19 ana başlık…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/imamoglunun-diplomasina-iliskin-belcikaya-19-soru-965327.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c6174ze2e2q4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786038/haber/%C3%A7elikten-i%CC%87mamo%C4%9Flunun-diplomas%C4%B1-yorumu-g%C3%B6rd%C3%BCk-ki-k%C4%B1rm%C4%B1z%C4%B1-kart%C4%B1-kendilerine"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Çorum'da 5,5 büyüklüğünde deprem",
+   "ozet": "Çorum'da, merkez üssü İskilip ilçesi olan 5,5 büyüklüğünde deprem meydana geldi. Deprem, Ankara ve çevre illerde de hissedildi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/corumda-55-buyuklugunde-deprem-965342.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/03/corumda-55-buyuklugunde-deprem-ankarada-da-hissedildi"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-ankarada-hissedilen-deprem-43400090"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/çorum-da-deprem-ankara-da-da-hissedildi/a-80129751?maca=tur-rss-tur-all-1495-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Gazzede binlerce çadır su altında kaldı",
+   "ozet": "Katil İsrail’in Ekim 2023'ten bu yana saldırılarını sürdürdüğü Gazze'de evlerini kaybeden Filistinlilerin sığındığı 22 bin 500 çadırın sular altında kaldığı duyuruldu.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/dunya/gazzede-binlerce-cadir-su-altinda-kaldi-965352.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cm868v3qpw5yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLa2RYNVUyd2FKVjdGUjY4Q0cyMXFjTzJINVBRc19iVHl1Z2tEcWg5WmM2a05tbUlabWpodmJjYmlUQXdkT09sLUNvU1JlZEl3UFppLXZBS1RIbzhDYnfSAWNBVV95cUxPQzdPVHlld0dXa3F5dlBVUWR6LW02RjRVSkNUVUJETC1uVnpHMkxhdVpFNjFQVjdNeTh2NlI5NHJ5MjRIOXBFZ2FNR3FHRmpfTzdVeVhWd1IxbzZ5aERjTG1vdk0?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Nepal, ağustos ayındaki sel felaketlerinde kayıp olan binlerce kişinin öldüğünü açıkladı, kapatma ve ölüm sertifikalarının önünü açtı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Vatikan, dini tarikatlardaki rahibeler ve rahiplerin üstleri tarafından istismar edilen 'patlayan' vaka yükünü tespit etti",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1BZZHZ0M1Ayd3FyUkpoRmdLZ0RNanlscVozRHNUV0g2T09DR1FpZjRuZkV4aXdnaHRTQlBiRTRpMGR5RmxfMlpzZFI4Ym5DWS1SckhXRlBPRFB4NE5Pd2dEbzdkWG5pelNzM2tCbjdqbm5KUDlTb3dUTTc0UFFKdGV5TE9xVC1XVl9nNTk1eHdEWDBiMTlwLUV1REhhUQ?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/03/vatican-report-finds-many-of-the-worlds-nuns-and-friars-in-religious-orders-abused-by-supe"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Yeni Parti'den asgari ücret önerisi: 50 bin TL teklif edildi",
+     "ozet": "Yeni Parti, 1 Ocak 2027 tarihinden itibaren geçerli olmak üzere aylık net asgari ücretin 50 bin 500 lira olarak belirlenmesini önerdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/03/yeni-partiden-asgari-ucret-onerisi-50-bin-tl-teklif-edildi"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWlBRjJQdzZPeC1QWDRGRVRsNVAzVmZ6bUxXN2wxRHBVckE5SEtfTG1VSFhfNElPbmQtM3ppN1BmamVmbmtsNmhtSUVKWlBvMnFIYWxLaEpyRTN4TzRNb0JfWWJUeUlrbHZhMVFaVEpXaG9Bc2l2M3VDTHU5dDk2cUt5b3k5dmtlTXFHQ281TmVGNUdUOVVGN1VHS3lmeFd4?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Kargo gemisi Sarıyer açıklarında karaya oturdu… 10 mürettebat mahsur kaldı… Dalgalarla mücadele",
+     "ozet": "İstanbul Sarıyer açıklarında, 78 metre boyundaki bir kargo gemisi sürüklenerek karaya oturdu. Mahsur kalan 10 denizciyi kurtarmak için gönderilen can salı, dalgalar yüzünden geri çekildi. Ekiplerin…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/kargo-gemisi-sariyer-aciklarinda-karaya-oturdu-10-murettebat-mahsur-kaldi-dalgalarla-mucadele-43399284"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRGs1bkpCTVlDSXJnb0V2akxDTXR0WDFKS0gzTkhNbUhram1teVRPVHAwcmxSV3pha1dHUkh6OHQ0S3RkeG5ISGZJdjlkTHBBQlFWSzl1NEpwN2d1OUE0bGdEQk8zVUl6NUV3b2llZUNGQVlVU01ybVNsQ0pnUWZFMTJZTGhCa2huRnVEYlV3WTZ1amdUN19nVmVBdFFWNGE4VDJXRWVCaTZjNm9IdWkzbWtPeWFSbnJjT2Y2aGdNUWVhbFJOTHo3ZmdfLTFXMEhuNC1oYVZISmI?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Samsunspor'dan Cihan Aydın açıklaması",
+     "ozet": "Samsunspor, Süper Lig’in 14’üncü haftasında deplasmanda Beşiktaş ile oynayacağı karşılaşmaya hakem Cihan Aydın’ın atanmasına ilişkin açıklama yaptı. Kulüp, geçmişte Aydın’ın verdiği bazı kararları…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/samsunspor-dan-cihan-aydin-aciklamasi-3932187"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/besiktas-maci-oncesi-samsunspor-dan-hakem-cihan-aydin-tepkisi-2561748"
+      }
+     ]
+    },
+    {
+     "baslik": "PFDK'den 7 Süper Lig kulübüne para cezası",
+     "ozet": "Türkiye Futbol Federasyonu (TFF) Profesyonel Futbol Disiplin Kurulu (PFDK), Trendyol Süper Lig'den 7 kulübe para cezası verdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/pfdkden-7-super-lig-kulubune-para-cezasi/4147181"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/pfdkden-7-super-lig-kulubune-para-cezasi/4147181"
+      }
+     ]
+    },
+    {
+     "baslik": "Enerjiye ve sosyal güvenliğe ilişkin düzenlemeleri de içeren kanun teklifi, TBMM Genel Kurulunda kabul edildi",
+     "ozet": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi, TBMM Genel Kurulunda kabul edilerek…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/enerjiye-ve-sosyal-guvenlige-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-/4147178"
+      }
+     ]
+    },
+    {
+     "baslik": "\"Yolu Taş Konak'tan Geçenler\" sergisi Kalyon Kültür'de açıldı",
+     "ozet": "Türk edebiyatının beş önemli isminin mirasını ve dönemin yaşam kültürünü buluşturan \"Yolu Taş Konak'tan Geçenler\" sergisi, Nişantaşı'ndaki Kalyon Kültür ev sahipliğinde ziyarete açıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/kultur/yolu-tas-konaktan-gecenler-sergisi-kalyon-kulturde-acildi/4147162"
+      },
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/yolu-tas-konaktan-gecenler-sergisi-kalyon-kulturde-acildi/4147162"
+      }
+     ]
+    },
+    {
+     "baslik": "Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi ve metro istasyonu tahliye edildi",
+     "ozet": "Belçika'nın başkenti Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi ve metro istasyonunun da aralarında bulunduğu çok sayıda yer tahliye edildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/brukselde-bomba-ihbari-nedeniyle-alisveris-merkezi-ve-metro-istasyonu-tahliye-edildi/4147150"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Trump, Nobel başkanının görevden alınmasının Barış Ödülü'nün 'siyasi olarak kontrol edildiğini' gösterdiğini söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Suriyeli yetkililer, Husilerin saldırısında Suudi misyonunda görevli Suriyeli subayların öldüğünü söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Yerleşimciler İsrail baskını sonrasında Batı Şeria'daki karakollara geri dönüyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjUwd0FxMUtOUy14YUJkVHNCZzlqWmdNZGlsa0lpOUxoTmx3N0dHQTNqU0ZUN1V1RFIwUmZicU5wLS1nWmdERUhUR3RjdnQ5N3pMZ0ZqQl9TQmp5c2dVSlZvbTQ2aHgtblBPaXJ1VzZ1aE5yYVpnTktKYlhJQmpBUi1fZ0JwZ0g2c3dJYnlPTGllZlF0RVlWSHdNa2FRNG9JWEUwUDV4TE1hWUMxTjg4bDBKczg?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail'in Eisenkot'u, koalisyondaki kısa bir tıkanıklığın ardından Netanyahu'yu devirme hedefine geri döndü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnBkVmFuTTZsdHBnZU1iRG1PVWdRWGpMaTJnWDVEd25tVmFQN1hrVkNlendtSUZhODNBZU9KdXVTU3pNM2VKeFJxSEhKS0htVW5mdDAzVEtYMUtkOU1maFBkQUo1RXl1UWotODh2ZWhEM04wekhmZFl5UFR3ZV81QlFKX0p6ekxNSjVUX1ZnWUZfSGwtanoxLUNPcnBrVGVrLUlpcS1FVE54WVJKcEtIU3V2azhaVTlmVGdIWXFLOGdnZUhBcFE?oc=5"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+      }
+     ]
+    },
+    {
+     "baslik": "AB, Facebook ve Instagram kullanıcılarını dolandırıcılardan koruyamamakla suçladığından Meta para cezasıyla karşı karşıya",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLURrR1R2RWFoQmJ4MjFCV1E5VDhvRjlMdEd0MzVWMFluUkdPWlo1a2lCME5RTnhmNmFQaV9IeFZSNzF3MS1kWXAtU2hNTnlIWURRcVBoUTI1M3NyUEktLVg1aXo2WVdjRnBsN2NOZDN0Z1JpQnhRR1VUVDQ4VksxVkRhQVdKblR1SS1yeHRjY0dLd01vLXFwVUdWemd5ZWhYYzRiQmN4Q0xLTVBPZ2s2eHlMaGVzVzNaVzNDeG93ZUMxSElZT1ZfaHpFU3g5dw?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+      },
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ab-metanin-dolandiricilik-amacli-reklamlara-karsi-aldigi-onlemleri-yetersiz-buldu/4146741"
+      }
+     ]
+    },
+    {
+     "baslik": "Chip'ler dalgalı ticarette Nasdaq'ı yükseltiyor, Nvidia CEO'su Huang'ın ifadesine odaklanılıyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/nvidia-ceosu-huang-karmasik-ve-genis-tedarik-zincirinin-cip-kacakciligina-zemin-hazirladigini-soyledi/4147126"
+      }
+     ]
+    },
+    {
+     "baslik": "Kim Jong Un nadir bir devlet ziyaretini tamamlarken Çin'in kentsel gelişimine göz atıyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEc3RUp2RXNkUDMxQW1jbjltdzBOaUNKVXZKRENUQ2Mxd0lEVTJxN29Kc1dYb2pqZXBQclRvQ1NfSFRISThSVll1X1JpQ2JUR05uMkR2SmlLS0E5N2pqQzhxX3N3UElCOEJ2SjZTTWhZX0tXZFNKUW96TGVzOFZyQWhGUmNSaTR6N01QTmVEY2cydkZJSnltaG00VW4?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Bakan Bayraktar, dünyanın önde gelen altın madenciliği şirketlerini Türkiye'ye yatırım yapmaya davet etti",
+     "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Dünya Altın Konseyinin üretici üyelerini ve dünyanın önde gelen altın madenciliği şirketlerini Türkiye'ye yatırım yapmaya davet etti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-dunyanin-onde-gelen-altin-madenciligi-sirketlerini-turkiyeye-yatirim-yapmaya-davet-etti/4146854"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/bakan-bayraktar-dan-altin-madenciligi-sirketlerine-yatirim-daveti-3796454"
+      }
+     ]
+    },
+    {
+     "baslik": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
+     "ozet": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enflasyon-hizlandi/4146742"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/enerji-krizi-oecd-ulkelerinde-enflasyonu-hizlandirdi-haberi-849790"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya Kiev'deki alışveriş merkezini vurdu",
+     "ozet": "Gündüz saldırıları giderek Ukrayna başkentinin bir zamanlar korunan bölgelerini hedef alıyor",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de"
+      },
+      {
+       "ad": "CNBC",
+       "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Gazprom: Almanya ve Hollanda'nın doğalgaz stokları tarihi dipte",
+     "ozet": "Gazprom, Almanya ve Hollanda'nın kışa tarihinin en düşük doğalgaz stoklarıyla girdiğini bildirdi. Şirket, Avrupa'nın 1 Aralık itibarıyla yaz döneminde depoladığı gazın yüzde 23,4'ünü tükettiğini…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/gazprom-almanya-ve-hollanda-nin-dogalgaz-stoklari-tarihi-dipte-3796478"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/gazprom-almanya-ve-hollanda-kisa-tarihi-dusuk-gaz-stoklariyla-girdi-haberi-849808"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'de işsizlik maaşı başvuruları 1960'lardan beri en düşük seviyesinde",
+     "ozet": "ABD'de işsizlik maaşı başvuruları 1960'lardan bu yana en düşük seviyeye geriledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-1960-lardan-beri-en-dusuk-seviyesinde-3796452"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/abdde-issizlik-maasi-basvurulari-56-yilin-en-dusuk-seviyesinde-haberi-849802"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Nvidia, İsrail'deki çalışan sayısını 2 katına çıkarmayı planlıyor",
+     "ozet": "ABD merkezli çip üreticisi Nvidia şirketinin Avrupa, Orta Doğu ve Afrika (EMEA) Bölgesi Başkan Yardımcısı Paolo Guglielmini, şirketin İsrail'deki çalışan sayısını 2 katına çıkarmayı hedeflediğini…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-israildeki-calisan-sayisini-2-katina-cikarmayi-planliyor/4146950"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'li Cloudflare şirketinin CEO'sundan şifreleme sistemlerine dair risklerin hafife alınmaması uyarısı",
+     "ozet": "ABD merkezli teknoloji ve siber güvenlik şirketi Cloudflare'in Üst Yöneticisi (CEO) Prince, yapay zeka alanındaki son gelişmelerin mevcut şifreleme sistemlerinin güvenliğine yönelik oluşturabileceği…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdli-cloudflare-sirketinin-ceosundan-sifreleme-sistemlerine-dair-risklerin-hafife-alinmamasi-uyarisi/4146820"
+      }
+     ]
+    },
+    {
+     "baslik": "Nvidia çiplerinin İran'ın ABD üslerine saldırılarıyla ilişkilendirilen uydu sisteminde kullanıldığı iddiası",
+     "ozet": "ABD'li çip üreticisi Nvidia'nın çiplerinin, İran'ın Orta Doğu'daki ABD askeri üslerine yönelik saldırılarında yararlanıldığı düşünülen Çin yapımı uydu sisteminin yapay zeka modelinin eğitiminde…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ciplerinin-iranin-abd-uslerine-saldirilariyla-iliskilendirilen-uydu-sisteminde-kullanildigi-iddiasi/4146795"
+      }
+     ]
+    },
+    {
+     "baslik": "HAVELSAN Cakarta Ofisi faaliyete geçti",
+     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, HAVELSAN Cakarta Ofisinin faaliyete geçirildiğini bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/havelsan-cakarta-ofisi-faaliyete-gecti/4146614"
+      }
+     ]
+    },
+    {
+     "baslik": "Amazon, bazı yapay zeka destekli oyuncakları satıştan kaldırırken kuralları da sıkılaştırdı",
+     "ozet": "Amazon, NBC News ve bağımsız araştırmacıların yapay zeka özellikli oyuncakların \"uygunsuz sözler\" söylemeye yatkın olduğunu ortaya çıkarmasının ardından, bu ürünlerin listelenmesi için ön onay şartı…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-bazi-yapay-zeka-destekli-oyuncaklari-satistan-kaldirirken-kurallari-da-sikilastirdi/4146603"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Kış kaşıntısı mı var? İşte nedeni ve nasıl tedavi edileceği",
+     "ozet": "Uzmanlar, kışın ciltte kaşıntı ve kuruluk hissinin neden yaygın olduğunu ve belirtileri hafifletmek için neler yapabileceğinizi açıklıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Erken grip dalgalanması, yılın bu zamanında hastanede rekor sayıda hasta görüyor",
+     "ozet": "Grip mevsimi bu yılın başında başladı ve İngiltere'de geçen hafta her gece 3.800 grip hastası hastanede yattı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Hemşireler grev dışında eylemde - peki bu ne anlama geliyor?",
+     "ozet": "Kuzey İrlanda'daki hemşireler, maaş konusundaki anlaşmazlığın bir parçası olarak, yönetime çalışmak da dahil olmak üzere, grev dışında sürekli eylemlere başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Basketbol Şampiyonlar Ligi Dörtlü Finali, Malaga'da düzenlenecek",
+     "ozet": "Basketbol Şampiyonlar Ligi Dörtlü Finali'nin ev sahibi, İspanya'nın Malaga şehri oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/basketbol-sampiyonlar-ligi-dortlu-finali-malagada-duzenlenecek/4147003"
+      }
+     ]
+    },
+    {
+     "baslik": "Trabzonspor taraftarı Kadıköy deplasmanında takımını yalnız bırakmayacak",
+     "ozet": "Fenerbahçe Kulübü, Trendyol Süper Lig'in 15. haftasında Kadıköy'de Trabzonspor ile oynanacak maçta deplasman yasağının kaldırılacağını ve bordo-mavili taraftarların tribünlerdeki yerini alabileceğini…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/trabzonspor-taraftari-kadikoy-deplasmaninda-takimini-yalniz-birakmayacak/4146945"
+      }
+     ]
+    },
+    {
+     "baslik": "Barcelona'da Lamine Yamal, sakatlığı nedeniyle yaklaşık bir ay forma giyemeyecek",
+     "ozet": "İspanya ekibi Barcelona'nın yıldız futbolcusu Lamine Yamal, sakatlığı nedeniyle yaklaşık bir ay sahalardan uzak kalacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/barcelonada-lamine-yamal-sakatligi-nedeniyle-yaklasik-bir-ay-forma-giyemeyecek/4146916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Sevan Bıçakçı'nın tasarım yolculuğu \"İkinci Bakış\" sergisinde ele alınıyor",
+     "ozet": "Mücevher tasarımcısı Sevan Bıçakçı'nın farklı dönemlerde ürettiği çalışmalarını bir araya getiren \"İkinci Bakış\" sergisi, yoğun ilgi üzerine 29 Aralık'a kadar uzatıldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/sevan-bicakcinin-tasarim-yolculugu-ikinci-bakis-sergisinde-ele-aliniyor/4147146"
+      }
+     ]
+    },
+    {
+     "baslik": "Kültür ve Turizm Bakanı Ersoy, Michelin Rehberi'ne dair değerlendirmelerde bulundu",
+     "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Michelin Rehberi'nin Türkiye’nin 81 ilini kapsayan ilk ulusal seçkisinin, ülkenin gastronomi alanındaki bölgesel çeşitliliğini uluslararası ölçekte görünür…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/kultur-ve-turizm-bakani-ersoy-michelin-rehberine-dair-degerlendirmelerde-bulundu/4147121"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43127050",
+   "baslik_en": "Artificial intelligence and the future of public opinion research.",
+   "baslik_tr": "Yapay zeka ve kamuoyu araştırmalarının geleceği.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Hillygus DS",
+    "Rothschild DM",
+    "Clinton JD",
+    "et al."
+   ],
+   "tur": "Review",
+   "ozet_en": "Artificial intelligence (AI) is rapidly transforming survey research, the primary means of measuring public opinion. Although survey research has continually adapted to technological change, generative AI represents an unusually rapid shift that touches every stage of the survey process. Its capacity to generate human-like language has prompted fears that surveys are on the verge of extinction, especially if AI-generated synthetic respondents replace human ones. These concerns reflect genuine risks but often overgeneralize their scope and consequences. Conversely, AI offers new opportunities to improve survey design, implementation and analysis.",
+   "ozet_tr": "Yapay zeka (AI), kamuoyunu ölçmenin temel aracı olan anket araştırmalarını hızla dönüştürüyor. Anket araştırması sürekli olarak teknolojik değişime uyum sağlasa da üretken yapay zeka, anket sürecinin her aşamasına dokunan alışılmadık derecede hızlı bir değişimi temsil ediyor. İnsan benzeri bir dil üretme kapasitesi, özellikle yapay zeka tarafından üretilen sentetik yanıtlayıcıların insanların yerini alması durumunda, anketlerin yok olma eşiğinde olduğu yönündeki korkuları artırdı. Bu endişeler gerçek riskleri yansıtıyor ancak çoğu zaman kapsamlarını ve sonuçlarını aşırı genelleştiriyor. Tam tersine yapay zeka, anket tasarımını, uygulamasını ve analizini geliştirmek için yeni fırsatlar sunuyor.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127050/",
+   "doi": "https://doi.org/10.1038/s41586-026-11396-5"
+  },
+  {
+   "pmid": "43127049",
+   "baslik_en": "Expanding the lexicon of composite elements in the gene regulatory code.",
+   "baslik_tr": "Gen düzenleyici koddaki kompozit elementlerin sözlüğünün genişletilmesi.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Fan J",
+    "Chaudhri VK",
+    "Bisht D",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Cis-regulatory sequences in metazoan genomes contain elaborate combinations of transcription factor (TF) motifs, and DNA binding by sequence-specific TFs initiates the decoding of regulatory information to enable control of gene expression1-5. Simple TF motifs have been extensively catalogued3,6, yet promoters and enhancers contain context-dependent motif combinations whose regulatory syntax remains challenging to decipher2,5. Stereospecific arrangements of simple motifs constitute composite elements (CEs) that enhance DNA-protein interaction specificity and enable combinatorial regulatory logic7-12, but their prevalence and functional diversity remain underexplored12,13.",
+   "ozet_tr": "Metazoan genomlarındaki Cis-düzenleyici diziler, transkripsiyon faktörü (TF) motiflerinin ayrıntılı kombinasyonlarını içerir ve diziye özgü TF'ler tarafından DNA bağlanması, gen ifadesinin kontrolünü sağlamak için düzenleyici bilgilerin kodunun çözülmesini başlatır1-5. Basit TF motifleri kapsamlı bir şekilde kataloglanmıştır3,6, ancak destekleyiciler ve geliştiriciler, düzenleyici sözdizimi deşifre edilmesi zor olan bağlama bağlı motif kombinasyonları içerir2,5. Basit motiflerin stereospesifik düzenlemeleri, DNA-protein etkileşimi özgüllüğünü artıran ve kombinatoryal düzenleme mantığını7-12 mümkün kılan kompozit unsurları (CE'ler) oluşturur, ancak bunların yaygınlığı ve işlevsel çeşitliliği henüz yeterince araştırılmamıştır12,13.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127049/",
+   "doi": "https://doi.org/10.1038/s41586-026-11356-z"
+  },
+  {
+   "pmid": "43127040",
+   "baslik_en": "A general framework for modelling realistic protein evolution in time.",
+   "baslik_tr": "Zaman içinde gerçekçi protein evrimini modellemek için genel bir çerçeve.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Koehl A",
+    "Prillo S",
+    "Cao Y",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Models of protein evolution are foundational to biology, underpinning essential techniques such as phylogenetic tree inference1-3, ancestral sequence reconstruction4, multiple sequence alignment5, variant effect prediction6 and protein design7. Historically, for computational tractability, these models have relied on the simplifying-but biologically unrealistic-assumption that sites in a given protein evolve independently of each other. A crucial test of any evolutionary model is its ability to simulate realistic evolutionary trajectories, but the independent-sites assumption leads to simulations that poorly reflect the complexity of natural protein evolution.",
+   "ozet_tr": "Protein evrimi modelleri biyolojinin temelini oluşturur ve filogenetik ağaç çıkarımı1-3, atalara ait dizi yeniden yapılandırması4, çoklu dizi hizalaması5, değişken etki tahmini6 ve protein tasarımı7 gibi temel teknikleri destekler. Tarihsel olarak, hesaplamalı takip edilebilirlik açısından bu modeller, belirli bir proteindeki bölgelerin birbirinden bağımsız olarak geliştiği yönündeki basitleştirici - ancak biyolojik olarak gerçekçi olmayan - varsayıma dayanıyordu. Herhangi bir evrimsel modelin önemli bir testi, gerçekçi evrimsel yörüngeleri simüle etme yeteneğidir, ancak bağımsız bölgeler varsayımı, doğal protein evriminin karmaşıklığını zayıf şekilde yansıtan simülasyonlara yol açar.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127040/",
+   "doi": "https://doi.org/10.1038/s41586-026-11370-1"
+  }
+ ]
+}
