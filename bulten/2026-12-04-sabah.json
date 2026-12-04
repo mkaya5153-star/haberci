@@ -1,11 +1,11 @@
 {
  "tarih": "2026-12-04",
  "donem": "sabah",
- "giris": "Güne Nvidia CEO'sunun ABD Senatosundaki çip kaçakçılığı sorgusu ve Rusya'nın Burnham-Macron görüşmesi tartışması damga vurdu. Türkiye'de İmamoğlu'nun diploması soruşturması Belçika'ya uzanırken Meclis'te enerji ve sosyal güvenlik düzenlemeleri kabul edildi; Çorum'da 5,5 büyüklüğünde deprem oldu. Kasım ayı, sanayi öncesine göre 2 °C eşiğini aşan ilk ay olarak kayda geçti.",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
  "one_cikanlar": [
   {
-   "baslik": "Nvidia CEO'su Huang ABD Senatosunda çip kaçakçılığı ve casusluk sorularıyla karşı karşıya kaldı",
-   "ozet": "Jensen Huang, Senato oturumunda yapay zekâ çiplerinin yurt dışına yasa dışı yollarla çıkarıldığını kabul etti; tedarik zincirinin 'karmaşık ve geniş' olmasının kaçakçılığa zemin hazırladığını söyledi. Milletvekilleri ihracat ihlallerini ve şirketin Trump yönetimiyle ilişkilerini sorguladı; Huang güvenlik önlemlerini güçlendireceğini belirtti.",
+   "baslik": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -17,23 +17,23 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5"
     },
     {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5"
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
     },
     {
      "ad": "BBC News",
      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "neden_onemli": "Yapay zekâ çiplerinin ihracat denetimi, ABD-Çin teknoloji rekabetinin merkezinde yer alıyor."
+   "neden_onemli": ""
   },
   {
-   "baslik": "Rusya, sahte olduğu öne sürülen Burnham-Macron görüşmesi nedeniyle İngiltere ve Fransa büyükelçilerini bakanlığa çağırdı",
-   "ozet": "Reuters'in aktardığına göre Moskova, iddia edilen görüşme metni nedeniyle iki ülkenin büyükelçilerini çağırdı. BBC Türkçe, metnin sahte olduğu yönündeki değerlendirmeler karşısında Rusya'nın tepkisinin nedenlerini sorguluyor.",
+   "baslik": "Russia summons UK and French ambassadors over alleged Burnham-Macron call",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -45,49 +45,45 @@
      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/c51k9lz12r8eo?at_medium=RSS&at_campaign=rss"
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
     }
    ],
-   "neden_onemli": "Rusya ile Batılı başkentler arasındaki gerilimin yeni bir diplomatik başlığı."
+   "neden_onemli": ""
   },
   {
-   "baslik": "İmamoğlu'nun VUB diploması soruşturması Belçika'ya uzandı",
-   "ozet": "DW Türkçe'ye göre savcılık, Ekrem İmamoğlu'nun diplomasına ilişkin soruşturmayı Brüksel'deki üniversiteye gönderilen taleplerle genişletiyor. Galatasaray Üniversitesi de VUB ile kurumsal iş birliğini askıya aldığını duyurdu; CHP lideri Özgür Özel, Adalet Bakanlığının 'derslere fiili katılım' sorusuna tepki gösterdi.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/imamoglunun-sahteciligi-turkiye-sinirlarini-asti-siparis-diploma-sorusturmasi-belcikaya-uzandi-43400778"
-    },
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/galatasaray-üniversitesi-de-vub-ile-iş-birliğini-askıya-aldı/a-80133289?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/özgür-özel-ekrem-i̇mamoğlu-firar-etti-mi-diye-de-sorsunlar/a-80133204?maca=tur-rss-tur-all-1495-rdf"
-    }
-   ],
-   "neden_onemli": "Siyasi ve hukuki açıdan Türkiye gündeminin en yakından izlenen dosyalarından biri."
-  },
-  {
-   "baslik": "Suudi Arabistan'da Husi saldırısında dört Suriyeli subay öldü; Ankara kazadan söz etti",
-   "ozet": "AP, aralarında bir deniz kuvvetleri komutanının da bulunduğu dört Suriyeli subayın Suudi Arabistan'da Husi saldırısında öldüğünü yetkililere dayanarak bildirdi. Milli Savunma Bakanlığı ise askeri eğitim programı sırasındaki bir kazada hayatını kaybeden Suriyeli personel için başsağlığı diledi; Hürriyet olayın kaza mı saldırı mı olduğunu soruyor.",
+   "baslik": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5"
     },
     {
      "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
     },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "MSB, Suudi Arabistan'daki kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
+   "ozet": "Milli Savunma Bakanlığı (MSB), Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada yaşamını yitiren Suriyeli askeri personel için başsağlığı mesajı paylaştı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/gundem/msb-suudi-arabistandaki-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi/4147315"
@@ -95,25 +91,37 @@
     {
      "ad": "Independent Türkçe",
      "link": "https://www.indyturk.com/node/786043/d%C3%BCnya/suudi-arabistandaki-kazada-suriye-deniz-kuvvetleri-komutan%C4%B1-dahil-4-%C3%BCst-d%C3%BCzey"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/kaza-mi-saldiri-mi-suriyeli-komutanlar-suudi-arabistanda-hayatini-kaybetti-43400742"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkZGdm9PdVFrOWRTWkV4VUIwUFdWdzNDRGp1RzlheFd6MVFUUVFWeWpZZmo5anJYZDVZcDZoUlZuNWthSVRZamZNRDBDRk5jbHdKcm42N3k3MDI2d0xoLWY1LVBQd0JSeDd6UDZ0d2NFSmJCTzZ1eGZZUUVraW5kNnpyVlNzOWg1TWI1RDhlMnR2M1prclNDNHhKcGlaaEdmd0lNYnRPLWtBTWVadlRHTkRfbTRWV0dw?oc=5"
     }
    ],
-   "neden_onemli": "Olayın niteliği konusunda kaynaklar arasında farklı anlatımlar var."
+   "neden_onemli": ""
   },
   {
-   "baslik": "Kasım ayı, sanayi öncesine göre 2 °C üzerine çıkan ilk ay oldu",
-   "ozet": "Scientific American'a göre gezegen, El Niño etkisiyle ilk kez ölçülen en yüksek seviyeyle sanayi öncesi döneme göre 2 °C'nin üzerine çıktı. BBC Türkçe de rekor kıran El Niño'nun küresel sıcaklıkları yeni zirvelere taşıdığını aktarıyor.",
+   "baslik": "Hakim ve savcı atamaları Resmi Gazete'de yayımlandı",
+   "ozet": "Hakimler ve Savcılar Kurulunca (HSK), 91 adli yargı hakim ve cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının atama kararı, Resmi Gazete'de yayımlandı.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Scientific American",
-     "link": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/"
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/hakim-ve-savci-atamalari-resmi-gazetede-yayimlandi/4147312"
     },
     {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cmn908rprpj9o?at_medium=RSS&at_campaign=rss"
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/hakim-ve-savci-atamalari-resmi-gazete-de-3932229"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYndGN00wQ3E3T3lOVy05R1FwZFFPNXJGOWswNFVrVGlXeFJkbFFiY2F4RGRCdW1JLWVXd2Z5dFdkb0t2aEtvVkcyc1VCOFBqLU5YOVNOUXRhQUJUVWtBOHQtZkFCSEdYTXBJOFBKZHkycU51OHdxZlNyTmROSWZ6SnZZSm5PZHFiUnJHMFQ0LVdsSEM3U25LYUQ4ZklPdmVoZHZwZ21R?oc=5"
     }
    ],
-   "neden_onemli": "Paris Anlaşması hedefleri bağlamında iklim gündeminin kritik bir eşiği."
+   "neden_onemli": ""
   }
  ],
  "bolumler": [
@@ -122,107 +130,95 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Enerji ve sosyal güvenlik düzenlemeleri içeren kanun teklifi TBMM Genel Kurulunda kabul edildi",
-     "ozet": "Yenilenebilir enerjiyle ilgili kanunda değişiklik öngören teklif Genel Kurulda kabul edildi. Teklifle 1 Ocak 2017 öncesine ait ödenmemiş genel sağlık sigortası prim borçlarının tahsilinden vazgeçilmesi kararlaştırıldı.",
+     "baslik": "MİT'ten Suriye'de operasyon: 34 yıl hapis cezası bulunan suç örgütü lideri Türkiye'ye getirildi",
+     "ozet": "Milli İstihbarat Teşkilatı (MİT), Suriye'nin Lazkiye kentinde düzenlenen operasyonla organize suç örgütü lideri Mehmet Ali Bahçeci'yi yakalayarak Türkiye'ye getirdi. MİT'in, Suriye İstihbarat…",
      "etiket": "teyitli",
      "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/gundem/enerjiye-ve-sosyal-guvenlige-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-/4147178"
-      },
-      {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/gundem/gss-borclarinin-silinmesini-ongoren-teklif-tbmmde-kabul-edildi-965372.html"
-      },
-      {
-       "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/12/03/tbmmden-gecti-1-ocak-2017den-onceki-gss-prim-borclari-siliniyor"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckpzVUxfZ3R6aHhMNmg3N25ic3A3VFYzeXdaTnJ0aDdhSkRqVTVObkExbjd6Skd1UDh1RnNsM3JDQTFaRzdCZU5LcmZUVmc3cDNLN2d1eWtmNm5RRmdwOWlFUlB3OEFkYVVKdk85SGx2RXgtNXdrZEdraFZDc0dWdzYwWkVod0ozRWYzRTVDdW11X0lZZTBLenlKYUNMaXlCaDQ3LUF0dDZLeHBOT094d29yQlk?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Yatırım fonu tasfiyesinde sorumluluk muafiyeti maddesi tekliften çıkarıldı",
-     "ozet": "DW Türkçe'ye göre fonların tasfiyesinde görev alanlara hukuki, idari ve mali sorumluluk muafiyeti getiren madde, AKP'nin önergesiyle tekliften çıkarıldı. Düzenleme muhalefetin tepkisini çekmişti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "DW Türkçe",
-       "link": "https://www.dw.com/tr/yatırım-fonlarına-ilişkin-sorumluluk-muafiyetinde-akp-den-geri-adım/a-80136024?maca=tur-rss-tur-all-1495-rdf"
-      }
-     ]
-    },
-    {
-     "baslik": "Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem",
-     "ozet": "AFAD, Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem olduğunu duyurdu; deprem çevre illerde de hissedildi. BBC Türkçe, ilgili fayın özelliklerini ele alıyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
-      },
       {
        "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786047/haber/%C3%A7orumdaki-55-b%C3%BCy%C3%BCkl%C3%BC%C4%9F%C3%BCndeki-depremin-ard%C4%B1ndan-kriz-merkezi-olu%C5%9Fturuldu"
-      }
-     ]
-    },
-    {
-     "baslik": "TBMM İzleme Komisyonu ilk toplantısını yapacak",
-     "ozet": "BBC Türkçe'ye göre iktidarın 'Terörsüz Türkiye', DEM Parti'nin 'Barış ve Demokratik Toplum' dediği süreç kapsamında kurulan komisyon ilk toplantısını yapacak.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786042/haber/mhp-genel-ba%C5%9Fkan-yard%C4%B1mc%C4%B1s%C4%B1-y%C4%B1ld%C4%B1z-tbmmde-izleme-komisyonu-yar%C4%B1n-ilk-toplant%C4%B1s%C4%B1n%C4%B1"
-      }
-     ]
-    },
-    {
-     "baslik": "MİT, organize suç örgütü elebaşı Mehmet Ali Bahçeci'yi Lazkiye'de yakalayıp Türkiye'ye getirdi",
-     "ozet": "AA'nın aktardığına göre MİT ile Suriye İstihbarat Teşkilatının ortak operasyonuyla Lazkiye'de yakalanan Bahçeci Türkiye'ye getirildi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226"
-      },
-      {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/gundem/mitten-operasyon-suc-orgutu-elebasi-suriyede-yakalandi-965377.html"
-      }
-     ]
-    },
-    {
-     "baslik": "HSK atamaları Resmi Gazete'de",
-     "ozet": "HSK'nın 91 adli yargı hakim ve cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının atama kararı Resmi Gazete'de yayımlandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/gundem/hakim-ve-savci-atamalari-resmi-gazetede-yayimlandi/4147312"
+       "link": "https://www.indyturk.com/node/786044/haber/mi%CC%87tten-suriyede-operasyon-34-y%C4%B1l-hapis-cezas%C4%B1-bulunan-su%C3%A7-%C3%B6rg%C3%BCt%C3%BC-lideri-t%C3%BCrkiyeye"
       },
       {
        "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/hakim-ve-savci-atamalari-resmi-gazete-de-3932229"
+       "link": "https://www.haberturk.com/gundem/son-dakika-haber-yonetmen-uza-ya-istismardan-11-yil-5-ay-hapis-cezasi-antalya-haberleri-3932244"
       }
      ]
     },
     {
-     "baslik": "Antalya'daki COP31 çıkmazı BM'yi reform kararına götürdü",
-     "ozet": "DW Türkçe'ye göre COP31'de uzlaşıya varılamamasının ardından BM, iklim müzakerelerinin yürütülme biçiminde değişikliğe gidiyor.",
+     "baslik": "Spikerler Gözde Şeker ve Seda Selek’in ifadesi ortaya çıktı: Halk TV'de eşit şartlarda çalışma ortamı yoktu",
+     "ozet": "Halk TV eski spikerleri Gözde Şeker ve Seda Selek, Halk TV’ye yönelik soruşturma kapsamında bilgi sahibi sıfatıyla ifade verdi. Şeker ifadesinde, \"Cafer Mahiroğlu'nun üslubundan kaynaklı ben…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/spikerler-gozde-seker-ve-seda-selekin-ifadesi-ortaya-cikti-halk-tvde-esit-sartlarda-calisma-ortami-yoktu-43400787"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkd1hnU0JodEhMclI1ZWJmblNzZW1JQ0JNeUs0UE1Lc1hNOHZtQVRsM3JiV21KUHBHMFk4SXE3SGJpWUNNN2JrOEpVc1RVSUI0N3B6MDdXb1lJY2JfYmJmMkhlSkpQbEl3WU5NdEwxQ1djOG02cnc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Filistinli kurum, İsrail’in Batı Şeria’nın güneyinde 438 dönüm araziye el koyduğunu açıkladı",
+     "ozet": "Filistin Kurtuluş Örgütü'ne bağlı Ayrım (Utanç) Duvarı ve Yahudi Yerleşim Birimleriyle Mücadele Konseyi, İsrail makamlarının işgal altındaki Batı Şeria’nın güneyinde yer alan El Halil’de 438 dönüm…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "DW Türkçe",
-       "link": "https://www.dw.com/tr/antalya-daki-cop31-çıkmazı-bm-ye-reform-kararı-aldırdı/a-80135586?maca=tur-rss-tur-all-1495-rdf"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/filistinli-kurum-israil-in-bati-seria-nin-guneyinde-438-donum-araziye-el-koydugunu-acikladi/4147333"
+      }
+     ]
+    },
+    {
+     "baslik": "Arap Koalisyonu: Husilerin Riyad bölgesine fırlattığı seyir füzesi imha edildi",
+     "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilerin Suudi Arabistan’ın Riyad bölgesine fırlattığı seyir füzesinin hava savunma sistemlerince engellenerek imha…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-riyad-bolgesine-firlattigi-seyir-fuzesi-imha-edildi/4147331"
+      }
+     ]
+    },
+    {
+     "baslik": "Haiti'de güvenlik güçleri, 2 yıldır çetelerin kontrolündeki Ulusal Cezaevini geri aldı",
+     "ozet": "Haiti Silahlı Kuvvetleri (FAd'H), düzenlenen operasyonla, yaklaşık iki yıldır çetelerin kontrolünde bulunan başkent Port-au-Prince'teki ülkenin en büyük cezaevi olan Ulusal Cezaevi'nin kontrolünü…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/haitide-guvenlik-gucleri-2-yildir-cetelerin-kontrolundeki-ulusal-cezaevini-geri-aldi/4147324"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump enerji projelerinde izin süreçlerini hızlandıracak yasayı imzaladı",
+     "ozet": "ABD Başkanı Donald Trump, enerji ve altyapı projelerine yönelik federal izin ve onay süreçlerini hızlandırmayı ve enerji maliyetlerini düşürmeyi amaçlayan yasayı imzaladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/trump-enerji-projelerinde-izin-sureclerini-hizlandiracak-yasayi-imzaladi/4147297"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/trump-enerji-projelerinde-izin-sureclerini-hizlandiracak-yasayi-imzaladi/4147297"
+      }
+     ]
+    },
+    {
+     "baslik": "AB Dönem Başkanı İrlanda'dan, Sanayi Hızlandırma Yasası teklifinin Türkiye boyutuna ilişkin açıklama",
+     "ozet": "AB Konseyi Dönem Başkanlığını yürüten İrlanda’nın Bakanı Peter Burke, Sanayi Hızlandırma Yasası teklifinde Türk otomotiv sanayisinin durumuna ilişkin uluslararası tedarik zincirlerini gözeten bir…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/ab-donem-baskani-irlandadan-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama/4147283"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/ab-donem-baskani-irlandadan-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama/4147283"
       }
      ]
     }
@@ -233,251 +229,8 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Trump enerji ve altyapı projelerinde izin süreçlerini hızlandıran yasayı imzaladı",
-     "ozet": "Reuters ve AP'ye göre ABD Başkanı Trump, enerji ve altyapı projeleri için izin süreçlerini hızlandıran yasayı imzalayarak yürürlüğe soktu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Norveç, Nobel Barış Ödülü Komitesi başkanını görevden aldı",
-     "ozet": "BBC News'e göre Jørgen Watne Frydnes'in ayrılışı, Nobel Barış Ödülü'nü savunanlarca komitenin bağımsızlığını sorgulatabilecek nadir bir adım olarak değerlendiriliyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf"
-      }
-     ]
-    },
-    {
-     "baslik": "Venezuela'da seçimin geniş çevrelerce kazananı sayılan Edmundo González sürgünden döndü",
-     "ozet": "AP'ye göre Venezuela'daki başkanlık seçiminin geniş çevrelerce kazananı kabul edilen Edmundo González sürgünden ülkesine döndü.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Rusya Kiev'de alışveriş merkezini vurdu",
-     "ozet": "BBC'ye göre dron ve füze saldırılarının yoğunluğu hava savunmasını aştı ve Kiev'de can kaybına yol açtı; bir alışveriş merkezi vuruldu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-      }
-     ]
-    },
-    {
-     "baslik": "Rubio: Rusya Ukrayna barış anlaşması konusunda ciddi değil",
-     "ozet": "Reuters'e göre, kaynaklara dayandırılan habere, ABD Dışişleri Bakanı Rubio Rusya'nın barış anlaşması konusunda ciddi olmadığını söyledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Gazze'de sel: BM, İsrail'den insani yardıma izin vermesini istedi",
-     "ozet": "AA'ya göre BM Genel Sekreteri Guterres, selden endişe duyduğunu belirterek İsrail'in yardım girişine derhal izin vermesini istedi. Uluslararası İstikrar Gücü komutanı ise silahsızlandırma için sonraki adımlara hazır olduklarını söyledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/bm-israil-sel-ile-mucadele-eden-gazzeye-insani-yardimlarin-derhal-onunu-acmali/4147203"
-      },
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/gazzedeki-uluslararasi-istikrar-gucu-komutani-gazzeyi-silahsizlandirmaya-hazirlandiklarini-belirtti/4147275"
-      }
-     ]
-    },
-    {
-     "baslik": "Güney Afrika'da cenaze evlerinde 122 ceset bulundu",
-     "ozet": "AP'ye göre cenaze evlerine yönelik soruşturmada depolama tesisi ve toplu mezarlarda 122 ceset bulundu.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWU1N3JYdFY5OTk4WnlYVkh1TXR4MTRiNnNma0xNT1BWSVJuQU5tdVBiZkNPSTZfYUxmRHJ3Q0FZcXcxejluT1RNTUpGUXJMR3J4Q3JrWUIwazA3QkxUUUxxekxkemxrVVJPR1hRWTB0OVM3aU1veVZURkdzcTk2Qy00S2FRSXJJMVNRUVVfbC1CeXlJMkh5QzhGaWM3NE5XOVVlUzl5Snc?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Vatikan: Dini tarikatlarda üstlerce istismara uğrayan rahibe ve rahip sayısı 'patlama' yaşıyor",
-     "ozet": "AP ve France 24'e göre Vatikan, dini tarikatlarda üstleri tarafından istismara uğrayan rahibe ve rahip vakalarının sayısının hızla arttığını tespit etti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1BZZHZ0M1Ayd3FyUkpoRmdLZ0RNanlscVozRHNUV0g2T09DR1FpZjRuZkV4aXdnaHRTQlBiRTRpMGR5RmxfMlpzZFI4Ym5DWS1SckhXRlBPRFB4NE5Pd2dEbzdkWG5pelNzM2tCbjdqbm5KUDlTb3dUTTc0UFFKdGV5TE9xVC1XVl9nNTk1eHdEWDBiMTlwLUV1REhhUQ?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ekonomi",
-   "ad": "Ekonomi & Piyasalar",
-   "haberler": [
-    {
-     "baslik": "ABD'de iptal edilen 122. Bölüm tarifeleri için toplu iade davası",
-     "ozet": "AA ve Bloomberg HT'ye göre hukuka aykırı bulunan tarifelerin tüm ithalatçılara iadesi için toplu dava başvurusu yapıldı; başvuruda hükümetin elinde tuttuğu tutarın 31 milyar doları aştığı belirtiliyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/ekonomi/abdde-hukuka-aykiri-bulunan-tarifelerin-iadesi-icin-trump-yonetimine-dava/4147249"
-      },
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786045/d%C3%BCnya/abdde-hukuka-ayk%C4%B1r%C4%B1-bulunan-tarifelerin-iadesi-i%C3%A7in-trump-y%C3%B6netimine-dava-a%C3%A7%C4%B1ld%C4%B1"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/abd-de-sona-eren-tarifeler-icin-31-milyar-dolara-varan-iade-talebi-3796508"
-      }
-     ]
-    },
-    {
-     "baslik": "Togg hisselerinin TVF'ye devri tamamlandı",
-     "ozet": "AA ve Bloomberg HT'ye göre Togg hisselerinin Türkiye Varlık Fonuna devri tamamlandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi/4147079"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/togg-hisselerinin-tvf-ye-devir-sureci-tamamlandi-3796485"
-      }
-     ]
-    },
-    {
-     "baslik": "Borsa İstanbul günü yüzde 1,98 düşüşle kapattı",
-     "ozet": "BIST 100 endeksi günü yüzde 1,98 değer kaybederek 10.888,20 puandan tamamladı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4147010"
-      }
-     ]
-    },
-    {
-     "baslik": "ABD hizmet sektörü dokuz ayın en hızlı büyümesini kaydetti",
-     "ozet": "ISM hizmet endeksi Kasım'da beklentileri aşarak 55,8'e çıktı; Ekim'de fabrika siparişleri aylık yüzde 1 artışla 685,4 milyar dolara ulaştı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/abd-hizmet-sektoru-9-ayin-en-hizli-buyumesini-kaydetti-3796471"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/abd-de-fabrika-siparisleri-beklentilerin-uzerinde-artti-3796487"
-      }
-     ]
-    },
-    {
-     "baslik": "Çin Merkez Bankası Başkanı borca dayalı yapay zekâ yatırımlarına karşı uyardı",
-     "ozet": "AA'ya göre PBoC Başkanı Pan Gongşıng, yüksek riskli borçlanmaya dayanan yapay zekâ yatırımlarının küresel finansal risk oluşturabileceğini söyledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/cinden-borca-dayali-yapay-zeka-yatirimlarinin-kuresel-finansal-risk-olusturabilecegi-uyarisi/4147107"
-      }
-     ]
-    },
-    {
-     "baslik": "Gazprom: Almanya ve Hollanda'nın doğalgaz stokları tarihi dipte",
-     "ozet": "Gazprom'a göre iki ülke kışa tarihinin en düşük doğalgaz stoklarıyla girdi; Avrupa 1 Aralık itibarıyla yaz döneminde depoladığı gazın yüzde 23,4'ünü tüketti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/gazprom-almanya-ve-hollanda-nin-dogalgaz-stoklari-tarihi-dipte-3796478"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "bilim_teknoloji",
-   "ad": "Bilim, Teknoloji & Yapay Zekâ",
-   "haberler": [
-    {
-     "baslik": "ABD'nin NSA'sı kuantum sonrası şifrelemeye geçişi önerdi, İngiltere'nin NCSC'si tehdidi doğruladı",
-     "ozet": "Ars Technica'ya göre NSA kuantum güvenli şifrelemeye hızla geçilmesini tavsiye etti ancak ayrıntılar belirsiz. New Scientist'e göre İngiltere Ulusal Siber Güvenlik Merkezi şifrelemeye yönelik gerçek bir tehdit olduğunu doğruladı; ayrıntılar gizli.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Ars Technica",
-       "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
-      },
-      {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-      }
-     ]
-    },
-    {
-     "baslik": "NASA aracı Europa yolunda Dünya'nın yakınından geçerek hız kazandı",
-     "ozet": "Scientific American'a göre araç, yaklaşık 2.000 mil yakınından geçerek Jüpiter'in buzlu uydusuna yaptığı yolculuk için hız kazandı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Scientific American",
-       "link": "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/"
-      }
-     ]
-    },
-    {
-     "baslik": "Endonezya'da insanların hayvan taşıdığına dair en eski kanıt bulundu",
-     "ozet": "New Scientist'e göre 42.000 yıl önce valabiler Yeni Gine ve Avustralya'dan Endonezya'daki bir adaya yerleşti; araştırmacılar bunu insanların hayvanları taşıdığının en eski kanıtı olarak sunuyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-      }
-     ]
-    },
-    {
-     "baslik": "Guatemala'da bozulmamış iki kraliyet Maya mezarı bulundu",
-     "ozet": "DW English ve Ars Technica'ya göre keşif, Maya tarihinin önemli bir dönemine ilişkin tartışmaya ışık tutabilir.",
+     "baslik": "Guatemala unveils discovery of rare intact Maya royal tombs",
+     "ozet": "Two Maya royal tombs have been found intact beneath an ancient palace in Guatemala. The discovery offers a rare glimpse into the lives of rulers in a city that archeologists had known little about…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -493,6 +246,210 @@
        "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
       }
      ]
+    },
+    {
+     "baslik": "Norway: Nobel Peace Prize chair set to be replaced",
+     "ozet": "A rare shake-up on the Nobel Peace Prize committee has drawn scrutiny just days before the award ceremony in Oslo. Donald Trump, who says he deserves the award, said the move shows the prize is…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+     "ozet": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "US administration officials met with signers of AI accord on Thursday",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "Oil extends decline as rising US supply offsets Middle East disruptions",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+     "ozet": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi/4147079"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/togg-hisselerinin-tvf-ye-devir-sureci-tamamlandi-3796485"
+      }
+     ]
+    },
+    {
+     "baslik": "İstanbul Havalimanı ekimdeki yolcu trafiğiyle Avrupa'nın zirvesinde",
+     "ozet": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-ekimdeki-yolcu-trafigiyle-avrupanin-zirvesinde/4147120"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin'den \"borca dayalı yapay zeka yatırımlarının küresel finansal risk oluşturabileceği\" uyarısı",
+     "ozet": "Çin Merkez Bankası (PBoC) Başkanı Pan Gongşıng, yüksek riskli borçlanmaya dayanan yapay zeka yatırımlarının küresel finansal risk oluşturabileceği uyarısında bulundu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/cinden-borca-dayali-yapay-zeka-yatirimlarinin-kuresel-finansal-risk-olusturabilecegi-uyarisi/4147107"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI and Anthropic disclosures triggered US encryption warning",
+     "ozet": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "The incredible inefficiency of global trade",
+     "ozet": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Özel gereksinimli bireylerin bilimle buluşmasını destekleyen programın 5. çağrı dönemi başladı",
+     "ozet": "Sanayi ve Teknoloji Bakanı Kacır, özel gereksinimli bireylerin bilimle buluşmasını destekleyen \"TÜBİTAK Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programı\"nın 5.…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ozel-gereksinimli-bireylerin-bilimle-bulusmasini-destekleyen-programin-5-cagri-donemi-basladi/4147215"
+      }
+     ]
+    },
+    {
+     "baslik": "A rare runaway pulsar hurtles away from home",
+     "ozet": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Nature",
+       "link": "https://www.nature.com/articles/d41586-026-03915-1"
+      }
+     ]
+    },
+    {
+     "baslik": "Tech is on high alert over encryption threats—here’s what you need to know",
+     "ozet": "On Wednesday the NSA said that organizations need to immediately upgrade their encryption systems to new quantum-proof techniques",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/"
+      }
+     ]
+    },
+    {
+     "baslik": "These tiny bobtail squid have a bizarre method for growing their brains",
+     "ozet": "Scientists saw how hummingbird bobtail squid grow brains so quickly—they build the cells in specialized “neural fountains”",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/"
+      }
+     ]
+    },
+    {
+     "baslik": "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa",
+     "ozet": "The spacecraft is flying within roughly 2,000 miles of the planet’s surface to pick up speed for its two-billion-mile voyage",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/"
+      }
+     ]
     }
    ]
   },
@@ -501,28 +458,35 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "İngiltere'de grip erken ve sert geliyor",
-     "ozet": "BBC'ye göre İngiltere'de hastane vakaları geçen yılın iki katı düzeyinde. İskoçya'daki bir sağlık kurulu, Kasım'ın son haftasında vakaların yaklaşık yüzde 40 artmasının ardından zorunlu maske uygulamasını yeniden getirdi.",
+     "baslik": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+     "ozet": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "ABD'de her üç yetişkinden biri maliyet nedeniyle tıbbi bakımdan vazgeçti",
-     "ozet": "STAT News'in aktardığı ankete göre ABD'li yetişkinlerin yaklaşık üçte biri son üç ayda kendisi ya da hane üyesi için gerekli tedaviyi maliyet nedeniyle ertelediğini bildirdi.",
+     "baslik": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+     "ozet": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss"
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Maternity hospital whistleblowers to meet committee",
+     "ozet": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -533,28 +497,39 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "EuroLeague: Fenerbahçe Kızılyıldız'ı yendi, Anadolu Efes Valencia'ya kaybetti",
-     "ozet": "15. haftada Fenerbahçe Tarfin, Kızılyıldız'ı 95-85 yenerken Anadolu Efes sahasında Valencia Basket'e 79-78 yenildi.",
+     "baslik": "Bergvall rescues a point for Spurs against Fulham",
+     "ozet": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report"
+      }
+     ]
+    },
+    {
+     "baslik": "Fenerbahçe Tarfin, Kızılyıldız'ı 95-85 mağlup etti",
+     "ozet": "Basketbol Avrupa Ligi'nin 15. haftasında Fenerbahçe Tarfin, sahasında Kızılyıldız'ı 95-85 mağlup etti.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
        "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-kizilyildizi-95-85-maglup-etti/4147268"
-      },
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-valencia-baskete-79-78-maglup-oldu/4147252"
       }
      ]
     },
     {
-     "baslik": "Ziraat Türkiye Kupası: Gençlerbirliği başkent derbisini kazandı",
-     "ozet": "Gençlerbirliği, 4. eleme turunda MKE Ankaragücü'nü 3-1 yenerek 5. tura yükseldi.",
+     "baslik": "Anadolu Efes, sahasında Valencia Basket'e 79-78 mağlup oldu",
+     "ozet": "Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında Anadolu Efes, sahasında İspanya ekibi Valencia Basket'e 79-78 mağlup oldu.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-5-eleme-turuna-yukseldi/4147123"
+       "link": "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-valencia-baskete-79-78-maglup-oldu/4147252"
       }
      ]
     }
@@ -565,31 +540,19 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "Michelin Rehberi'nin Türkiye seçkisi açıklandı",
-     "ozet": "Michelin Rehberi'nin Türkiye'nin 7 bölgesini kapsayan ilk seçkisi Kültür ve Turizm Bakanı Ersoy'un katılımıyla açıklandı; Bloomberg HT'ye göre seçkide 286 restoran yer aldı.",
-     "etiket": "teyitli",
+     "baslik": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı",
+     "ozet": "Dünyanın prestijli restoran değerlendirme sistemlerinden Michelin Rehberi'nin Türkiye'nin 7 bölgesini kapsayan 2027 seçkisi, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un katılımıyla düzenlenen…",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Kültür-Sanat",
        "link": "https://www.aa.com.tr/tr/kultur/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi/4147235"
-      },
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-michelin-rehberinin-ilk-ulusal-seckisi-bolgesel-cesitliligi-uluslararasi-olcekte-gorunur-kilacak/4147121"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/michelin-rehberi-nin-ilk-ulusal-turkiye-seckisinde-286-restoran-yer-aldi-3796509"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/kultur-sanat/michelin-rehberinde-turkiye-icin-yeni-donem-286-restoran-listeye-girdi-19u-yildiz-aldi-haberi-849833"
       }
      ]
     },
     {
-     "baslik": "'Yolu Taş Konak'tan Geçenler' sergisi açıldı",
-     "ozet": "Türk edebiyatının beş önemli isminin mirasını ve dönemin yaşam kültürünü buluşturan sergi Nişantaşı'ndaki Kalyon Kültür'de ziyarete açıldı.",
+     "baslik": "\"Yolu Taş Konak'tan Geçenler\" sergisi Kalyon Kültür'de açıldı",
+     "ozet": "Türk edebiyatının beş önemli isminin mirasını ve dönemin yaşam kültürünü buluşturan \"Yolu Taş Konak'tan Geçenler\" sergisi, Nişantaşı'ndaki Kalyon Kültür ev sahipliğinde ziyarete açıldı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
@@ -604,58 +567,57 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43123585",
-   "dergi": "JAMA network open",
+   "pmid": "43132084",
+   "baslik_en": "Autism.",
+   "baslik_tr": "Autism.",
+   "dergi": "Lancet (London, England)",
    "yazarlar": [
-    "Zeinomar N",
-    "Liao Y",
-    "Genkinger JM",
+    "Lord C",
+    "Kim SH",
+    "Page NF",
     "et al."
    ],
-   "tur": "Prospektif kohort çalışması",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43123585/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47170",
-   "baslik_en": "Polygenic Risk Scores and Prognosis in Women With Invasive Breast Cancer.",
-   "baslik_tr": "Poligenik Risk Skorları ve İnvaziv Meme Kanserli Kadınlarda Prognoz",
-   "ozet_en": "Researchers followed 2,977 women with invasive breast cancer from six registry sites for a median of 17 years. A higher score built to capture tumor aggressiveness (PRS76) was linked to higher-grade and hormone-receptor-negative tumors. A broader risk score (PRS313) was associated with a higher risk of a second breast cancer, but not with all-cause mortality.",
-   "ozet_tr": "Araştırmacılar, altı kayıt merkezinden 2.977 invaziv meme kanserli kadını ortalama 17 yıl izledi. Tümör saldırganlığını yakalamak için geliştirilen skor (PRS76) daha yüksek dereceli ve hormon reseptörü negatif tümörlerle ilişkiliydi. Daha geniş risk skoru (PRS313) ikinci bir meme kanseri riskinin artmasıyla ilişkiliydi, ancak tüm nedenlere bağlı ölümle ilişkili değildi.",
-   "neden_onemli": "Genetik risk skorlarının, tedavi sonrası takibin kişiselleştirilmesinde rol oynayıp oynayamayacağına ışık tutuyor."
+   "tur": "Review",
+   "ozet_en": "In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms.",
+   "ozet_tr": "In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132084/",
+   "doi": "https://doi.org/10.1016/S0140-6736(26)01545-X"
   },
   {
-   "pmid": "43117734",
-   "dergi": "JAMA network open",
+   "pmid": "43127045",
+   "baslik_en": "Generation and measurement of rarefaction shock waves in dense vapours.",
+   "baslik_tr": "Generation and measurement of rarefaction shock waves in dense vapours.",
+   "dergi": "Nature",
    "yazarlar": [
-    "Wallach S",
-    "Lamb MR",
-    "Heck CJ",
-    "et al."
+    "Colonna P",
+    "Medipati C",
+    "Mercier B"
    ],
-   "tur": "Kesitsel analiz",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117734/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.46100",
-   "baslik_en": "Predictive Performance of World Health Organization PrEP Eligibility Guidelines in Southern Africa.",
-   "baslik_tr": "Güney Afrika'da DSÖ HIV Ön Korunma (PrEP) Uygunluk Kılavuzlarının Öngörü Performansı",
-   "ozet_en": "Using pooled survey data from 44,137 people in five southern African countries, the study tested how well WHO 2016 and 2021 PrEP eligibility criteria identify people at risk of HIV. The criteria made most people eligible but had low predictive performance for recent or new HIV infections. Awareness of PrEP was low and no one with a recent infection reported using it, although many said they would take it.",
-   "ozet_tr": "Beş güney Afrika ülkesinden 44.137 kişilik havuzlanmış anket verisi kullanılarak DSÖ'nün 2016 ve 2021 PrEP uygunluk ölçütlerinin HIV riski taşıyanları ne kadar iyi belirlediği test edildi. Ölçütler çoğu kişiyi uygun saydı, ancak yeni ya da yakın zamanlı enfeksiyonları öngörmede düşük performans gösterdi. PrEP farkındalığı düşüktü ve yakın zamanda enfekte olanların hiçbiri kullanıyor değildi; buna karşın birçoğu kullanmaya istekli olduğunu söyledi.",
-   "neden_onemli": "HIV'den korunma programlarında doğru kişilere ulaşmanın mevcut ölçütlerle güç olduğunu gösteriyor."
+   "tur": "",
+   "ozet_en": "Gas dynamics is a mature science, yet some of its questions still remain unanswered. In 1942, Hans Bethe treated the general theory of shock waves1. In 1946, Yakov Zel'dovich independently addressed the same subject2,3. Both highlighted that rarefaction shock waves may form in fluids featuring large heat capacity, in thermodynamic states close to the vapour-liquid critical point. This is impossible for any other fluid, including air or steam. In the 1970s, Philip Thompson refined the theory and initiated the systematic study of nonclassical gas dynamics4,5, but experimental evidence remained elusive.",
+   "ozet_tr": "Gas dynamics is a mature science, yet some of its questions still remain unanswered. In 1942, Hans Bethe treated the general theory of shock waves1. In 1946, Yakov Zel'dovich independently addressed the same subject2,3. Both highlighted that rarefaction shock waves may form in fluids featuring large heat capacity, in thermodynamic states close to the vapour-liquid critical point. This is impossible for any other fluid, including air or steam. In the 1970s, Philip Thompson refined the theory and initiated the systematic study of nonclassical gas dynamics4,5, but experimental evidence remained elusive.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127045/",
+   "doi": "https://doi.org/10.1038/s41586-026-11310-z"
   },
   {
-   "pmid": "43123587",
-   "dergi": "JAMA network open",
+   "pmid": "43131359",
+   "baslik_en": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago.",
+   "baslik_tr": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago.",
+   "dergi": "Science (New York, N.Y.)",
    "yazarlar": [
-    "Montgomery BW",
-    "McGuire FH",
-    "Hawkins TR",
+    "Kaharudin HAF",
+    "Kealy S",
+    "Helgen KM",
     "et al."
    ],
-   "tur": "Kesitsel çalışma",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43123587/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.46912",
-   "baslik_en": "Social Determinants of Health Groupings and Health Outcomes Among Hispanic and Latino Adults in the All of Us Research Program.",
-   "baslik_tr": "ABD'li Hispanik ve Latin Yetişkinlerde Sağlığın Sosyal Belirleyicileri Grupları ve Sağlık Sonuçları",
-   "ozet_en": "The study analysed 25,299 Hispanic and Latino adults in the All of Us program and found four groups defined by US nativity and material and social resources. Obesity, type 2 diabetes and depression prevalence differed substantially between these groups. As a cross-sectional analysis, it shows associations, not causes.",
-   "ozet_tr": "Çalışma, All of Us programındaki 25.299 Hispanik ve Latin yetişkini inceledi ve ABD doğumlu olma ile maddi-sosyal kaynaklara göre tanımlanan dört grup buldu. Obezite, tip 2 diyabet ve depresyon yaygınlığı bu gruplar arasında belirgin biçimde farklıydı. Kesitsel bir analiz olduğundan nedensellik değil, ilişki gösterir.",
-   "neden_onemli": "Etnik kökene göre toplu değerlendirme yerine sosyal koşulların da dikkate alınması gerektiğini vurguluyor."
+   "tur": "",
+   "ozet_en": "How early humans successfully colonized remote oceanic islands remains a central question in human evolution. The islands of southern Wallacea required repeated crossings of deep-water barriers and offered limited terrestrial resources. We report abundant remains of two wallaby species (Notamacropus agilis and Thylogale sp.) from Elivavan rock-shelter on Fordata Island (Tanimbar) securely dated to about 42,000 years ago and associated with the earliest human occupation of the island. These taxa are endemic to Sahul and are poor over-water dispersers, making natural colonization improbable.",
+   "ozet_tr": "How early humans successfully colonized remote oceanic islands remains a central question in human evolution. The islands of southern Wallacea required repeated crossings of deep-water barriers and offered limited terrestrial resources. We report abundant remains of two wallaby species (Notamacropus agilis and Thylogale sp.) from Elivavan rock-shelter on Fordata Island (Tanimbar) securely dated to about 42,000 years ago and associated with the earliest human occupation of the island. These taxa are endemic to Sahul and are poor over-water dispersers, making natural colonization improbable.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131359/",
+   "doi": "https://doi.org/10.1126/science.aeh5214"
   }
  ]
 }
