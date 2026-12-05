@@ -1,0 +1,649 @@
+{
+ "tarih": "2026-12-05",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Trump, Michael Waltz'u Beyaz Saray basın sekreteri olarak atadı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "F-16 savaş uçağı Hürmüz Boğazı'nda düşüyor ve drone botu pilotun kurtarılmasına yardım ediyor",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "ABD Ordusu, Fort Hood saldırganı Nidal Hasan'ı infaz etmeye hazırlanıyor",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Nvidia CEO'su Huang'ın ABD Temsilciler Meclisi ifadesinden çıkarımlar",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Militanlar Barrick'in Pakistan'daki altın madeninde 5 kişiyi öldürdü, yabancı rehineler tutuldu, 950 kişi kurtarıldı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu",
+     "ozet": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer 4 Aralık akşam saatlerinde 4 Temmuz 2025'ten…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/son-dakika-tunc-soyer-e-tahliye-karari-p386835"
+      }
+     ]
+    },
+    {
+     "baslik": "Tahtakale kahvehanelerinden dünyaya: Türk kahvesiyle 5 asır",
+     "ozet": "Bugün Dünya Türk Kahvesi Günü. Yemen'den İstanbul'a saraydan kahvehaneye uzanan Türk kahvesi, konuşmanın ve birlikte durmanın ritmiydi. Yasaklandı ama toplumsal hafızada kök saldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/tahtakale-kahvehanelerinden-dünyaya-türk-kahvesiyle-5-asır/a-74663431?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/fatih-te-dunya-turk-kahvesi-ve-kulturu-gunu-kutlandi-3932579"
+      }
+     ]
+    },
+    {
+     "baslik": "Gazeteci Kürşad Oğuz ev hapsi şartıyla serbest bırakıldı",
+     "ozet": "Halk TV'ye yönelik üçüncü dalga operasyonda Yunanistan dönüşü gözaltına alınan gazeteci Kürşad Oğuz, ev hapsi ve yurt dışına çıkış yasağı şeklinde adli kontrol tedbirleri uygulanarak serbest…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/gazeteci-kürşad-oğuz-ev-hapsi-şartıyla-serbest-bırakıldı/a-80125653?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/kursad-oguz-ev-hapsiyle-serbest-43402168"
+      }
+     ]
+    },
+    {
+     "baslik": "Rojin Kabaiş soruşturmasında \"feth-i kabir\" yapılarak \"diatom testi\" talebi",
+     "ozet": "Rojin Kabaiş’in ölümüne ilişkin yürütülen soruşturmanın geldiği aşama, Diyarbakır’da düzenlenen basın toplantısında kamuoyuyla paylaşıldı. Ailenin avukatı Abdurrahman Karabulut, soruşturma…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786101/haber/rojin-kabai%C5%9F-soru%C5%9Fturmas%C4%B1nda-feth-i-kabir-yap%C4%B1larak-diatom-testi-talebi"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/rojin-kabais-sorusturmasinda-yeni-gelisme-mezari-acilabilir-diatom-testi-yapilacak-mi-2562214"
+      }
+     ]
+    },
+    {
+     "baslik": "Brezilya basını Fenerbahçe'nin Arda Turan'ın yıldızına teklifini duyurdu!",
+     "ozet": "Ara transfer döneminde orta sahasını güçlendirmek isteyen Fenerbahçe, Arda Turan'ın teknik direktörlüğünü yaptığı Shakhtar Donetsk'te forma giyen Marlon Gomes için teklifini hazırladı. Brezilya…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/brezilya-basini-fenerbahcenin-arda-turanin-yildizina-teklifini-duyurdu-43402355"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUtGMFJ6OWM2ODBab1NrMTdPVjgwYmlSV3RBbWRuUkxvektwamR6cVNPcV9lV2FEOFc0LXJqbHFjOFlFY0xlb0t1Vm1qT05sb1poeTRyR2tqM0h6SXlQQ3U2RzNwZDlkSUVnbjFkV2lHc0xuRExhczFudFo3RFhFajhTUXRMMjRUMU4xSkd5amk1ejRsbmpuOXlzNDMzNHFyNEotQkRrall1U2R3RS1VTWZGeGJWYUEy?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Beşiktaş-Panathinaikos maçı sonrası kavga: 1'i polis 4 yaralı",
+     "ozet": "Zeytinburnu’nda Beşiktaş ile Panathinaikos arasında oynanan basketbol maçının ardından rakip taraftarlar arasında çıkan kavgada 1’i polis 4 kişi hafif yaralandı. Polis ekipleri, kavgaya karıştığı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/besiktas-panathinaikos-maci-sonrasi-kavga-1i-polis-4-yarali-43402176"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/besiktaspanathinaikos-maci-sonrasi-ortalik-karisti-1i-polis-4-yarali-p386861"
+      }
+     ]
+    },
+    {
+     "baslik": "Sibirya etkisi! İstanbul'a kar geliyor: AKOM hangi saatlerde kar yağacağını açıkladı! 3 güne dikkat: Yağmur, kar ve fırtına...",
+     "ozet": "Meteoroloji Genel Müdürlüğü tarafından yapılan son tahminlere göre yurdun büyük bölümünde yağışlı hava etkili olacak. Doğu Marmara'nın yüksekleri ile Kuzey ve doğu kesinlerde karla karışık yağmur ve…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/sibirya-etkisi-istanbula-kar-geliyor-akom-hangi-saatlerde-kar-yagacagini-acikladi-3-gune-dikkat-yagmur-kar-ve-firtina-43402179"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX1pMTy1tdWw3aVlXeHJBZlRlRGE0N1JHVHlDQ283Q3RSejFrY0JjRnAyUmVkZmE0cWVJd3BPcTVQWkIxRVZ3dFpSTEo2RUZqLUlJXzFSQ3YtdkVHOTV1S0ptWm1maUE4QVlUSThUYXNzcXUtSndvaEw3Rk9lbHNHb2NFM2hWYTRQZjdLNUdZZjNzREVROF93RV9jMkRrVXY1bklyZDZBLU1YSWVnYzBDMXBLVU4xQVdZVkU4VzNSZzVwSmlBTjFlenNaUWRLeXh3RmFiRDk2V2VsLUp0UVkxOEg4emdyMWd6MlkxOFFCUDAyYXM?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Trump, John Wayne havaalanı anlaşmazlığının ardından zirveye çıkan Kaliforniya ormanının adını değiştiren emirleri imzaladı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Köpeğiyle uçan Kanadalı pilot, Havana'da serbest seçim çağrısı yapan broşürler attı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnU4eHhQdDFnSURqMWpQUWc2cjdGZjRhVjFkZlZSOE5fWFJNV3I2ZlJhb0F1QkpnVndJSUtOWDRkWlAxSHpUZXctbDdkUTBOaXFRZ3Q4Z0tDZTFqRFdGUTlSSjdKN2NFZHA2UU02RW1sRjRUdUZuMXF0WUthUm1OcUN0NFB3VG9CemFmRVIzdjZUSHRkb0E0?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump'ın eski danışmanı John Bolton, gizli materyalleri yanlış kullanmaktan dolayı hapse atıldı",
+     "ozet": "Trump'ın eski ulusal güvenlik danışmanı, üst düzey brifingler ve ailesiyle yapılan toplantıları kapsayan günlük kayıtlarını paylaştığı için altı ay hapis cezasına çarptırıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison"
+      }
+     ]
+    },
+    {
+     "baslik": "Ukrayna: AB, Rusya'nın son saldırılarının savaş suçu anlamına gelebileceğini söylüyor",
+     "ozet": "AB'nin üst düzey diplomatı, Rusya'nın Ukrayna'daki sivil hedeflere yönelik saldırılarının savaş suçu anlamına gelebileceğini söyledi. Bu arada Rusya, Ukrayna'yı işgal etmesinden bu yana 1,6 milyon askerin öldüğünü veya yaralandığını gördü.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+      }
+     ]
+    },
+    {
+     "baslik": "Barrow, Gambiya başkanlık seçimlerinde üçüncü dönem için aday",
+     "ozet": "Anketler, seçmenlerin enflasyona ve ülkenin istikrarsız elektrik arzına ilişkin artan endişelerine rağmen görevdeki Adama Barrow'un üçüncü seçim zaferine doğru ilerlediğini gösteriyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya yeni tartışmaları alevlendirirken Avrupa Ukrayna barış görüşmeleri için baskı yapıyor",
+     "ozet": "Avrupa bir kez daha Rusya'yı Ukrayna'daki savaşı sona erdirmek için müzakere masasına çağırıyor. Bu, bu hafta liderleri arasında olduğu iddia edilen bir konuşmanın Japonca bir transkriptinin ortaya çıkmasından sonra geldi…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/05/war-in-ukraine-moscow-uses-propaganda-to-push-europeans-out-of-peace-talks_6795836_4.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Mangione, ABD'li yargıçtan CEO cinayeti nedeniyle 25 yıldan fazla olmamak üzere hapis cezası istedi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "ABD hisse senedi piyasalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
+     "ozet": "ABD borsalarında hisse senetlerinin haftanın 5 günü, günde 23 saat işlem görmesine olanak tanıyacak yeni dönemin yatırımcılara esneklik sağlamasının yanı sıra piyasa işleyişinde çeşitli zorlukları…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/abd-hisse-senedi-piyasalarinda-haftanin-5-gunu-23-saat-islem-donemi-basliyor/4148646"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-borsalarinda-haftanin-5-gunu-23-saat-islem-donemi-basliyor-3796697"
+      }
+     ]
+    },
+    {
+     "baslik": "Başkentten 11 ayda 17,6 milyar dolarlık ihracat",
+     "ozet": "Ankara'dan bu yılın 11 aylık döneminde yapılan ihracat, geçen yılın aynı dönemine göre yüzde 21,9 artarak 17 milyar 647 milyon 663 bin dolara yükseldi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/baskentten-11-ayda-17-6-milyar-dolarlik-ihracat/4148660"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/bakan-bolat-mal-ve-hizmet-ihracatinda-415-milyar-dolara-ulastik-haberi-849987"
+      }
+     ]
+    },
+    {
+     "baslik": "Dış ticaret mevzuatına aykırı davranan firmalara 11 ayda 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
+     "ozet": "Ticaret Bakanlığı bu yılın 11 ayında dış ticaret işlemleri kapsamında yapılan sonradan ve ikincil kontrol denetimleri sonucunda toplam 18,6 milyar liralık ek tahakkuk ve ceza kararı düzenlendiğini…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/dis-ticaret-mevzuatina-aykiri-davranan-firmalara-11-ayda-18-6-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi/4148587"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/dis-ticarette-usulsuz-isleme-18-6-milyar-liralik-ceza-3796692"
+      }
+     ]
+    },
+    {
+     "baslik": "Alaçatı Rüzgar Enerjisi Santrali yerli türbinlerle yenilendi",
+     "ozet": "Türkiye'nin ilk rüzgar enerjisi santrallerinden biri olan İzmir'deki Alaçatı Rüzgar Enerjisi Santrali'nde (RES), Elektrik Üretim AŞ (EÜAŞ) ve ASELSAN iş birliğiyle ekonomik ömrünü tamamlayan 12…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/alacati-ruzgar-enerjisi-santrali-yerli-turbinlerle-yenilendi/4148739"
+      }
+     ]
+    },
+    {
+     "baslik": "Erzurum'da 2. Palandöken Ekonomi Forumu başladı",
+     "ozet": "Cumhurbaşkanlığı himayesinde Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/erzurumda-2-palandoken-ekonomi-forumu-basladi/4148776"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "GÖKTÜRK-1 uydusu, 10 yılda Dünya'nın etrafında 53 bin 400 tur attı",
+     "ozet": "Milli Savunma Bakanlığı (MSB), GÖKTÜRK-1 uydusunun uzaydaki görevi esnasında 10 yılda Dünya'nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-uydusu-10-yilda-dunyanin-etrafinda-53-bin-400-tur-atti/4148891"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin bağlantılı hackerların, yapay zeka kullanarak bazı ABD kurumlarına sızmış olabileceği iddiası",
+     "ozet": "Çin bağlantılı hackerların, CIA ve FBI tarafından kullanılan ağlar da dahil olmak üzere, ABD hükümetinin bilgisayar sistemlerine son dönemde düzenlenen sızma olaylarının sorumlusu olabilecekleri…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745"
+      }
+     ]
+    },
+    {
+     "baslik": "\"Dijital etki\"nin gelecek 5-10 yılın gündeminde yer alması bekleniyor",
+     "ozet": "Platin Dergisi Genel Yayın Yönetmeni Bahar Akgün, 2027 ve sonrasına dijital etki yatırımlarıyla yön veren şirketlerin damga vuracağını gördüklerini belirterek, \"Bence dijital etki 5-10 senenin en…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/dijital-etkinin-gelecek-5-10-yilin-gundeminde-yer-almasi-bekleniyor/4148655"
+      }
+     ]
+    },
+    {
+     "baslik": "Ford Aralık 2026 Fiyat Listesi",
+     "ozet": "Ford Aralık 2026 fiyat listesi açıklandı. Capri, Explorer, Puma, Puma Gen-E, Kuga modellerinin güncel fiyatları Webtekno'da!",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/ford-aralik-2026-fiyat-listesi-h230030.html"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI, Poincaré varsayımının yapay zekaya düşmesiyle başka bir matematik atılımı olduğunu iddia ediyor",
+     "ozet": "Doğa, Çevrimiçi yayınlandı: 05 Aralık 2026; doi:10.1038/d41586-026-03994-0 OpenAI, bir yapay zeka modelinin topolojide uzun süredir devam eden bir varsayımı tersine çevirdiğini ve sonuçların şu şekilde olması halinde asırlık bir destanı sonlandırdığını söylüyor:",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Nature",
+       "link": "https://www.nature.com/articles/d41586-026-03994-0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "NHS tarafından görevden alınan yedi hastanın ölümüyle bağlantılı kalp cerrahı",
+     "ozet": "Bir soruşturma, Karen Booth'un gerçekleştirecek kadar yetenekli olmadığı operasyonları yürüttüğünü ortaya çıkardı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Seyahat etmeyi ve maraton koşmayı planladım, sonra bağırsak hastalığı beni hayatım için savaşmaya bıraktı",
+     "ozet": "Megan Turnpenney bu durumla mücadele ederken günde 30 defaya kadar tuvalete ihtiyaç duymak zorunda kaldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Çıplak parmaklı boksör, dövüş sırasında yere yığılarak hayatını kaybetti",
+     "ozet": "Polonyalı çıplak parmaklı boksör Janusz Magdon, Jordy Famboum'a karşı verdiği mücadele sırasında yere yığılarak hayatını kaybetti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout"
+      }
+     ]
+    },
+    {
+     "baslik": "Bancroft, Cummins sorunlarına rağmen Test çekişmesinde",
+     "ozet": "Avustralya antrenörü Andrew McDonald, Cameron Bancroft'un, Pat Cummins ile zımpara skandalı nedeniyle yaşadığı sorunlara rağmen Yeni Zelanda Test serisi için değerlendirme aşamasında olduğunu söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/05/cameron-bancroft-australia-test-cricket-team-friction-mcdonald"
+      }
+     ]
+    },
+    {
+     "baslik": "Konyaspor konuk ettiği Gaziantep FK'yi 2 golle yendi",
+     "ozet": "Trendyol Süper Lig'in 14. haftasında TÜMOSAN Konyaspor, konuk ettiği Gaziantep FK'yi 2-0 mağlup etti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/konyaspor-konuk-ettigi-gaziantep-fkyi-2-golle-yendi/4148843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "TRT Çocuk Sinema Kuşağı, hafta sonları çocukları ve aileleri ekran başına davet ediyor",
+     "ozet": "TRT'nin gişede izlenme rekorları kıran sinema filmleri ve sevilen çocuk filmlerinden oluşan \"TRT Çocuk Sinema Kuşağı\", her cumartesi saat 20.05'te ve her pazar saat 10.30'da izleyicilerle buluşacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/trt-cocuk-sinema-kusagi-hafta-sonlari-cocuklari-ve-aileleri-ekran-basina-davet-ediyor/4148902"
+      }
+     ]
+    },
+    {
+     "baslik": "Müzik ve sinema, ikinci kez \"Long Play Müzik Filmleri Festivali\"nde buluşacak",
+     "ozet": "Müzik ve sinemayı ortak anlatıda buluşturan Long Play Müzik Filmleri Festivali, bu yıl ikinci kez 12-13 Aralık tarihinde sinema ve müzikseverlerle buluşmaya hazırlanıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/muzik-ve-sinema-ikinci-kez-long-play-muzik-filmleri-festivalinde-bulusacak/4148670"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43131358",
+   "baslik_en": "Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides.",
+   "baslik_tr": "α-oksi amidlerin asimetrik C-H aktivasyonundan elde edilen kiral üçüncül alkoller ve epoksitler.",
+   "dergi": "Science (New York, N.Y.)",
+   "yazarlar": [
+    "Lu P",
+    "Li Z",
+    "Ouyang Y",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "The stereoselective construction of tertiary alcohols remains a fundamental challenge. Here, we present a versatile carbon-hydrogen (C-H) activation platform that enables enantioselective synthesis of diverse chiral tertiary alcohols from a strategic scaffold. Using a single privileged chiral palladium (Pd) catalyst, seven enantioselective desymmetrizing transformations were developed for simple amides with an α-carbon bearing two methyl groups and an ether or free hydroxyl: β-C-H-arylation, -cyclization, -olefination, -fluorination, -carbonylation, and -nitrooxylation as well as C-H-epoxidation.",
+   "ozet_tr": "Üçüncül alkollerin stereoselektif yapısı temel bir zorluk olmaya devam etmektedir. Burada, stratejik bir iskeleden çeşitli kiral tersiyer alkollerin enantioselektif sentezini mümkün kılan çok yönlü bir karbon-hidrojen (C-H) aktivasyon platformu sunuyoruz. Tek ayrıcalıklı bir kiral paladyum (Pd) katalizörü kullanılarak, iki metil grubu ve bir eter veya serbest hidroksil taşıyan bir a-karbona sahip basit amitler için yedi enantiyoseçici simetri bozma dönüşümü geliştirildi: β-C-H-arilasyon, -siklizasyon, -olefinasyon, -florinasyon, -karbonilasyon ve -nitrooksilasyonun yanı sıra C-H-epoksidasyon.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131358/",
+   "doi": "https://doi.org/10.1126/science.aeh7574"
+  },
+  {
+   "pmid": "43127038",
+   "baslik_en": "A cortical basis for perception of internal gut sensations.",
+   "baslik_tr": "İç bağırsak duyularının algılanması için kortikal bir temel.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Rafael O",
+    "Shtiglitz S",
+    "Miller J",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Interoception, the sensing of internal bodily signals, is essential for brain-body interactions and shapes emotion, cognition and behaviour1-5. Subconscious internal signals, including heartbeats or stomach fullness, can rise to conscious awareness, and this process can improve with practice. Disrupted interoception is emerging as a common deficit in diverse psychiatric disorders2,6,7. Nevertheless, we still lack a fundamental understanding of the neurobiological basis of perception and conscious reporting of internal sensations.",
+   "ozet_tr": "Dahili bedensel sinyallerin algılanması anlamına gelen iç algılama, beyin-beden etkileşimleri için gereklidir ve duygu, biliş ve davranışı şekillendirir1-5. Kalp atışları veya mide doluluğu gibi bilinçaltı içsel sinyaller bilinçli farkındalığa yükselebilir ve bu süreç pratikle gelişebilir. İç algılamanın bozulması, çeşitli psikiyatrik bozukluklarda yaygın bir eksiklik olarak ortaya çıkmaktadır2,6,7. Bununla birlikte, içsel duyumların algılanması ve bilinçli olarak raporlanmasının nörobiyolojik temelleri konusunda hâlâ temel bir anlayışa sahip değiliz.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127038/",
+   "doi": "https://doi.org/10.1038/s41586-026-11340-7"
+  },
+  {
+   "pmid": "43127041",
+   "baslik_en": "Dopamine reward transients calibrate movement timing via next-trial updates.",
+   "baslik_tr": "Dopamin ödülü geçici durumları, bir sonraki deneme güncellemeleri aracılığıyla hareket zamanlamasını kalibre eder.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Hamilos AE",
+    "Wijsman IC",
+    "Ding Q",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Dopamine neurons have seemingly distinct roles in reinforcement1-3, motivation4,5 and movement6,7, and dopamine-modulating therapies relieve symptoms across a puzzling spectrum of neurological and psychiatric symptoms8. Yet, the relationship among these roles is unclear. Here we show that the tripartite functions of dopamine in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move, a measure of vigour. Using a self-timed movement task, we found that single exposures to dopamine-reward transients (both endogenous and exogenously induced) exerted next-trial updates to movement timing in an unexpected manner.",
+   "ozet_tr": "Dopamin nöronlarının görünüşte güçlendirme1-3, motivasyon4,5 ve hareket6,7'de farklı rolleri vardır ve dopamin modüle edici tedaviler nörolojik ve psikiyatrik semptomların şaşırtıcı bir spektrumunda semptomları hafifletir8. Ancak bu roller arasındaki ilişki belirsizdir. Burada, farelerde dopaminin üçlü fonksiyonlarının, fazik striatal dopaminin, bir canlılık ölçüsü olan hareket etme eğilimini hızla ve ısrarla yeniden kalibre ettiği bir süreçle nedensel olarak bağlantılı olduğunu gösteriyoruz. Kendi kendine zamanlanmış bir hareket görevi kullanarak, dopamin ödülü geçici durumlarına (hem endojen hem de eksojen olarak indüklenen) tekli maruz kalmanın, bir sonraki denemede hareket zamanlamasına beklenmedik bir şekilde güncellemeler uyguladığını bulduk.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127041/",
+   "doi": "https://doi.org/10.1038/s41586-026-11286-w"
+  }
+ ]
+}
