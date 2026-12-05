@@ -1,117 +1,113 @@
 {
  "tarih": "2026-12-05",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "ABD'ye ait bir F-16'nın Hürmüz Boğazı yakınlarında düşmesi ve pilotun kurtarılması günün öne çıkan gelişmesi. Türkiye'de Tunç Soyer'in tahliyesi ve belediye davaları gündemde. Nvidia'nın CEO soruşturması nedeniyle raporunu geciktirmesi piyasaları etkilerken, Lagarde'ın Dünya Ekonomik Forumu başkanlığına seçilmesi ve İsrail'de Eisenkot'un hükümet kurma çabası öne çıkıyor.",
  "one_cikanlar": [
   {
-   "baslik": "İzleme Komisyonu ilk kez toplandı",
-   "ozet": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında kurulan \"İzleme Komisyonu\" ilk kez toplandı.",
-   "etiket": "teyitli",
+   "baslik": "ABD'ye ait F-16 Hürmüz Boğazı yakınlarında düştü; pilot kurtarıldı",
+   "ozet": "teyitli",
+   "etiket": [
+    "gundem_tr",
+    2
+   ],
    "kaynaklar": [
     {
-     "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/gundem/izleme-komisyonu-ilk-kez-toplandi-965452.html"
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/trump-hurmuz-bogazi-yakinlarinda-dusen-f-16nin-pilotunun-saglik-durumunun-iyi-oldugunu-soyledi/4148520"
     },
     {
      "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&at_campaign=rss"
     },
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/tbmm-i̇zleme-komisyonu-toplandı-nasıl-çalışacak/a-80142606?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-     "ad": "Medyascope",
-     "link": "https://medyascope.tv/2026/12/04/diploma-ortaligi-karistirmaya-devam-ediyor-haftaya-bakis-video/"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu: 'Nerede kalmıştık?'",
-   "ozet": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer 4 Aralık akşam saatlerinde 4 Temmuz 2025'ten…",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/04/eski-izmir-buyuksehir-belediyesi-baskani-tunc-soyer-hakkinda-tahliye-karari"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/resmi-ilanlar/istanbul-buyuksehir-belediye-baskanligi-encumen-mudurlugu-43400972"
-    },
-    {
-     "ad": "Sözcü",
-     "link": "https://www.sozcu.com.tr/son-dakika-tunc-soyer-e-tahliye-karari-p386835"
-    },
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/kooperatif-davası-tunç-soyer-ve-13-sanık-hakkında-tahliye-kararı/a-80146520?maca=tur-rss-tur-all-1495-rdf"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "ABD Yüksek Mahkemesi, Fort Hood saldırganının idamının önünü açtı",
-   "ozet": "",
-   "etiket": "teyitli",
-   "kaynaklar": [
     {
      "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
-    },
-    {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5"
-    },
-    {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
     },
     {
      "ad": "DW English",
-     "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf"
+     "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Bölgedeki ABD-İran gerginliği sürerken yaşanan olay, Hürmüz'deki deniz trafiği ve enerji piyasaları açısından yakından izleniyor."
   },
   {
-   "baslik": "ABD'li yargıç, Kennedy Center'ın Trump'ın tadilatı nedeniyle kapatılmasına izin verdi",
-   "ozet": "",
-   "etiket": "teyitli",
+   "baslik": "Tunç Soyer ve 13 sanık hakkında tahliye kararı",
+   "ozet": "teyitli",
+   "etiket": [
+    "gundem_tr",
+    0
+   ],
    "kaynaklar": [
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/kooperatif-davası-tunç-soyer-ve-13-sanık-hakkında-tahliye-kararı/a-80146520?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786082/gaziemir-kooperatif-davas%C4%B1nda-tun%C3%A7-soyer%E2%80%99-de-aralar%C4%B1nda-bulundu%C4%9Fu-14-san%C4%B1k-hakk%C4%B1nda"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/04/gaziemir-kooperatif-davasi-tunc-soyerin-de-aralarinda-bulundugu-14-kisiye-tahliye/"
+    }
+   ],
+   "neden_onemli": "Başta CHP'li belediyeleri hedef alan davalardan biri olan kooperatif davasında önemli bir aşama."
+  },
+  {
+   "baslik": "Nvidia, CEO Huang soruşturması nedeniyle üç aylık raporunu zamanında sunamayacak",
+   "ozet": "teyitli",
+   "etiket": [
+    "ekonomi",
+    3
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+    },
+    {
+     "ad": "The Guardian Business",
+     "link": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+    },
     {
      "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1aQ0tVLVFBMldtYTNMcGR3dUUyLXI1V2ZlcjhOVHRIVFVlQnpuMVgtNjJaOTYtYUtxMUZ0ZTg0S0F6RDR0SHdld0g1MVBJX2E5YWkxX3RVLUd2eXFPR1FNT2pzb1R5MjdjdUQ5WkZ0OFg4OW9pUFd2RjViOFNyYmxuZFUwaEVUMXpJY0JZUEZqczhmSVlz?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5"
     },
     {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5"
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
-    },
-    {
-     "ad": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/nvidia-ceosu-huanga-senatoda-capraz-ates-43402124"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Dünyanın en değerli çip şirketlerinden birinde yönetişim krizi, yapay zekâ hisselerini ve ABD-Çin teknoloji rekabetini etkiliyor."
   },
   {
-   "baslik": "Davos zirvesine ev sahipliği yapacak Dünya Ekonomik Forumu'nun başkanlığına Christine Lagarde seçildi",
-   "ozet": "",
-   "etiket": "teyitli",
+   "baslik": "Lagarde, Dünya Ekonomik Forumu başkanlığına seçildi",
+   "ozet": "teyitli",
+   "etiket": [
+    "ekonomi",
+    0
+   ],
    "kaynaklar": [
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/04/christine-lagarde-dunya-ekonomik-forumunun-basina-secildi"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/04/dunya-ekonomik-forumu-christine-lagarde-baskanliga-aday-gosterildi"
+    },
     {
      "ad": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5"
@@ -125,15 +121,36 @@
      "link": "https://www.lemonde.fr/en/economy/article/2026/12/04/christine-lagarde-named-new-head-of-world-economic-forum_6795439_19.html"
     },
     {
-     "ad": "Al Jazeera",
-     "link": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf"
     },
     {
-     "ad": "Anadolu Ajansı Ekonomi",
-     "link": "https://www.aa.com.tr/tr/ekonomi/dunya-ekonomik-forumundan-avrupa-merkez-bankasi-baskani-lagardea-baskanlik-teklifi/4148290"
+     "ad": "Politico Europe",
+     "link": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
     }
+   ]
+  },
+  {
+   "baslik": "Eisenkot: Netanyahu'suz yeni hükümeti gelecek hafta açıklayacağım",
+   "ozet": "teyitli",
+   "etiket": [
+    "dunya",
+    18
    ],
-   "neden_onemli": ""
+   "kaynaklar": [
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/04/eisenkot-netanyahusuz-yeni-israil-hukumetini-gelecek-hafta-kuracagini-acikladi"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmd91el2vl73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Anadolu Ajansı Dünya",
+     "link": "https://www.aa.com.tr/tr/dunya/israilde-hukumet-kurma-gorevini-yuruten-eisenkot-gelecek-hafta-kabineyi-meclise-sunacagini-duyurdu/4148209"
+    }
+   ]
   }
  ],
  "bolumler": [
@@ -142,117 +159,72 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile görüştü",
-     "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefonda görüştü.",
-     "etiket": "teyitli",
+     "baslik": "Gazeteci Kürşad Oğuz'a ev hapsi ve yurt dışı çıkış yasağı",
+     "ozet": "teyitli",
+     "etiket": [
+      "gundem_tr",
+      1
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Mahkeme Eyüpsultan'daki 4. tur seçim kararını durdurdu",
+     "ozet": "teyitli",
+     "etiket": [
+      "gundem_tr",
+      4
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Antalya Büyükşehir Belediyesi davasında savcı mütalaasını açıkladı",
+     "ozet": "teyitli",
+     "etiket": [
+      "gundem_tr",
+      10
+     ],
      "kaynaklar": [
       {
-       "ad": "TRT Haber",
-       "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-965479.html"
-      },
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mevkidasi-aliyev-ile-gorustu-43401864"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/cumhurbaskani-erdogan-aliyev-ile-telefonda-gorustu-3796677"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu-haberi-849922"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/antalya-buyuksehir-belediyesine-yonelik-sorusturma-kapsaminda-50-sanigin-yargilandigi-davada-mutalaa-sunuldu/4148310"
       }
      ]
     },
     {
-     "baslik": "ERZİNCAN 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/resmi-ilanlar/erzincan-3-asliye-hukuk-mahkemesi-hakimligi-43400975"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-kirklareli-1-asliye-hukuk-mahkemesi-2562036"
-      }
-     ]
+     "baslik": "Çorum İskilip'te 5,5 büyüklüğünde deprem",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "gundem_tr",
+      15
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Akhisar’da binanın bodrum katında yangın sonrası 3 ceset bulundu",
-     "ozet": "Manisa'nın Akhisar ilçesindeki bir apartmanın bodrum katında çıkan yangın sonrası İbrahim Kuru (53), Zeki Erkmen (66) ve Ferdi Budak (45) ölü bulundu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
-      },
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/akhisar-da-bodrum-katinda-yangin-faciasi-3-olu-3932485"
-      }
-     ]
+     "baslik": "TBMM İzleme Komisyonu ilk toplantısını yaptı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "gundem_tr",
+      40
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Okan Buruk: 'Daha ciddi olmalıyız, rahat bitirebilirdik'",
-     "ozet": "Galatasaray Teknik Direktörü Okan Buruk, Çaykur Rizespor'u 3-2 mağlup ettikleri maçın ardından konuştu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/okan-buruk-daha-ciddi-olmaliyiz-rahat-bitirebilirdik-43402073"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-galibiyet-sonrasi-oyuncularina-uyari-daha-ciddi-olmamiz-gerekiyor-2562091"
-      }
-     ]
+     "baslik": "Türkiye-AB vize serbestisinde kişisel verilerin korunması mevzuatı ele alındı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "gundem_tr",
+      47
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Bir ay önce cezaevinden çıkan torun dehşet saçtı… Dedesi ve babaannesini bıçaklayarak öldürdü",
-     "ozet": "KONYA'da yaklaşık 1 ay önce cezaevinden tahliye olan H.H.C.(30), dedesi Hasan Hüseyin Canıcebinde (76) ve babaannesi Havva Canıcebinde'yi(76) bıçaklayarak öldürdü.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/bir-ay-once-cezaevinden-cikan-torun-dehset-sacti-dedesi-ve-babaannesini-bicaklayarak-oldurdu-43401899"
-      },
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/konya-da-dedesi-ve-babaannesini-olduren-cani-torun-yakalandi-3932477"
-      }
-     ]
-    },
-    {
-     "baslik": "Lucas Torreira, Hagi'yi geçti! Galatasaray tarihine adını yazdırdı",
-     "ozet": "Lucas Torreira, Gheorghe Hagi'yi geride bırakarak Galatasaray tarihinde en çok forma giyen 5. yabancı oyuncu oldu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/lucas-torreira-hagiyi-gecti-galatasaray-tarihine-adini-yazdirdi-43401983"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTN5aWtpRGVUSk81aXNyelBvRVVjaUk1Y29DRTg0VUxhaXRLUFVqNC1QNkhzc3pvWmJHdF8tZi01WUtTbTZhQm5YbDJYSk1JTFZKdG9hSFNfMGwxamppbE10TjZacGpUUjVIOUdjTDdObGZDMmVuNVdZaXkwM1NjcFVWbTExSkVzblNxVFR3N0RxSTlPeTNNRUlUcEQ3TTlOMWxob0N5Y0JLU096N2pZ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Belediye başkanı ve kardeşine gözaltı",
-     "ozet": "Kırıkkale'nin Karakeçili ilçesi Belediye Başkanı Hüseyin Özçelik, kardeşi H.A.Ö. ve yeğeni A.Ö., 2 sağlık çalışanını darbetti. Olayın ardından 3 kişi gözaltına alındı",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/saglik-calisanlarini-darbeden-belediye-baskani-ve-kardesine-gozalti-3932488"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/turkiye/akp-li-belediye-baskani-kardesi-ve-yegeni-2-saglik-calisanini-darbetti-gozaltina-alindilar-2562096"
-      }
-     ]
+     "baslik": "KKTC'de pazar günü milletvekilliği ve belediye seçimleri",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "gundem_tr",
+      35
+     ],
+     "kaynaklar": []
     }
    ]
   },
@@ -261,107 +233,131 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Trump, uyuşturucu suçundan yaklaşık 80 yıl sonra Billie Holiday'i affetti",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "ABD Yüksek Mahkemesi, Nidal Hasan'ın infazının durdurulması talebini reddetti",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      14
+     ],
      "kaynaklar": [
       {
        "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5"
       },
       {
        "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter"
+      },
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "Rusya, Macron-Burnham transkriptinin sahte olduğu iddiasıyla İngiltere ve Fransa'ya şikayette bulundu",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "Eski ulusal güvenlik danışmanı Bolton'a altı ay hapis",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      5
+     ],
      "kaynaklar": [
       {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5"
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/c6g7le98xjpeo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "İkinci federal yargıç, Trump'ın önerdiği kemeri engelleyerek çekişmeli projeye bir engel daha ekledi",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "Rusya'da nükleer araştırma merkezindeki patlamada 5 ölü",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      9
+     ],
      "kaynaklar": [
       {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5"
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf"
       },
       {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss"
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/04/europe-tonight-five-die-in-fire-ignited-by-blast-at-russian-nuclear-facility-what-do-we-kn"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
       }
      ]
     },
     {
-     "baslik": "Kral Charles III ve teknoloji liderleri, yapay zekanın 'varoluşsal risklerini' ortadan kaldıracak ilkeleri açıkladı",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "Tunus'ta göçmen teknesi battı: en az 23 ölü",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      12
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Rusya'nın Kiev saldırısında ölü ve yaralılar",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      30
+     ],
      "kaynaklar": [
       {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5"
-      },
-      {
-       "ad": "Politico Europe",
-       "link": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kieve-duzenledigi-saldirida-2-kisi-oldu-12-kisi-yaralandi/4148485"
       }
      ]
     },
     {
-     "baslik": "Avrupalı ​​diplomatlar Rusya'nın gölge filosuna daha sıkı baskı yapılacağına söz verdi",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORE40Z1FCSnhycXExRjN2dEotU0VoNUR4em4wdDQ0Y2pOVzFtM1BfajV3cnE4ckxpcFh3TU1qUnlIOHRpb3IxdDVDeHo4TmJibmRKRkhpNWtlc3ktbDFNaVJRbEhWRmZYcHpnSEV0VFdBeWF4OEVGeXFGSWYybjVDQ0VBMzI?oc=5"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-      }
-     ]
+     "baslik": "Pakistan'da Barrick altın madenine saldırı: yabancılar rehin alındı",
+     "ozet": "teyitli",
+     "etiket": [
+      "dunya",
+      8
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Teksas şerifinin 4 yardımcısı vurularak yaralandı; Houston dışında yaşanan çatışmanın ardından şüpheli öldü",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQODNZVngyTU5xTlk3Mi0xam5ydDBLa3pPUWptZXBDOTJpd0xQN2V0bjRONXpHbVJZTFdYUm9vaFNCYWlaWU1DYjdOUHhxOWpQczhjTDgzMWRsRjFNZy0wSzB1a3hPemxfVjZ6VkViRWZLdklscFRlbUR0Wk5NRlFfekNUX0txZ1l0cklkV0lKR29NdjRfMHVfMXVuTS1WNGM?oc=5"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot"
-      }
-     ]
+     "baslik": "Çin'in Fujian eyaletinde tünelde kamyon yangını: 26 ölü",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "dunya",
+      22
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Yetkililer, Rusya'nın nükleer merkezindeki patlamada beş kişinin öldüğünü açıkladı",
-     "ozet": "Acil durum yetkilileri, nükleer silah geliştirme ve araştırma tesisinde meydana gelen olaydan sonra \"tehdit\" olmadığını söyledi.",
-     "etiket": "teyitli",
+     "baslik": "Gazze'de yağış ve yakıt krizi: kamplar sular altında, hastaneler risk altında",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "dunya",
+      49
+     ],
      "kaynaklar": [
       {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+       "ad": "Anadolu Ajansı Dünya",
+       "link": "https://www.aa.com.tr/tr/dunya/gazzedeki-saglik-bakanligi-yakit-krizi-ve-soguk-havanin-hastalarin-hayatini-tehdit-ettigini-acikladi/4148240"
       }
      ]
     }
@@ -372,73 +368,75 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
-     "baslik": "Küresel ticaretin bu yıl 41 trilyon dolarla rekor seviyeye ulaşması bekleniyor",
-     "ozet": "Küresel ticaretin bu yıl geçen yıla göre toplam 5 trilyon dolar artarak 41 trilyon dolarla rekor seviyeye ulaşacağı öngörülüyor.",
-     "etiket": "teyitli",
+     "baslik": "TCMB: Kasım'da enflasyonun ana eğilimi geriledi",
+     "ozet": "teyitli",
+     "etiket": [
+      "ekonomi",
+      10
+     ],
      "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-ticaretin-bu-yil-41-trilyon-dolarla-rekor-seviyeye-ulasmasi-bekleniyor/4148194"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/ekonomi/kuresel-ticarette-41-trilyon-dolarlik-rekor-beklentisi-haberi-849923"
-      }
-     ]
-    },
-    {
-     "baslik": "AB'den Çin menşeli lastik ve termal kağıda ilave gümrük vergisi",
-     "ozet": "Avrupa Birliği (AB), üreticilerini haksız rekabete karşı korumak amacıyla Çin'den ithal edilen bazı araç lastikleri ve hafif termal kağıtlara ilave gümrük vergisi getirdi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/abden-cin-menseli-lastik-ve-termal-kagida-ilave-gumruk-vergisi/4148158"
-      },
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/ab-den-cin-menseli-lastik-ve-termal-kagida-ek-gumruk-vergisi-3796679"
+       "link": "https://www.bloomberght.com/tcmb-enflasyonun-ana-egilimi-kasim-da-geriledi-3796674"
       }
      ]
     },
     {
-     "baslik": "Trump, Huang'ın ifadesinde \"suç teşkil eden hiçbir şey görmediğini\" söyledi",
-     "ozet": "ABD başkanı, Kongre'deki sancılı duruşmanın ardından Nvidia CEO'sunu savundu",
-     "etiket": "teyitli",
+     "baslik": "AB, Çin'den ithal lastik ve termal kâğıda ilave gümrük vergisi getirdi",
+     "ozet": "teyitli",
+     "etiket": [
+      "ekonomi",
+      1
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Küresel ticaretin bu yıl 41 trilyon dolarla rekora ulaşması bekleniyor",
+     "ozet": "teyitli",
+     "etiket": [
+      "ekonomi",
+      2
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "ABD'de Michigan tüketici güveni beklentileri aştı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "ekonomi",
+      36
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "TSMC'nin ABD yatırımı: Trump ile şirket farklı rakamlar veriyor",
+     "ozet": "teyitli",
+     "etiket": [
+      "gundem_tr",
+      23
+     ],
      "kaynaklar": [
       {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5"
       },
       {
-       "ad": "CNBC",
-       "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
       }
      ]
     },
     {
-     "baslik": "John Bolton, gizli belgeleri yanlış kullanmaktan altı ay hapis cezasına çarptırıldı",
-     "ozet": "Adalet Bakanlığı, ABD Bölge Yargıcından eski Trump yetkilisinin beş yıl hapis cezasına çarptırılmasına karar vermesini istemişti",
-     "etiket": "teyitli",
+     "baslik": "SEC, Freedom Holding ve Timur Turlov'u dolandırıcılıkla suçladı",
+     "ozet": "teyitli",
+     "etiket": [
+      "ekonomi",
+      23
+     ],
      "kaynaklar": [
       {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
-      },
-      {
-       "ad": "CNBC",
-       "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Nvidia, üç aylık finansal raporunu zamanında sunamayacağını açıkladı",
-     "ozet": "ABD'li çip üreticisi Nvidia, Üst Yöneticisi (CEO) Jensen Huang hakkındaki soruşturma ve şirketin finansal raporlama üzerindeki iç kontrol sisteminde tespit edilen zayıflıklar nedeniyle üç aylık…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/nvidia-uc-aylik-finansal-raporunu-zamaninda-sunamayacagini-acikladi/4148508"
+       "ad": "The Guardian Business",
+       "link": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding"
       }
      ]
     }
@@ -449,63 +447,63 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "Jensen Huang'ın ifadesi geçerli değil",
-     "ozet": "Nvidia CEO'su Jensen Huang bu haftanın çoğunu Washington DC'de Kongre üyelerinin sorularını yanıtlayarak geçirdi. Çoğu, milletvekillerini tatmin etmeyen, maraton gibi özel bir oturumda gerçekleşti;…",
-     "etiket": "teyitli",
+     "baslik": "Google ve Mozilla, kuantum sonrası güvenlik için şifreleme adımları atıyor",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      29
+     ],
      "kaynaklar": [
       {
-       "ad": "The Verge",
-       "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
-      },
-      {
-       "ad": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5"
       }
      ]
     },
     {
-     "baslik": "Bakan Kacır: 2030'a kadar 10 milyar doların üzerinde veri merkezi yatırımını Türkiye'ye kazandıracağız",
-     "ozet": "Sanayi ve Teknoloji Bakanı Kacır, 2030'a kadar 10 milyar doların üzerinde veri merkezi yatırımını Türkiye'ye kazandıracaklarını belirterek, \"Kamunun tüm yatırımları içerisinde yapay zekaya en az…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-2030a-kadar-10-milyar-dolarin-uzerinde-veri-merkezi-yatirimini-turkiyeye-kazandiracagiz/4148099"
-      }
-     ]
+     "baslik": "Kaliforniya: 2027'den itibaren müşteri hizmetlerinde gerçek kişi talep hakkı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      25
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Bayraktar TB3 10 bin uçuş saatini aştı",
-     "ozet": "Baykar tarafından milli ve özgün olarak geliştirilen Bayraktar TB3 Silahlı İnsansız Hava Aracı (SİHA), test, eğitim ve görev faaliyetleri kapsamında toplam 3 bin 275’ten fazla sorti icra ederek 10…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bayraktar-tb3-10-bin-ucus-saatini-asti/4148054"
-      }
-     ]
+     "baslik": "Bağırsak mikrobiyomu kişiyi tanımlayacak kadar özgün olabilir",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      18
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "TCG İstanbul'dan ilk kez ateşlenen SİPER 1-D füzesi denizlerdeki caydırıcılığı artıracak",
-     "ozet": "SİPER 1-D uzun menzilli hava savunma füzesinin test ve kalifikasyon atışı, TCG İstanbul'a entegre edilen Milli Dikey Atım Lançer Sistemi (MİDLAS) ile Sinop açıklarında başarıyla gerçekleştirildi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tcg-istanbuldan-ilk-kez-ateslenen-siper-1-d-fuzesi-denizlerdeki-caydiriciligi-artiracak/4147937"
-      }
-     ]
+     "baslik": "Nefesin şekli ile beyin dalgaları ve hafıza arasında bağlantı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      23
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Yapay Zekâ Bilimsel Keşiflerin Geleceğini Nasıl Şekillendiriyor?",
-     "ozet": "Yapay zekâ şirketlerinin ve geliştirdikleri yapay zekâ ajanlarının art arda duyurduğu bilimsel ve matematiksel atılımlar, pek çok bilim dalının geleceğine dair büyük soruları karşımıza çıkarıyor.…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Evrim Ağacı",
-       "link": "https://evrimagaci.org/yapay-zeka-bilimsel-kesiflerin-gelecegini-nasil-sekillendiriyor-24319"
-      }
-     ]
+     "baslik": "Glukozamin takviyesi ile Alzheimer'a ilerleme arasında ilişki bulundu",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      19
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "NASA Goddard Merkezi raporu: kesintiler bilim ve güvenliği aşındırdı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "bilim_teknoloji",
+      16
+     ],
+     "kaynaklar": []
     }
    ]
   },
@@ -514,37 +512,40 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Yedikleriniz akşamdan kalma halinizi daha da kötüleştiriyor olabilir; bunun yerine dört öğün değişimi deneyebilirsiniz",
-     "ozet": "Alkol Akşamdan Kalma Araştırma Grubunun bir üyesi olan Dr Andrew Scholey, yoğun bir gecenin ardından sabah ne yemeniz gerektiği konusunda tavsiyelerde bulunuyor",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
+     "baslik": "FDA, merkezi sinir sistemi lenfoması için ilk ilacı onayladı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "saglik",
+      3
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Galler'deki cinsiyet hizmeti incelemesi, beş hastanın ameliyat için uygun olmadığını, 21'inin devam edeceğini tespit etti",
-     "ozet": "NHS yetkililerinin sevkleri duraklatması nedeniyle bu yıl toplam 59 ameliyat iptal edildi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
+     "baslik": "FDA, Roche'un Gazyva ilacını lupusun en yaygın biçimi için onayladı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "saglik",
+      4
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Grip vakaları arttıkça sağlık kurulları zorunlu yüz maskelerini yeniden uygulamaya koydu",
-     "ozet": "Kamu Sağlığı İskoçya'nın son verilerine göre, bu önlemler Kasım ayının son haftasında grip sayılarının yaklaşık %40 artmasıyla birlikte geldi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
+     "baslik": "ABD Yüksek Mahkemesi, Maine okul aşısı muafiyeti talebini reddetti",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "saglik",
+      2
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Nadir çocukluk çağı epilepsisi ilacında umut verici veriler",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "saglik",
+      5
+     ],
+     "kaynaklar": []
     }
    ]
   },
@@ -553,41 +554,58 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "İngiltere 150'lik Bronz olmadan düşünülemez",
-     "ozet": "İngiltere, Cumartesi günü 2027 Kadınlar Dünya Kupası'ndaki yerini teyit etmeye çalışırken, Lucy Bronze ülkesi adına 150. kez sahneye çıkacak.",
-     "etiket": "teyitli",
+     "baslik": "Galatasaray, Rizespor'u 3-2 yendi",
+     "ozet": "teyitli",
+     "etiket": [
+      "spor",
+      1
+     ],
      "kaynaklar": [
       {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss"
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/seyrantepede-akilalmaz-pozisyon-rizespor-beraberligi-kacirdi-recep-ucar-coktu-kaldi-43402060"
+      }
+     ]
+    },
+    {
+     "baslik": "Beşiktaş Fuzul, EuroLeague'de Panathinaikos'a 84-72 yenildi",
+     "ozet": "teyitli",
+     "etiket": [
+      "spor",
+      0
+     ],
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/besiktas-panathinaikos-maci-sonrasi-kavga-1i-polis-4-yarali-43402176"
       },
       {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap"
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/mac-sonrasi-kavga-4-yarali-3932499"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/besiktaspanathinaikos-maci-sonrasi-ortalik-karisti-1i-polis-4-yarali-p386861"
       }
      ]
     },
     {
-     "baslik": "Galatasaray, Çaykur Rizespor karşısında 3 puanı 3 golle aldı",
-     "ozet": "Trendyol Süper Lig'in 14. haftasında Galatasaray, sahasında Çaykur Rizespor'u 3-2 mağlup etti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/galatasaray-caykur-rizespor-karsisinda-3-puani-3-golle-aldi/4148291"
-      }
-     ]
+     "baslik": "Milli halterciler Balkan şampiyonu oldu",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "spor",
+      3
+     ],
+     "kaynaklar": []
     },
     {
-     "baslik": "Uluslararası Boks Birliği (IBA) Başkanlık Kupası, İstanbul'da gerçekleştirildi",
-     "ozet": "Uluslararası Boks Birliği (IBA) Başkanlık Kupası'nda 12 sıklette şampiyonlar belli oldu.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/uluslararasi-boks-birligi-iba-baskanlik-kupasi-istanbulda-gerceklestirildi/4148317"
-      }
-     ]
+     "baslik": "Judd Trump, O'Sullivan'ı yenip UK Championship yarı finaline çıktı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "spor",
+      10
+     ],
+     "kaynaklar": []
     }
    ]
   },
@@ -596,26 +614,44 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "CSO Ada Ankara'da \"Kuzey Işıkları\" konseri düzenlendi",
-     "ozet": "Cumhurbaşkanlığı Senfoni Orkestrası (CSO), Türkiye ile Norveç arasındaki diplomatik ilişkilerin 100. yılı dolayısıyla \"Kuzey Işıkları\" konseri verdi.",
-     "etiket": "tek kaynak",
+     "baslik": "Trump, caz yıldızı Billie Holiday'i ölümünden sonra affetti",
+     "ozet": "teyitli",
+     "etiket": [
+      "kultur",
+      5
+     ],
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/cso-ada-ankarada-kuzey-isiklari-konseri-duzenlendi/4148308"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
       }
      ]
     },
     {
-     "baslik": "Puccini'nin opera eserleri AKM'de gala konserinde seslendirilecek",
-     "ozet": "İtalyan opera bestecisi Giacomo Puccini'nin eserlerinden seçkilerin sunulacağı \"Giacomo Puccini Gala Konseri\", 9 Aralık'ta Atatürk Kültür Merkezi (AKM) Türk Telekom Opera Salonu'nda…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/puccininin-opera-eserleri-akmde-gala-konserinde-seslendirilecek/4148223"
-      }
-     ]
+     "baslik": "24. Ankara Kitap Fuarı kapılarını açtı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "kultur",
+      2
+     ],
+     "kaynaklar": []
+    },
+    {
+     "baslik": "Sanatçı Vhils'e Fransa'dan Sanat ve Edebiyat Nişanı",
+     "ozet": "tek kaynak",
+     "etiket": [
+      "gundem_tr",
+      46
+     ],
+     "kaynaklar": []
     }
    ]
   }
@@ -623,58 +659,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43123572",
-   "baslik_en": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
-   "baslik_tr": "Kistik Fibrozis Taşıyıcı Tespiti için Kapsamlı Sıralama ve Değişken Set Tabanlı Tarama.",
-   "dergi": "JAMA",
-   "yazarlar": [
-    "Makhamreh MM",
-    "Soster E",
-    "Teicher J",
-    "et al."
-   ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator (CFTR) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches. OBJECTIVE: To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden.",
-   "ozet_tr": "ÖNEMİ: Rutin üreme kistik fibroz taşıyıcı taraması, mevcut varyant seti yaklaşımlarının gözden kaçırdığı patojenik veya olası patojenik (P/LP) varyantları belirleme potansiyeline rağmen, silme/kopyalama analizi ile kistik fibroz transmembran iletkenlik düzenleyici (CFTR) tam gen dizilimini içermez. AMAÇ: Kapsamlı CFTR dizilimi ile tanımlanan P/LP varyantlarını kullanan test yaklaşımlarını yaygın olarak kullanılan 3 varyant seti ile karşılaştırmak ve kopya numarası varyantlarının genel P/LP varyant yüküne katkısını belirlemek.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43123572/",
-   "doi": "https://doi.org/10.1001/jama.2026.22376"
-  },
-  {
-   "pmid": "43131314",
-   "baslik_en": "About time: Observation of time reflection at optical frequencies.",
-   "baslik_tr": "Zaman hakkında: Optik frekanslarda zaman yansımasının gözlemlenmesi.",
-   "dergi": "Science (New York, N.Y.)",
-   "yazarlar": [
-    "Segal O",
-    "Konforty N",
-    "Schiller O",
-    "et al."
-   ],
-   "tur": "",
-   "ozet_en": "Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. The time-refracted wave continues along its original course whereas the time-reflected wave is propagating backwards in space with a reversed phase, while both experience frequency shift. These phenomena are fundamental to any wave system, but the most interesting are electromagnetic (EM) waves, specifically at optical frequencies, where they can couple to strong light-matter interactions mediated by electronic transitions. Here, we present the observation of time-reflection at optical frequencies.",
-   "ozet_tr": "Zaman yansıması, bir dalganın özelliklerinde büyük bir ani değişiklik geçiren bir ortamda yayıldığı zaman meydana gelir: dalga, zamanda kırılan bir dalgaya ve zamanda yansıyan bir dalgaya bölünür. Zamandan kırılan dalga orijinal rotası boyunca devam ederken, zamandan yansıyan dalga uzayda ters bir fazla geriye doğru yayılırken her ikisi de frekans kayması yaşar. Bu fenomen herhangi bir dalga sistemi için temeldir, ancak en ilginç olanı, elektronik geçişlerin aracılık ettiği güçlü ışık-madde etkileşimleriyle eşleşebildikleri, özellikle optik frekanslardaki elektromanyetik (EM) dalgalardır. Burada optik frekanslarda zaman yansımasının gözlemini sunuyoruz.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131314/",
-   "doi": "https://doi.org/10.1126/science.aek6411"
-  },
-  {
-   "pmid": "43131049",
-   "baslik_en": "Burnout, Work Design, and Turnover Costs in Hospital Medicine.",
-   "baslik_tr": "Hastane Hekimliğinde Tükenmişlik, İş Tasarımı ve Devir Maliyetleri.",
+   "pmid": "43137945",
+   "baslik_en": "Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial.",
    "dergi": "JAMA network open",
    "yazarlar": [
-    "Burden M",
-    "Keniston A",
-    "McBeth L",
+    "Salazar Vilches CJ",
+    "Wilhite TJ",
+    "Stish BJ",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Hospitalists play a central role in US hospital care, yet high burnout, low professional fulfillment, and turnover threaten workforce sustainability. OBJECTIVE: To examine hospitalists' perspectives on drivers of burnout and poor mental health, the potential costs and implications of turnover, and the role of work diversification in sustaining clinical careers.",
-   "ozet_tr": "ÖNEMİ: Hastane çalışanları ABD'deki hastane bakımında merkezi bir rol oynamaktadır, ancak yüksek tükenmişlik, düşük mesleki tatmin ve personel değişimi iş gücünün sürdürülebilirliğini tehdit etmektedir. AMAÇ: Hastane çalışanlarının tükenmişliğin ve kötü ruh sağlığının etkenleri, işten ayrılmanın olası maliyetleri ve sonuçları ve klinik kariyerlerin sürdürülmesinde iş çeşitlendirmesinin rolü hakkındaki bakış açılarını incelemek.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131049/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.46264"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137945/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47345",
+   "baslik_tr": "Düğüm bölgesinde oligorekürren prostat kanserinde radyoterapi ve sonrasında toksik etkiler: RHAPSODY randomize klinik çalışması",
+   "tur": "Randomize klinik çalışma (faz 2)",
+   "ozet_en": "This open-label phase 2 trial at two Mayo Clinic centers randomized 84 men with PET-detected nodal recurrence of prostate cancer to a shorter 15-session or a conventional 25-session course of elective nodal radiotherapy. Severe late side effects were infrequent in both groups (3 of 53 men with the shorter course, none of 28 with the conventional course), with no significant difference. Four-year disease-free survival was about 30% versus 35%, also not significantly different. The study was small, open-label and not designed to compare effectiveness.",
+   "ozet_tr": "Bu açık etiketli faz 2 çalışmada, iki Mayo Clinic merkezinde PET ile düğüm bölgesinde nüks saptanan 84 prostat kanserli erkek, 15 seanslık kısa ya da 25 seanslık standart radyoterapiye randomize edildi. Her iki grupta da ağır geç yan etkiler seyrekti (kısa kolda 53 erkeğin 3'ünde, standart kolda 28 erkeğin hiçbirinde) ve fark anlamlı değildi. Dört yıllık hastalıksız sağkalım yaklaşık yüzde 30 ve 35 idi; bu fark da anlamlı değildi. Çalışma küçük, açık etiketli ve etkinlik karşılaştırmak için tasarlanmamıştı.",
+   "neden_onemli": "Daha kısa radyoterapi kürlerinin güvenli olabileceğine dair erken bir işaret, ancak sonuçların doğrulanması için daha büyük çalışmalar gerekiyor."
+  },
+  {
+   "pmid": "43131048",
+   "baslik_en": "Early vs Late Time-Restricted Eating in Youths With Obesity: A Randomized Clinical Trial.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Bakhsh J",
+    "Vu MH",
+    "Patel RR",
+    "et al."
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131048/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.46827",
+   "baslik_tr": "Obezitesi olan gençlerde erken ve geç zaman kısıtlı beslenme: randomize klinik çalışma",
+   "tur": "Randomize klinik çalışma",
+   "ozet_en": "This trial randomized 94 adolescents and young adults aged 12-20 with obesity to eat within an 8-hour window either early in the day (7 am-3 pm) or later (12-8 pm), without calorie restriction. After 24 weeks, BMI relative to the 95th percentile fell in both groups (about 4.7% early vs 2.8% late), and the difference between groups was not statistically significant. Sleep, metabolic markers and calorie intake did not differ, and no serious adverse events occurred. Because there was no standard-care control group, the authors describe the results as exploratory.",
+   "ozet_tr": "Bu çalışmada obezitesi olan 12-20 yaş arası 94 genç, kalori kısıtlaması olmadan günün erken saatlerinde (07:00-15:00) ya da daha geç saatlerinde (12:00-20:00) 8 saatlik bir pencerede yemek yemek üzere randomize edildi. 24 hafta sonunda 95. persentile göre BMI her iki grupta da düştü (erken grupta yaklaşık yüzde 4,7, geç grupta yüzde 2,8) ve gruplar arasındaki fark istatistiksel olarak anlamlı değildi. Uyku, metabolik göstergeler ve kalori alımı farklılaşmadı, ciddi yan etki görülmedi. Standart bakım kontrol grubu olmadığından yazarlar sonuçları keşfedici olarak yorumluyor.",
+   "neden_onemli": "Zaman kısıtlı beslenmenin gençlerde uygulanabilir olduğunu gösteriyor, ancak yemek saatinin etkisi bu çalışmada kesinleşmedi."
+  },
+  {
+   "pmid": "43132962",
+   "baslik_en": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment.",
+   "dergi": "Nature medicine",
+   "yazarlar": [
+    "Indriani C",
+    "Supriyati E",
+    "Arguni E",
+    "et al."
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
+   "doi": "https://doi.org/10.1038/s41591-026-04764-1",
+   "baslik_tr": "Şehir genelinde Wolbachia uygulamasının ardından yüksek endemik bölgede uzun dönemli dang humması kontrolü",
+   "tur": "Prospektif gözetim çalışması",
+   "ozet_en": "Researchers followed dengue in Yogyakarta, Indonesia, where Wolbachia-carrying mosquitoes were released city-wide, using notification data, clinic surveillance and blood-based serology. In the five years after deployment, dengue incidence was 76% lower than in untreated Javan cities and lower than in any comparable period in three decades. Seroprevalence among children under 10 fell from 72% to 34%. Some local transmission persisted, so dengue was suppressed rather than eliminated.",
+   "ozet_tr": "Araştırmacılar, şehir genelinde Wolbachia taşıyan sivrisineklerin salındığı Endonezya'nın Yogyakarta kentinde dang hummasını bildirim verileri, klinik gözetimi ve kan testleriyle izledi. Uygulamayı izleyen beş yılda dang insidansı, müdahale yapılmayan Java şehirlerine göre yüzde 76 daha düşüktü ve otuz yıllık dönemdeki her karşılaştırılabilir dönemden azdı. 10 yaş altı çocuklarda seroprevalans yüzde 72'den yüzde 34'e geriledi. Bir miktar yerel bulaş sürdüğü için hastalık ortadan kaldırılmadı, bastırıldı.",
+   "neden_onemli": "Sivrisinek kaynaklı hastalıklarla mücadelede Wolbachia yönteminin uzun vadede işe yarayabileceğini gösteriyor."
   }
  ]
 }
