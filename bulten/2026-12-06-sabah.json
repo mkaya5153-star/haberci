@@ -1,63 +1,100 @@
 {
  "tarih": "2026-12-06",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "Güne Hürmüz Boğazı'ndaki gerilim damgasını vurdu: İran, boğazın doğusunda 5 petrol tankerinde patlama olduğunu duyurdu. Lübnan'da hükümet karşıtı gösteriler sürerken Pakistan'da bir maden projesine yönelik saldırıda 8 kişi öldü. OpenAI ve Anthropic'in internet şifrelemesindeki zayıflıklara ilişkin açıklaması teknoloji gündeminin başında geliyor; yurt içinde ise kar yağışı beklentisi ve bakanların açıklamaları öne çıkıyor.",
  "one_cikanlar": [
   {
-   "baslik": "ABD Ordusu, Fort Hood saldırganı Nidal Hasan'ı idam mangası tarafından infaz etti",
-   "ozet": "",
+   "baslik": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
+   "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama meydana geldiğini duyurdu. Konu, ABD'ye ait bir F-16'nın Cuma günü Hürmüz yakınlarında düşmesiyle de gündemde; France 24'e göre uçağın dost ateşine hedef olmuş olabileceği tartışılıyor, İran ordusu ise başlangıçta uçağı kendisinin düşürdüğünü öne sürmüştü.",
+   "neden_onemli": "Dünya petrol ticaretinin kritik geçidindeki gerginlik enerji fiyatlarını ve bölgesel güvenliği doğrudan etkileyebilir.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi/4149156"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/iran-hurmuz-bogazi-nin-dogusunda-petrol-tasiyan-5-tankerde-patlama-oldugunu-duyurdu-3932660"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "baslik": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri sürüyor",
+   "ozet": "Reuters'a göre Hizbullah lideri hükümete karşı protestoların süreceğini söyledi. Lübnan Başbakanı Selam, 1 Aralık'tan bu yana süren gösterilerde 60'tan fazla asker ve 20'den fazla güvenlik görevlisinin yaralandığını açıkladı.",
+   "neden_onemli": "Lübnan'daki siyasi gerilim, bölgedeki kırılgan dengeyi ve ülkenin istikrarını etkiliyor.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
-    },
-    {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5"
-    },
-    {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "DW English",
-     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-     "ad": "Financial Times",
-     "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "'Signalgate'ten Beyaz Saray basın sözcüsüne: Trump'ın yeni sözcüsü Mike Waltz kim?",
-   "ozet": "Katie Zacharia'nın Ekim ayındaki beş günlük görev süresi sonrasında boş kalan pozisyon sonrasında Waltz, Ocak ayında görevi devralacak.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
-    },
-    {
-     "ad": "France 24",
-     "link": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5"
     },
     {
      "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
+     "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterilerinde-80i-askin-asker-ve-guvenlik-gorevlisi-yaralandi/4149027"
     }
-   ],
-   "neden_onemli": ""
+   ]
   },
   {
-   "baslik": "Pakistan'daki madenlere düzenlenen militan saldırısında ölen sekiz kişiden üçü yabancı",
-   "ozet": "Belucistan'daki Reko Diq madencilik projesine düzenlenen saldırıda düzinelerce kişi rehin tutuldu.",
+   "baslik": "OpenAI ve Anthropic internet şifrelemesinde zayıflıklar tespit etti",
+   "ozet": "OpenAI ve Anthropic ortak bir açıklamayla, internet güvenliğinin dayandığı bazı kriptografik sistemlerde ayrı ayrı zayıflıklar bulduklarını duyurdu. Bloomberg HT'ye göre bulgular, şirketlerin yayımlanmamış modellerini test etmesi sırasında ortaya çıktı. TechCrunch'ın başlığına göre bu açıklar şu an için acil bir tehdit oluşturmuyor; Reuters, şirketlerin şifreleme sistemlerinin yenilenmesi için çalışmaları hızlandırdığını bildiriyor.",
+   "neden_onemli": "Çevrimiçi bankacılıktan mesajlaşmaya kadar internet güvenliğinin altyapısı etkilenebileceğinden şifreleme standartlarının yenilenmesi önem taşıyor.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+     "ad": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/anthropic-ve-openai-internet-sifrelemesinde-zayifliklar-saptadi-3796711"
+    },
+    {
+     "ad": "Dünya Gazetesi",
+     "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/yapay-zeka-testinde-sifreleme-acigi-bulundu-openai-ve-anthropic-takvimi-one-cekti-haberi-850005"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistan'da Reko Diq madenine saldırı: 3'ü yabancı 8 kişi öldü",
+   "ozet": "BBC'ye göre Belucistan'daki Reko Diq maden projesine düzenlenen silahlı saldırıda üçü yabancı uyruklu 8 kişi öldü, onlarca kişi rehin alındı. Guardian, öldürülen rehinelerden birinin Avustralyalı olduğunu bildiriyor.",
+   "neden_onemli": "Büyük yabancı yatırım içeren bir projeye yönelik saldırı, bölgenin güvenliği ve yatırım ortamı açısından önem taşıyor.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -71,61 +108,40 @@
     {
      "ad": "The Guardian",
      "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
-    },
-    {
-     "ad": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html"
-    },
-    {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
     }
-   ],
-   "neden_onemli": ""
+   ]
   },
   {
-   "baslik": "Akın Gürlek: Rabia Naz Vatan dosyasındaki tüm deliller yeniden değerlendirilecek",
-   "ozet": "Adalet Bakanı Akın Gürlek, 2018’de Giresun’un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan’ın ölümüne ilişkin dosyadaki tüm bilgi, belge ve delillerin Anayasa Mahkemesinin ihlal kararındaki…",
+   "baslik": "ABD ordusu Fort Hood saldırganı Nidal Hasan'ı idam etti",
+   "ozet": "ABD ordusu, 2009'da Teksas'taki Fort Hood üssünde 13 kişiyi öldürüp 32 kişiyi yaralayan eski ordu psikiyatristi Nidal Hasan'ın (56) cezasını infaz etti. Reuters ve France 24'ün haberlerine göre infaz kurşunlama yoluyla gerçekleştirildi.",
+   "neden_onemli": "ABD'de askeri mahkemece verilen bir idam cezasının onlarca yıl sonra infazı, tartışmalı bir ceza hukuku başlığı.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Independent Türkçe",
-     "link": "https://www.indyturk.com/node/786121/haber/ak%C4%B1n-g%C3%BCrlek-rabia-naz-vatan-dosyas%C4%B1ndaki-t%C3%BCm-deliller-yeniden-de%C4%9Ferlendirilecek"
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
     },
     {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/gundem/bakan-gurlek-ten-rabia-naz-vatan-aciklamasi-3932665"
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "ad": "Cumhuriyet",
-     "link": "https://www.cumhuriyet.com.tr/turkiye/adalet-bakani-gurlek-ten-rabia-naz-aciklamasi-dosya-yeniden-inceleniyor-2562346"
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
     },
     {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzlFMUhRbF82QlJkRkNvMVVDX2hMTXlhZVpFd2tSU2hMXzdCMTJGbVFWTnB2WjI5U0oySzJoZDRWaTVsSU56U1FHX0U5MXdnSWpONWhzZ0t6U3h2YlBwcXBiMU5RNGMxVDZ0QlZuMU42R18wWDVDOXlrRWRjMTI1cDFlMHlsNVFFbWdB?oc=5"
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/fort-hood-saldirgani-idam-edildi-43403155"
     }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Bursa Deniz Otobüslerinin yarınki tüm seferleri iptal edildi",
-   "ozet": "Bursa Büyükşehir Belediyesince İstanbul ile Bursa arasında işletilen Bursa Deniz Otobüslerinin (BUDO) yarınki tüm seferleri olumsuz hava koşulları nedeniyle iptal edildi.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/gundem/bursa-deniz-otobuslerinin-yarinki-tum-seferleri-iptal-edildi/4149222"
-    },
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/gundem/bursa-ile-istanbul-arasindaki-deniz-ulasimina-olumsuz-hava-engeli-3932663"
-    },
-    {
-     "ad": "Cumhuriyet",
-     "link": "https://www.cumhuriyet.com.tr/turkiye/budo-nun-14-seferi-iptal-edildi-2562349"
-    }
-   ],
-   "neden_onemli": ""
+   ]
   }
  ],
  "bolumler": [
@@ -134,107 +150,85 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "İmamoğlu'ndan diploma açıklaması: 'Çalıştım… Üçüncü kez diploma aldım'",
-     "ozet": "Belçika'daki Brüksel Özgür Üniversitesi'nden aldığı diplomaya ilişkin açıklama yapan Ekrem İmamoğlu, cezaevinde çalışmalarını sürdürdüğünü söyledi. İktidarı ve medyayı eleştiren İmamoğlu,…",
+     "baslik": "Bakan Tekin: İmamoğlu'na verilen Belçika diplomasını YÖK mutlaka teyit etmeli",
+     "ozet": "Milli Eğitim Bakanı Yusuf Tekin, İmamoğlu'na Belçika'dan diploma verilmesiyle ilgili olarak YÖK'ün bu diplomayı mutlaka teyit etmesi gerektiğini söyledi. Tekin, diplomanın gerçekten hak edilip edilmediğinin ya da sahte olup olmadığının ortaya konması gerektiğini belirtti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bakan-tekin-imamogluna-belcikadan-diploma-verilmesi-yokun-bunu-mutlaka-teyit-etmesi-lazim/4149198"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786120/haber/bakan-tekin-i%CC%87mamo%C4%9Flunun-bel%C3%A7ika-diplomas%C4%B1n%C4%B1-y%C3%B6k-teyit-etmeli"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/milli-egitim-bakani-tekin-canli-yayinda-sorulari-yanitladi-3932662"
+      }
+     ]
+    },
+    {
+     "baslik": "Adalet Bakanı Gürlek: Rabia Naz Vatan dosyasındaki tüm deliller yeniden değerlendirilecek",
+     "ozet": "Adalet Bakanı Akın Gürlek, 2018'de Giresun'un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan'ın ölümüne ilişkin dosyadaki tüm bilgi, belge ve delillerin yeniden ele alınacağını açıkladı. Açıklama, Anayasa Mahkemesinin ihlal kararına atıfla yapıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786121/haber/ak%C4%B1n-g%C3%BCrlek-rabia-naz-vatan-dosyas%C4%B1ndaki-t%C3%BCm-deliller-yeniden-de%C4%9Ferlendirilecek"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/bakan-gurlek-ten-rabia-naz-vatan-aciklamasi-3932665"
+      }
+     ]
+    },
+    {
+     "baslik": "İstanbul'da kar bekleniyor, BUDO seferleri iptal",
+     "ozet": "TRT Haber'e göre İstanbul'da hava sıcaklıkları düşecek; pazartesi günü kent genelinde kar yağışı bekleniyor. Bursa Büyükşehir Belediyesi, olumsuz hava koşulları nedeniyle BUDO'nun İstanbul-Bursa arasındaki yarınki tüm seferlerini iptal etti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/turkiye/istanbula-kar-geliyor-965563.html"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/hava-sicakligi-0a-dusecek-istanbula-kar-geliyor-43403125"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bursa-deniz-otobuslerinin-yarinki-tum-seferleri-iptal-edildi/4149222"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/bursa-ile-istanbul-arasindaki-deniz-ulasimina-olumsuz-hava-engeli-3932663"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Fidan: Asıl sorun görüşmelerin niteliği değil, İsrail'in hedefleri",
+     "ozet": "Dışişleri Bakanı Hakan Fidan, ABD-İran nükleer anlaşması çabalarını değerlendirirken sorunun İran ile ABD arasındaki görüşmelerin niteliğinden değil, İsrail'in bu konudaki hedeflerinden kaynaklandığını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-abd-ile-iran-arasindaki-nukleer-sorunun-cozumune-iliskin-degerlendirmede-bulundu/4149125"
+      }
+     ]
+    },
+    {
+     "baslik": "Manş Denizi'nde göçmen teknesinde hayatını kaybeden kız çocuğu Türkiye vatandaşı",
+     "ozet": "İngiltere'nin Kent polisi, Manş Denizi'ndeki bir teknede yaşanan olayın ardından hayatını kaybeden kız çocuğunun 11 yaşında ve Türkiye vatandaşı olduğunu doğruladı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/12/05/imamoglundan-diploma-aciklamasi-calistim-ucuncu-kez-diploma-aldim"
-      },
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786116/haber/ekrem-i%CC%87mamo%C4%9Flu-ba%C5%9Fard%C4%B1m-%C3%BC%C3%A7%C3%BCnc%C3%BC-kez-diploma-ald%C4%B1m"
-      }
-     ]
-    },
-    {
-     "baslik": "Eski Yeraltı Maden-İş Sendikası Genel Başkanı Çetin Uygur hayatını kaybetti",
-     "ozet": "Türkiye işçi sınıfının mücadele tarihinde önemli bir yere sahip olan, Devrimci İşçi Sendikaları Konfederasyonu'na (DİSK) bağlı Yeraltı Maden-İş Sendikası'nın eski Genel Başkanı Çetin Uygur, tedavi…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786112/haber/eski-yeralt%C4%B1-maden-i%CC%87%C5%9F-sendikas%C4%B1-genel-ba%C5%9Fkan%C4%B1-%C3%A7etin-uygur-hayat%C4%B1n%C4%B1-kaybetti"
+       "link": "https://tr.euronews.com/2026/12/05/mans-denizini-gecmeye-calisan-gocmen-teknesinde-11-yasinda-bir-turk-kiz-hayatini-kaybetti"
       },
       {
        "ad": "Medyascope",
-       "link": "https://medyascope.tv/2026/12/05/otocetin-uygur-hayatini-kaybetti-cetin-uygur-kimdir/"
-      }
-     ]
-    },
-    {
-     "baslik": "Cumhurbaşkanı Erdoğan’ı duygulandıran 11 yaşındaki Meryem’in hikayesi",
-     "ozet": "AK Parti'de düzenlenen 3 Aralık Dünya Engelliler Günü programında söylediği türkü ile Cumhurbaşkanı Recep Tayyip Erdoğan'ı duygulandıran 11 yaşındaki görme engelli Meryem Aladağ \"Başkanımızla…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogani-duygulandiran-11-yasindaki-meryemin-hikayesi-43402560"
-      },
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/yasam/kucuk-meryemden-baskan-erdogani-duygulandiran-turku-yurek-burkan-hikayesini-anlatti-7715944"
-      }
-     ]
-    },
-    {
-     "baslik": "Fenerbahçe'de maç sonu protesto: Taraftar ıslıkladı, Emre Belözoğlu özür diledi!",
-     "ozet": "Başakşehir deplasmanında 2 puan bırakan Fenerbahçe'de futbolcular, maç sonunda taraftarın protestosuyla karşılaştı. Teknik Direktör Emre Belözoğlu, takımını taraftarların yanına götürerek özür diledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mac-sonu-protesto-taraftar-islikladi-emre-belozoglu-ozur-diledi-43403035"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/spor/fenerbahceli-taraftarlardan-futbolculara-tepki-emre-belozoglu-destek-istedi-2562301"
-      }
-     ]
-    },
-    {
-     "baslik": "Adana'da korkunç ölüm! Uçak pervanesine çarparak hayatını kaybetti",
-     "ozet": "Adana’da Glasair tipi uçakla yapılan uçuşun ardından yolcu olarak uçaktan inen 41 yaşındaki Ersan Uslu Şan, çalışır durumdaki pervaneye çarparak hayatını kaybetti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/adanada-korkunc-olum-ucak-pervanesine-carparak-hayatini-kaybetti-43402841"
-      },
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/yasam/adanada-ucak-pervanesine-carpan-kisi-hayatini-kaybetti-7716106"
-      }
-     ]
-    },
-    {
-     "baslik": "Masterchef dokunulmazlığı kim aldı?",
-     "ozet": "Tv8 ekranlarında yayınlanan Masterchef’te dokunulmazlığı alan isim merak ediliyor. Haftanın dördüncü dokunulmazlık oyununu oynandı. Kırmızı ve Mavi Takım, eleme potasına düşmemek için kıyasıya…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/bilgi/foto/masterchef-dokunulmazligi-kim-aldi-5-aralik-masterchef-turkiye-dokunulmazligi-kim-aldi-eleme-adayi-kim-oldu-3932666"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-eleme-adayi-kim-oldu-5-aralik-2026-masterchef-turkiye-de-dokunulmazlik-oyununu-kim-kazandi-2562348"
-      }
-     ]
-    },
-    {
-     "baslik": "Adalet Bakanlığı İcra Müdürlüğü sınav sonuçları ne zaman açıklanacak?",
-     "ozet": "ÖSYM tarafından 2026 İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı 5 Aralık 2026 Cumartesi günü gerçekleştirildi. Adalet Bakanlığı bünyesinde icra müdürü ve icra müdür yardımcısı olarak görev…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/bilgi/foto/adalet-bakanligi-icra-mudurlugu-sinav-sonuclari-ne-zaman-aciklanacak-icra-mudur-ve-mudur-yardimcisi-sinav-sonuclari-nereden-ogrenilir-3932655"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/egitim/adalet-bakanligi-2026-icra-sinav-sonuclari-ne-zaman-aciklanacak-adalet-bakanligi-2026-icra-sinav-sonuclari-nasil-ve-nereden-ogrenilir-2562307"
+       "link": "https://medyascope.tv/2026/12/05/mans-denizini-gecmeye-calisan-turk-kiz-cocugu-hayatini-kaybetti/"
       }
      ]
     }
@@ -245,111 +239,41 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "OpenAI ve Anthropic, kriptografi saldırılarını önleme çabalarını hızlandırıyor",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "Lavrov: Ukrayna'nın NATO'ya üye olmasına asla izin vermeyeceğiz",
+     "ozet": "Rusya Dışişleri Bakanı Sergey Lavrov, Ukrayna'nın NATO'ya üye olmasına asla izin vermeyeceklerini söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/rusya-ukraynanin-natoya-uye-olmasina-asla-izin-vermeyecegiz/4149229"
+      }
+     ]
+    },
+    {
+     "baslik": "CIA Başkanı: Rusya'nın Ukrayna'da anlaşmayı bahara kadar ele alması beklenmiyor",
+     "ozet": "Reuters'a göre CIA Başkanı, Rusya'nın Ukrayna savaşını sona erdirecek bir anlaşmayı bahara kadar değerlendirmesinin olası olmadığını söyledi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
-      },
-      {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
-      },
-      {
-       "ad": "The Verge",
-       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-      },
-      {
-       "ad": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5"
       }
      ]
     },
     {
-     "baslik": "İran ordusu ABD F-16 kazasından dost ateşini sorumlu tuttu, Mehr İran'ın jetini düşürdüğü iddiasını geri çekti",
-     "ozet": "",
-     "etiket": "teyitli",
+     "baslik": "Rusya'nın Ukrayna'ya saldırılarında 12 kişi öldü, önemli bir baraj hedef alındı",
+     "ozet": "Reuters'a göre Rusya'nın Ukrayna'ya düzenlediği saldırılarda 12 kişi hayatını kaybetti; saldırılarda önemli bir baraj da hedef alındı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
-      }
-     ]
-    },
-    {
-     "baslik": "Hürmüz Boğazı'nda düşen ABD savaş uçağının pilotu kurtarıldı",
-     "ozet": "Donald Trump, pilotun \"çok iyi durumda olduğunu\" ve \"kimsenin uçağa tam olarak ne olduğunu bilmediğini\" söyledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz"
-      },
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
-      }
-     ]
-    },
-    {
-     "baslik": "Hizbullah varlığını savunmak için siyasi hareket başlattığını açıkladı",
-     "ozet": "Bu, Hizbullah destekçilerinin günlerce süren protestolarının ardından geldi ve Lübnan'daki siyasi gerilimin önemli ölçüde arttığına işaret etti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Ukrayna: AB, Rusya'nın son saldırılarının savaş suçu anlamına gelebileceğini söylüyor",
-     "ozet": "AB'nin üst düzey diplomatı, Rusya'nın Ukrayna'daki sivil hedeflere yönelik saldırılarının savaş suçu anlamına gelebileceğini söyledi. Bu arada Rusya, Ukrayna'yı işgal etmesinden bu yana 1,6 milyon askerin öldüğünü veya yaralandığını gördü.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
-      },
       {
        "ad": "Reuters",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg?oc=5"
-      },
-      {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "Fransa, yabancı müdahale korkusunun artması nedeniyle Ruslara verilen turist vizesi sayısını yarıya indirecek",
-     "ozet": "Fransa dışişleri bakanı Jean-Noël Barrot Cumartesi günü yaptığı açıklamada, Paris'in Rus vatandaşlarına verilen turist vizesi sayısını yarıya indireceğini söyledi. Avrupalı ​​ortaklar yabancı risk konusunda uyardı…",
+     "baslik": "Fransa, Rus vatandaşlarına verilen turist vizesi sayısını yarıya indirecek",
+     "ozet": "Fransa Dışişleri Bakanı Jean-Noël Barrot, Rus vatandaşlarına verilen turist vizesi sayısını yarıya indireceklerini açıkladı. Avrupalı ortakların yabancı müdahale riskine karşı uyarıları gündemde.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -357,27 +281,56 @@
        "link": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
       },
       {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/international/article/2026/12/05/france-to-halve-number-of-tourist-visas-to-russians-says-foreign-minister_6796005_4.html"
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
       }
      ]
     },
     {
-     "baslik": "MI6 şefi yapay zekanın 'yıkıcı riskleri' konusunda uyardı, 'tehlike' konusunda toplu eylem çağrısında bulundu",
-     "ozet": "Doha'da nadir görülen bir halka açık konuşmada, İngiltere'nin casus şefi, yaklaşan siber kesintiler ve potansiyel olarak yıkıcı yapay zeka destekli silah riskleri konusunda uyardı ve Rusya'yı gerilimi tırmandırmakla suçladı.",
+     "baslik": "ABD'li yetkililer: Çin yeni tür bir uzay silahı test etti",
+     "ozet": "Reuters'a göre bir ABD amirali Çin'in silah testini 'küstah' olarak niteledi ve testin uzay savaşına dair perdeyi araladığını söyledi. Ars Technica'ya göre bir ABD yetkilisi, Çin'in ABD'nin henüz yapmadığı bir şeyi yaptığını belirtti.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5"
       },
       {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
-      },
+       "ad": "Ars Technica",
+       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin, Güney Çin Denizi'nde Filipinler gemisine su topuyla müdahale etti",
+     "ozet": "Reuters'a göre Çin, Güney Çin Denizi'nde bir Filipinler gemisine su topu kullandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
        "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail'de 6 milletvekili Eisenkot'un partisine katıldı",
+     "ozet": "İsrail'de eski Başbakan Naftali Bennett ile anlaşmazlık yaşayan Birlikte Listesi'nin 6 milletvekili, hükümet kurma çalışmalarını sürdüren Gadi Eisenkot'un Yashar Partisi'ne katılma kararı aldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/israilde-eski-basbakan-bennett-ile-yollarini-ayiran-6-milletvekili-eisenkotun-partisine-katildi/4149243"
+      }
+     ]
+    },
+    {
+     "baslik": "Guterres, İsrail'i komşu ülkelerde istikrarsızlığı sürdürmekle suçladı",
+     "ozet": "BM Genel Sekreteri Antonio Guterres, Orta Doğu'daki sorunların merkezinde Filistin'in yer aldığını belirterek İsrail'i komşu devletlerde istikrarsızlığı sürdürmeye istekli olmakla suçladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/bm-genel-sekreteri-guterres-israili-komsularinda-istikrarsizlik-istemekle-sucladi/4149144"
       }
      ]
     }
@@ -389,11 +342,11 @@
    "haberler": [
     {
      "baslik": "Avrupalı sanayiciler AB'nin zorunlu tedarik şartlarına karşı çıktı",
-     "ozet": "Avrupalı otomobil, beyaz eşya ve teknoloji sanayisi temsilcileri, AB'nin kritik alanlarda dışa bağımlılığı azaltmayı amaçlayan \"DiversifyEU\" girişimi kapsamında şirketlere tedarik kaynaklarını…",
+     "ozet": "Avrupalı otomobil, beyaz eşya ve teknoloji sanayisi temsilcileri, AB'nin kritik alanlarda dışa bağımlılığı azaltmayı amaçlayan 'DiversifyEU' girişimi kapsamında şirketlere tedarik kaynaklarını çeşitlendirme yükümlülüğü getirilmesine karşı çıktı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
+       "ad": "Anadolu Ajansı",
        "link": "https://www.aa.com.tr/tr/ekonomi/avrupali-sanayiciler-abnin-zorunlu-tedarik-sartlarina-karsi-cikti/4148996"
       },
       {
@@ -403,54 +356,39 @@
      ]
     },
     {
-     "baslik": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
-     "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Uluslararası Havalimanları Konseyi Avrupa Bölgesinin 2026 yılı ekim ayı hava trafik verilerine göre, İstanbul Havalimanı'nın 7,52 milyon yolcuyla…",
-     "etiket": "teyitli",
+     "baslik": "Bakan Şimşek: 2027'nin başında sermaye piyasaları başta olmak üzere reformlar Meclis'e sunulacak",
+     "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'nin başında AK Parti grubunun başta sermaye piyasaları olmak üzere birçok alanda reformu Meclis'e sunacağını söyledi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede/4148795"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/avrupa-nin-en-yogun-10-havalimanindan-3-u-turkiye-de-3796700"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991"
       }
      ]
     },
     {
-     "baslik": "Anthropic ve OpenAI internet şifrelemesinde zayıflıklar saptadı",
-     "ozet": "ABD merkezli yapay zeka şirketleri Anthropic ve OpenAI, yayımlanmamış modellerini test ederken internetin güvenliğini sağlayan bazı kriptografik sistemlerde zafiyetler tespit ettiklerini bildirdi.",
+     "baslik": "Mercedes-Benz ve çalışan temsilcileri maliyet düşürme paketinde anlaştı",
+     "ozet": "Mercedes-Benz ile çalışan temsilcileri, Almanya'daki üretim tesislerinin geleceğini güvence altına alan ve 7 milyar euroyu aşan yatırımı kapsayan paketi, daha uzun çalışma haftası karşılığında kabul etti. Reuters'a göre anlaşma Alman tesislerinin kapatılması ihtimalini gündemden çıkardı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/anthropic-ve-openai-internet-sifrelemesinde-zayifliklar-saptadi-3796711"
+       "link": "https://www.bloomberght.com/mercedes-benz-ile-calisanlar-daha-uzun-calisma-haftasinda-anlasti-3796710"
       },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "FedEx 9 tesisi daha kapatacak",
+     "ozet": "Dünya Gazetesi'ne göre FedEx 9 tesisini daha kapatacak; karardan yaklaşık 700 çalışan etkilenecek.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
        "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/yapay-zeka-testinde-sifreleme-acigi-bulundu-openai-ve-anthropic-takvimi-one-cekti-haberi-850005"
-      }
-     ]
-    },
-    {
-     "baslik": "2. Palandöken Ekonomi Forumu'nda Türkiye-Arap devletleri arasındaki ekonomik işbirliği konuşuldu",
-     "ozet": "Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında, Türkiye ile Arap Devletleri Ligi üyesi ülkeler arasındaki ekonomik ilişkilerin yatırım, finans, enerji, tarım, teknoloji ve lojistik…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu/4149204"
-      }
-     ]
-    },
-    {
-     "baslik": "Bakan Şimşek: 2027'nin başında parti grubumuz birçok alanda reformu Meclise sunacak",
-     "ozet": "Bakan Şimşek, \"Cumhurbaşkanımız 'Reform yapın.' diyor. 2027'nin başında parti grubumuz, başta sermaye piyasaları alanında olmak üzere birçok alanda reformu Meclise sunacak.\" dedi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991"
+       "link": "https://www.dunya.com/ekonomi/fedex-9-tesisi-daha-kapatacak-yaklasik-700-calisan-etkilenecek-haberi-850002"
       }
      ]
     }
@@ -461,57 +399,24 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "İsrail basını: Nvidia'nın 200 bin işlemci tedariki, İsrail'in elektrik şebekesinde yük oluşturacak",
-     "ozet": "İsrail basınına göre, ABD'li çip üreticisi Nvidia'nın, İsrail'de büyük ölçekli tesisler kurmayı planlayan bir grup şirkete 200 bin yapay zeka işlemcisi tedarik etme kararı, ülkenin elektrik…",
+     "baslik": "Gaia, iki milyar yıldızlık galaksi haritasını yayımladı",
+     "ozet": "Avrupa Uzay Ajansı (ESA), Gaia misyonunun iki milyar yıldızı kapsayan yeni galaksi haritasını duyurdu.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/israil-basini-nvidianin-200-bin-islemci-tedariki-israilin-elektrik-sebekesinde-yuk-olusturacak/4149232"
+       "ad": "Hacker News",
+       "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
       }
      ]
     },
     {
-     "baslik": "Anthropic yatırımcısı Tallinn, \"yapay zeka kontrol altına alınmazsa insanlığın yok olacağı\" uyarısında bulundu",
-     "ozet": "ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrolünü aşmasını engelleyecek herhangi bir önlem alınmazsa gelecek birkaç yıl içinde…",
+     "baslik": "400 yıllık gemi enkazındaki kilidin dört harfli şifresi tomografiyle çözüldü",
+     "ozet": "ScienceDaily'e göre bilim insanları, 400 yıldan eski bir gemi enkazından çıkarılan kombinasyonlu kilidin dört harfli şifresini gelişmiş BT taramasıyla çözdü.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insanligin-yok-olacagi-uyarisinda-bulundu/4149030"
-      }
-     ]
-    },
-    {
-     "baslik": "K2 Kamikaze İHA, kamikaze kullanımına yeni bir boyut kattı",
-     "ozet": "Baykar tarafından geliştirilen K2 Kamikaze İHA, AZAK E6 mühimmatıyla gerçekleştirdiği testle yeniden kullanım konseptini ilk kez sahada başarıyla sergiledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti/4148913"
-      }
-     ]
-    },
-    {
-     "baslik": "GÖKTÜRK-1 uydusu, 10 yılda Dünya'nın etrafında 53 bin 400 tur attı",
-     "ozet": "Milli Savunma Bakanlığı (MSB), GÖKTÜRK-1 uydusunun uzaydaki görevi esnasında 10 yılda Dünya'nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini bildirdi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-uydusu-10-yilda-dunyanin-etrafinda-53-bin-400-tur-atti/4148891"
-      }
-     ]
-    },
-    {
-     "baslik": "Çin bağlantılı hackerların, yapay zeka kullanarak bazı ABD kurumlarına sızmış olabileceği iddiası",
-     "ozet": "Çin bağlantılı hackerların, CIA ve FBI tarafından kullanılan ağlar da dahil olmak üzere, ABD hükümetinin bilgisayar sistemlerine son dönemde düzenlenen sızma olaylarının sorumlusu olabilecekleri…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
       }
      ]
     }
@@ -522,13 +427,24 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "NHS tarafından görevden alınan yedi hastanın ölümüyle bağlantılı kalp cerrahı",
-     "ozet": "Bir soruşturma, Karen Booth'un gerçekleştirecek kadar yetenekli olmadığı operasyonları yürüttüğünü ortaya çıkardı.",
+     "baslik": "Diz artrozunda en umut verici ilaç dışı tedaviler: diz bandajı, hidroterapi ve egzersiz",
+     "ozet": "139 klinik çalışmayı ve yaklaşık 10 bin kişiyi kapsayan bir analize göre, diz osteoartriti için ilaç dışı tedavilerden diz bandajı, hidroterapi ve egzersiz en umut verici yöntemler olarak öne çıktı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+      }
+     ]
+    },
+    {
+     "baslik": "Multipl skleroz'da sinir hasarının onarımına dair yeni ipuçları",
+     "ozet": "ScienceDaily'e göre yeni bir araştırma, multipl sklerozun sinir liflerini saran koruyucu tabakaya nasıl zarar verdiğini ve bu hasarın nasıl onarılabileceğini anlamaya yaklaştırıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm"
       }
      ]
     }
@@ -539,51 +455,58 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Dünya Kupası yaklaşırken Wiegman İngiltere 2.0'ı inşa ediyor",
-     "ozet": "İngiltere'nin 2027 Kadınlar Dünya Kupası'ndaki yeri garanti ama teknik direktör Sarina Wiegman hazırlık aşamasında kadroyu nasıl geliştirdi?",
-     "etiket": "teyitli",
+     "baslik": "Manchester United, taraftar protestosuyla geç başlayan maçta Coventry'yi 3-1 yendi",
+     "ozet": "Premier Lig'de Manchester United, taraftar protestosu nedeniyle gecikmeli başlayan maçta sahasında Coventry City'yi 3-1 yendi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/taraftar-protestosu-nedeniyle-gec-baslayan-macta-kazanan-manchester-united-oldu/4149160"
       }
      ]
     },
     {
-     "baslik": "Hamilton, Abu Dhabi'deki muhteşem pole pozisyonunun ardından Hadjar'dan 'çok mutlu'",
-     "ozet": "Lewis Hamilton, sezon kapanışı Abu Dhabi Grand Prix'sinde Isack Hadjar'ın F1'de ilk pole pozisyonunu almasını görmekten \"çok mutlu\" olduğunu söyledi.",
+     "baslik": "Brentford, 88. dakikada Manchester City'yi durdurdu",
+     "ozet": "BBC Sport'a göre Brentford forveti Igor Thiago'nun 88. dakikadaki golü, Manchester City'nin Premier Lig lideri Arsenal'e bir puan yaklaşmasını engelledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp"
-      },
+       "link": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report"
+      }
+     ]
+    },
+    {
+     "baslik": "Formula 1 Abu Dabi GP'sinde pole pozisyonu Hadjar'ın",
+     "ozet": "Sezonun 23. ve son yarışı Abu Dabi Grand Prix'sine Red Bull pilotu Isack Hadjar ilk sıradan başlayacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Spor",
+       "ad": "Anadolu Ajansı",
        "link": "https://www.aa.com.tr/tr/spor/formula-1-abu-dabi-grand-prixsinde-pole-pozisyonu-hadjarin/4149019"
       }
      ]
     },
     {
-     "baslik": "Çıplak parmaklı boksör, dövüş sırasında yere yığılarak hayatını kaybetti",
-     "ozet": "Polonyalı çıplak parmaklı boksör Janusz Magdon, Jordy Famboum'a karşı verdiği mücadele sırasında yere yığılarak hayatını kaybetti.",
+     "baslik": "UK Şampiyonası finalinde Judd Trump ile Wu Yize karşılaşacak",
+     "ozet": "Eski dünya bir numarası Judd Trump, York Barbican'daki UK Şampiyonası finalinde Çinli dünya şampiyonu Wu Yize ile pazar günü karşılaşacak.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout"
+       "link": "https://www.theguardian.com/sport/2026/dec/05/judd-trump-uk-snooker-championship-final-chang-bingyu"
       }
      ]
     }
@@ -594,24 +517,13 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "Fransız yazar Eric-Emmanuel Schmitt: Sözcükler aracılığıyla tanıdığım bir masalın içine girmiş gibi hissediyorum",
-     "ozet": "24. Ankara Kitap Fuarı'nın uluslararası onur konuğu Fransız romancı, oyun yazarı ve sinema yönetmeni Eric-Emmanuel Schmitt, Türkiye'ye geldiğinde sözcükler aracılığıyla tanıdığı masalın içine girmiş…",
+     "baslik": "Eric-Emmanuel Schmitt, Ankara Kitap Fuarı'nın uluslararası onur konuğu",
+     "ozet": "24. Ankara Kitap Fuarı'nın uluslararası onur konuğu Fransız yazar Eric-Emmanuel Schmitt, Türkiye'ye geldiğinde sözcükler aracılığıyla tanıdığı bir masalın içine girmiş gibi hissettiğini söyledi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "ad": "Anadolu Ajansı",
        "link": "https://www.aa.com.tr/tr/kultur/fransiz-yazar-eric-emmanuel-schmitt-sozcukler-araciligiyla-tanidigim-bir-masalin-icine-girmis-gibi-hissediyorum/4149225"
-      }
-     ]
-    },
-    {
-     "baslik": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
-     "ozet": "2 Aile Arasında filminin Ankara galası, oyuncular Gülse Birsel, Devin Özgür Çınar ve Derya Karadaş'ın katılımıyla gerçekleştirildi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173"
       }
      ]
     }
@@ -621,58 +533,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43131316",
-   "baslik_en": "Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling.",
-   "baslik_tr": "C(sp2)-C(sp3) çapraz elektrofil bağlanması için birleştirici bir strateji olarak işbirlikçi nikel katalizi.",
-   "dergi": "Science (New York, N.Y.)",
+   "pmid": "43132083",
+   "baslik_en": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.",
+   "baslik_tr": "Primipar kadınlarda doğum indüksiyonunda yüksek doz ve düşük doz oksitosin (iHOLDs): çift kör, randomize kontrollü çalışma",
+   "dergi": "Lancet (London, England)",
    "yazarlar": [
-    "Majumder M",
-    "Srivardhan V",
-    "Gospodinov K",
+    "Parry-Smith W",
+    "Elsmore A",
+    "Summers H",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Generality in nickel-catalyzed cross-electrophile coupling (XEC) reactions across the major classes of electrophiles is impeded by either mismatched rates of electrophile activation or by unproductive reduction of alkyl partners over catalysts. Here, we apply mechanistic insights to address these two constraints and develop a unified methodology applicable to XEC reactions of (hetero)aryl halides with 1°, 2°, and 3° alkyl halides, redox-active esters, and pyridinium salts under a common catalytic system.",
-   "ozet_tr": "Ana elektrofil sınıfları arasındaki nikel katalizli çapraz elektrofil birleştirme (XEC) reaksiyonlarındaki genellik, ya uyumsuz elektrofil aktivasyon oranları ya da alkil ortaklarının katalizörler üzerinde verimsiz indirgenmesi nedeniyle engellenir. Burada, bu iki kısıtlamayı ele almak için mekanik anlayışlar uyguluyoruz ve ortak bir katalitik sistem altında (hetero)aril halojenürlerin 1°, 2° ve 3° alkil halojenürler, redoks aktif esterler ve piridinyum tuzlarıyla XEC reaksiyonlarına uygulanabilir birleşik bir metodoloji geliştiriyoruz.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131316/",
-   "doi": "https://doi.org/10.1126/science.aei5400"
+   "tur": "Randomize kontrollü çalışma",
+   "ozet_en": "In a double-blind trial across 16 UK maternity units, 976 first-time mothers undergoing induction of labour were randomly given high-dose or standard-dose oxytocin. Caesarean section occurred in 45% of the high-dose group and 40% of the standard-dose group, a difference that was not statistically significant, while uterine tachysystole was more common with the high dose (43% vs 35%). The trial stopped early after a futility analysis, and the authors conclude the findings do not support high-dose oxytocin.",
+   "ozet_tr": "İngiltere'deki 16 doğum ünitesinde yürütülen çift kör çalışmada, doğumu indüklenen 976 ilk kez doğum yapacak kadına rastgele yüksek veya standart doz oksitosin verildi. Sezaryen oranı yüksek doz grubunda %45, standart doz grubunda %40 oldu; fark istatistiksel olarak anlamlı değildi. Uterus aşırı kasılması (taşisistol) yüksek dozda daha sık görüldü (%43'e karşı %35). Çalışma, bir fayda yokluğu analizinin ardından erken durduruldu ve yazarlar bulguların yüksek doz oksitosini desteklemediği sonucuna vardı.",
+   "neden_onemli": "Doğum indüksiyonunda daha yüksek oksitosin dozunun sezaryen oranını düşürmediğini göstererek klinik uygulamaya yön verebilir.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132083/",
+   "doi": "https://doi.org/10.1016/S0140-6736(26)02024-6"
   },
   {
-   "pmid": "43126129",
-   "baslik_en": "Structural basis for broad recognition specificity of an Arabidopsis immune receptor.",
-   "baslik_tr": "Bir Arabidopsis immün reseptörünün geniş tanıma spesifikliğinin yapısal temeli.",
-   "dergi": "Cell",
+   "pmid": "43127054",
+   "baslik_en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo.",
+   "baslik_tr": "Somatik hücrelerde in vivo CRISPR aracılı homolog yönlendirmeli onarımın (HDR) mümkün kılınması",
+   "dergi": "Nature",
    "yazarlar": [
-    "Zhao H",
-    "Szymansky CM",
-    "Lyu X",
+    "Lee WTC",
+    "Warshaw G",
+    "Jin H",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Plant nucleotide-binding leucine-rich repeat (NLR) immune receptors recognize specific pathogen effectors and activate defense responses. The Arabidopsis NLR WRR4A (white rust resistance 4) defies this paradigm by recognizing multiple sequence-divergent effectors from Albugo candida, conferring resistance to multiple pathogen races. Despite minimal sequence similarity, these effectors share a conserved N-terminal ferredoxin-like fold.",
-   "ozet_tr": "Bitki nükleotid bağlayıcı lösin açısından zengin tekrar (NLR) bağışıklık reseptörleri, spesifik patojen efektörlerini tanır ve savunma yanıtlarını etkinleştirir. Arabidopsis NLR WRR4A (beyaz pas direnci 4), Albugo kandidaya ait çok sayıda diziden farklı efektörleri tanıyarak bu paradigmaya meydan okuyor ve birden fazla patojen ırkına direnç kazandırıyor. Minimum dizi benzerliğine rağmen, bu efektörler korunmuş bir N-terminali ferredoksin benzeri katlamayı paylaşırlar.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43126129/",
-   "doi": "https://doi.org/10.1016/j.cell.2026.11.005"
+   "tur": "Laboratuvar / hayvan çalışması",
+   "ozet_en": "Researchers developed an 'HDR booster' that recruits the CtIP protein to CRISPR cut sites while inhibiting 53BP1, making precise gene insertion more efficient in non-dividing cells. In a mouse model of haemophilia B, the booster delivered with lipid nanoparticles and an AAV8 donor restored coagulation activity at an AAV dose about 60-fold lower than non-homologous end-joining approaches, with no detectable increase in genotoxicity. The work was done in cells and mice, so its safety and effectiveness in people remain untested.",
+   "ozet_tr": "Araştırmacılar, CtIP proteinini CRISPR kesim bölgelerine çeken ve 53BP1'i baskılayan bir 'HDR güçlendirici' geliştirdi; bu sayede bölünmeyen hücrelerde hassas gen ekleme daha verimli hale geldi. Hemofili B fare modelinde, lipid nanopartiküllerle ve AAV8 donör şablonuyla verilen güçlendirici, pıhtılaşma aktivitesini non-homolog uç birleştirme yaklaşımlarına göre yaklaşık 60 kat daha düşük AAV dozuyla geri kazandırdı ve genotoksisitede saptanabilir bir artış görülmedi. Çalışma hücre ve fare düzeyinde olduğundan insanlardaki güvenliği ve etkisi henüz sınanmadı.",
+   "neden_onemli": "Gen tedavilerinde yüksek doz AAV toksisitesini azaltabilecek bir yöntem olarak, kalıtsal hastalıkların tedavisi için umut veriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127054/",
+   "doi": "https://doi.org/10.1038/s41586-026-11360-3"
   },
   {
-   "pmid": "43131373",
-   "baslik_en": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system.",
-   "baslik_tr": "Kafadanbacaklıların beyin genişlemesi, merkezi sinir sistemi dışındaki nörojenik organlar tarafından yönlendirilir.",
-   "dergi": "Science (New York, N.Y.)",
+   "pmid": "43131011",
+   "baslik_en": "Balloon Angioplasty vs Aggressive Medical Management for Symptomatic Intracranial Atherosclerotic Stenosis: A Secondary Analysis of the BASIS Randomized Clinical Trial.",
+   "baslik_tr": "Semptomatik intrakraniyal aterosklerotik darlıkta balon anjiyoplasti ile yoğun medikal tedavinin karşılaştırılması: BASIS randomize klinik çalışmasının ikincil analizi",
+   "dergi": "JAMA",
    "yazarlar": [
-    "Stock J",
-    "Hally AM",
-    "Sriworarat C",
+    "Yang M",
+    "Li X",
+    "Sun D",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "Posthatching, squid and octopus brains can grow more than a thousandfold in a matter of weeks. We identify neural progenitors located outside the brain in specialized tissues, the most prominent of which are located adjacent to the eyes. Targeted spatial transcriptomics reveals a heterogeneous population of neural stem cells and progenitors within these tissues. We identify migratory routes that allow neuroblasts to populate lobes in the brain adjacent to the neuropil, creating an oldest-out layering of cell bodies within individual brain regions. Functional manipulation confirms that these tissues are both required and sufficient for proper neurogenesis posthatching.",
-   "ozet_tr": "Kuluçkadan sonra kalamar ve ahtapotların beyinleri birkaç hafta içinde bin kattan fazla büyüyebilir. Beynin dışında özel dokularda yer alan nöral progenitörleri tespit ediyoruz; bunların en belirginleri gözlerin bitişiğinde yer alıyor. Hedeflenen uzaysal transkriptomikler, bu dokulardaki nöral kök hücrelerin ve progenitörlerin heterojen bir popülasyonunu ortaya çıkarır. Nöroblastların, beyindeki nöropile bitişik lobları doldurmasına izin veren göç yollarını belirliyoruz ve bireysel beyin bölgelerinde hücre gövdelerinin en eski katmanlarını oluşturuyoruz. Fonksiyonel manipülasyon, bu dokuların uygun nörojenez sonrası tarama için hem gerekli hem de yeterli olduğunu doğrular.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131373/",
-   "doi": "https://doi.org/10.1126/science.aee8374"
+   "tur": "Randomize klinik çalışmanın ikincil analizi",
+   "ozet_en": "This secondary analysis of the BASIS randomized clinical trial, published in JAMA, assesses 3-year outcomes of submaximal balloon angioplasty plus aggressive medical management versus aggressive medical management alone in patients with symptomatic intracranial atherosclerotic stenosis. The available abstract summary does not report the numerical results, so readers should consult the full paper for the findings.",
+   "ozet_tr": "JAMA'da yayımlanan bu çalışma, BASIS randomize klinik çalışmasının ikincil analizi olarak, semptomatik intrakraniyal aterosklerotik darlığı olan hastalarda submaksimal balon anjiyoplasti artı yoğun medikal tedavinin yalnızca yoğun medikal tedaviyle karşılaştırıldığı 3 yıllık sonuçları değerlendiriyor. Mevcut özet sayısal sonuçları vermediğinden bulgular için makalenin tamamına bakmak gerekir.",
+   "neden_onemli": "Beyin damarlarındaki darlıklar felç riskiyle ilişkili olduğundan, hangi tedavinin daha iyi sonuç verdiği hastalar ve hekimler için önemli.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131011/",
+   "doi": "https://doi.org/10.1001/jama.2026.23893"
   }
  ]
 }
