@@ -1,0 +1,703 @@
+{
+ "tarih": "2026-12-07",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "ABD Senatosu Demokrat lideri Chuck Schumer 2028'de emekli olacak",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İsrail'de Eisenkot, Netanyahu'yu koltuğundan edecek yeni hükümeti duyurdu",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkotun-yeni-hukumet-duyurusu-netanyahu-liderligindeki-asiri-sagci-blokta-tepkiye-yol-acti/4149955"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İsrail ordusu Gazze saldırısında Hamas'ın silahlı kanadının şefini öldürdü",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "EURO 2028 elemelerinin kura çekimi yapıldı",
+   "ozet": "2028 Avrupa Şampiyonası (EURO 2028) elemelerinde gruplar belli oldu.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/spor/euro-2028-elemelerinin-kura-cekimi-yapildi/4149778"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/spor/a-milli-futbol-takimimizin-euro-2028-elemelerinde-rakipleri-belli-oldu-965635.html"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786156/haber/milli-futbol-tak%C4%B1m%C4%B1n%C4%B1n-euro-2028-elemelerindeki-rakipleri-belli-oldu"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
+    },
+    {
+     "ad": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Birçok ilde eğitime kar engeli",
+   "ozet": "Bazı il ve ilçelerde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786154/haber/3-ilde-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-nedeniyle-e%C4%9Fitime-ara-verildi"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/bircok-ilde-egitime-kar-engeli-3932791"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/06/kocaeli-ve-erzurumda-egitime-kar-engeli-okullar-bir-gun-tatil-edildi/"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi",
+     "ozet": "ABD Ulusal Güvenlik Ajansının, yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-sirketlerine-sifreleme-calismalarini-yavaslatma-cagrisi-2562602"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847"
+      }
+     ]
+    },
+    {
+     "baslik": "Adana'da dağda mahsur kalan 36 kişi bulundu",
+     "ozet": "İçişleri Bakanı Mustafa Çiftçi, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibinin yürütülen titiz çalışmalar sonucunda sağ salim bulunduğunu bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
+      },
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/turkiye/adanada-daglik-alanda-mahsur-kalan-36-kisi-bulundu-965642.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu",
+     "ozet": "Milli tenisçi İpek Öz, Ekvador'da düzenlenen WTA 125 düzeyindeki Quito Açık Kadınlar Turnuvası'nda tekler şampiyonluğuna ulaştı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-quito-acikta-sampiyon-oldu/4149795"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/milli-tenisci-ipek-oz-wta-125-quito-open-da-sampiyon-oldu-3932820"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-quito-acikta-sampiyon-oldu/4149795"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Fidan: İran savaşının durması ve bölgedeki istikrarsızlığın son bulması için var gücümüzle çalışıyoruz",
+     "ozet": "Dışişleri Bakanı Hakan Fidan, \"İran savaşının durması ve bölgedeki istikrarsızlığın son bulması için var gücümüzle çalışıyoruz.\" dedi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-iran-savasinin-durmasi-ve-bolgedeki-istikrarsizligin-son-bulmasi-icin-var-gucumuzle-calisiyoruz/4149796"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/06/bakan-fidan-savaslari-sona-erdirmemiz-gerekiyor"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidan-savaslarin-sona-ermesini-istiyoruz-43403904"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGNMWmVqaG1BQmR1U1kzc3IwejZYeTdESlE3YmM1cElqUkd0S05oTnNsd3VzVWZXQ0lRTll2a25ZbG1JRUlqS1l0V2YzZXpzZzl4NlkzbjVQRWVkbDFfeEQzMC1wRVE3VW1HR3kwYzZ1Y0Z0RFNqRk9IRW81V3VreFVBdVkwWi1vb1hTMDhlYnl3ZUJRNmM4TGpKQk8ydkFBUWhEYzZycW9nRXpQTnJBcU05WEVka0hMQk9GZzR2Skc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İngiltere Premier Ligi, Manchester City hakkındaki 958 sayfalık gerekçeli kararı yayımladı",
+     "ozet": "İngiltere Premier Lig yönetimi, Manchester City hakkındaki 958 sayfalık gerekçeli kararı kamuoyuyla paylaştı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/ingiltere-premier-ligi-manchester-city-hakkindaki-958-sayfalik-gerekceli-karari-yayimladi/4149725"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/manchester-city-hakkindaki-958-sayfalik-gerekceli-karar-yayimlandi-2562590"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/ingiltere-premier-ligi-manchester-city-hakkindaki-958-sayfalik-gerekceli-karari-yayimladi/4149725"
+      }
+     ]
+    },
+    {
+     "baslik": "Soykırımcı İsrail'de katil Netanyahu dönemi sona eriyor",
+     "ozet": "İsrail'de muhalefet lideri Gadi Eisenkot, Netanyahu yönetimini sonlandıracak koalisyon hükümetini kurduğunu duyurdu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/dunya/soykirimci-israilde-katil-netanyahu-donemi-sona-eriyor-965641.html"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/dunya/israilde-netanyahu-donemi-sona-erdi-hukumeti-kurduk-7716830"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye'den Halep'e kesintisiz elektrik",
+     "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir'in katılımıyla Halep'te düzenlenen törenle yeni iletim hattı devreye alındı. Bakan Bayraktar, 1…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/dunya/turkiyeden-halepe-kesintisiz-elektrik-965617.html"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/ekonomi/suriyenin-enerji-ihtiyacinda-turkiye-imzasi-1-milyon-haneye-kesintisiz-elektrik-verilecek-7716636"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/turkiye-den-suriye-ye-500-megavat-elektrik-hatti-3796722"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Bölge bakanı, Pakistan'daki altın madeni saldırısında devasa bombalı aracın kullanıldığını söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/huge-car-bomb-explodes-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Avrupa sağı kazanç peşindeyken Meloni ve Le Pen ilişkileri düzeltmek için bir araya geliyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe"
+      },
+      {
+       "ad": "Politico Europe",
+       "link": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ]
+    },
+    {
+     "baslik": "Nidal Hasan'ın infazı: Reuters'in görgü tanığı ifadesi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
+      }
+     ]
+    },
+    {
+     "baslik": "Somali'nin Baidoa kentinde yeniden alevlenen çatışmada 1 sivil öldü, 28 kişi yaralandı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFAyUkFBX2FKOWhwRy1WbUlCb2R1TXBnWFFaeUlMbXJTaUYweWpVUks5VmxvdWp4YWFISEc0eW9MMFQzbF9NbG4zOWJTbHFlN3loR0J1eHByZ0doMUZjSFAtSHI1d2JvenFxOHhQN2pKXzNuY0ZfSWZSbF9VRGRnTDBTTTRwUFNyblNMdmhIZURMVjEyMXk4enQtMUV5RGJw?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Güneydoğu Avustralya'da köpekbalığı saldırısından şüphelenilen bir sörfçü öldürüldü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbThkWmh4WHBmNUNpMTNJSlU1ZXAza1I4QWcxQUViQUFPUmlPaWNJTWVlZGJpRkRkS0tnS1VCbU5SRnJ1TjM4Ui1tV3FBUnV5ZW92dmJ4eldkZGtSNWUzRHY0aHRhc05LRmZJVGpveWZaSEhwazZTa2JVakF4bGpMNHJ2bFJIeWZGbVB6WWhwaWZhQWs?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Kalabalıklar toplu katliamın yıldönümünü anmak için Bondi Plajı'nda toplandı",
+     "ozet": "Binlerce kişi, Hanuka kutlamalarında yaşanan ölümcül toplu silahlı saldırının ardından geçen yılı anmak için Sidney'de toplandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
+      }
+     ]
+    },
+    {
+     "baslik": "DSÖ başkanı, Kongo Demokratik Cumhuriyeti'ndeki şiddetin Ebola salgınını kötüleştirdiği konusunda uyardı",
+     "ozet": "Dünya Sağlık Örgütü Genel Direktörü, silahlı çatışmaların salgının merkez üssündeki Ebola müdahalesini \"raydan çıkardığını\" söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Gazprom: Avrupa'da doğal gaz depolarından çekilen gaz miktarı rekor kırdı",
+     "ozet": "Rus enerji şirketi Gazprom, 4 Aralık'ta Avrupa'daki yeraltı doğal gaz depolarından geçmiş yılların aynı günlerine kıyasla rekor miktarda gaz çekildiğini bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/gazprom-avrupa-da-dogalgazda-cekilen-gaz-miktari-rekor-kirdi-3796720"
+      }
+     ]
+    },
+    {
+     "baslik": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
+     "ozet": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık.\" dedi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/asya-kalkinma-bankasi-ndan-bugune-kadar-turkiye-ye-3-1-milyar-dolar-finansman-3796721"
+      }
+     ]
+    },
+    {
+     "baslik": "2. Palandöken Ekonomi Forumu'nda sermayede insanın konumu konuşuldu",
+     "ozet": "Güney Afrika eski Ticaret, Sanayi ve Rekabet Bakanı Ebrahim Patel, \"Özellikle dünyada doğum oranları düşerken Afrika dünyaya genç insan eklemeye devam ediyor. İnsanlar bu sayede çalışabilir. Yani…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-sermayede-insanin-konumu-konusuldu/4149728"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya'da akaryakıt piyasasında zorluklar devam ediyor",
+     "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkede akaryakıt piyasasındaki durumun oldukça zor olduğunu ve iç piyasadaki arz sıkıntısını gidermek için petrol şirketleriyle çalıştıklarını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572"
+      }
+     ]
+    },
+    {
+     "baslik": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı",
+     "ozet": "Türkiye otomotiv endüstrisi, geçen ay 3 milyar 420 milyon dolarlık ihracata imza attı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "İrlanda, AB’nin çocukları koruma düzenlemesi kapsamında sosyal medyaya gece kısıtlaması getirilmesini önerdi",
+     "ozet": "İrlanda’nın Avrupa Birliği’nin (AB) çocukları çevrim içi ortamda korumayı amaçlayan düzenlemesi kapsamında çocukların ve gençlerin sosyal medya ve video platformlarına gece erişiminin kısıtlanmasını…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/irlanda-ab-nin-cocuklari-koruma-duzenlemesi-kapsaminda-sosyal-medyaya-gece-kisitlamasi-getirilmesini-onerdi/4149809"
+      }
+     ]
+    },
+    {
+     "baslik": "Güney Kore, üniversite öğrencilerine ücretli yapay zeka hizmetlerine erişim desteği verecek",
+     "ozet": "Güney Kore hükümeti, üniversite öğrencilerinin üretken yapay zeka hizmetlerinin ücretli sürümlerine ücretsiz erişebilmesini sağlayacak bir program başlatılacağını bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-kore-universite-ogrencilerine-ucretli-yapay-zeka-hizmetlerine-erisim-destegi-verecek/4149487"
+      }
+     ]
+    },
+    {
+     "baslik": "Meta, Avustralya'da 16 yaş altı kullanıcılara ait 1,5 milyon sosyal medya hesabını kapattı",
+     "ozet": "ABD merkezli teknoloji şirketi Meta Platforms Inc., Avustralya'da 16 yaş altındakilerin sosyal medya kullanımına yönelik yasal düzenleme kapsamında bu yıl toplam 1,5 milyon Instagram ve Facebook…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/meta-avustralyada-16-yas-alti-kullanicilara-ait-1-5-milyon-sosyal-medya-hesabini-kapatti/4149377"
+      }
+     ]
+    },
+    {
+     "baslik": "Antik DNA, Kalkolitik Anadolu'da Artan Hareketliliğe ve Akraba Evliliğine İşaret Ediyor",
+     "ozet": "Cell dergisinde 2026 yılında yayımlanan yeni bir antik DNA çalışması, Kalkolitik Anadolu topluluklarında nüfus azalması yerine artan hareketlilik, doğudan gelen uzun süreli gen akışı ve değişen…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/antik-dna-kalkolitik-anadoluda-artan-hareketlilige-ve-akraba-evliligine-isaret-ediyor-24341"
+      }
+     ]
+    },
+    {
+     "baslik": "Çemka Höyük'teki Kil Kaplar, Güneybatı Asya'da Seramiğin Sanılandan Erken Başladığını Gösterebilir",
+     "ozet": "Antiquity dergisinde 2026 yılında yayımlanan çalışma, Mardin ilindeki Çemka Höyük yerleşiminde MÖ onuncu binyıla tarihlenen Çanak Çömleksiz Neolitik döneme ait düşük sıcaklıkta pişmiş kil kap…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/cemka-hoyukteki-kil-kaplar-guneybati-asyada-seramigin-sanilandan-erken-basladigini-gosterebilir-24339"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Tedavisi mümkün olmayan bağırsak kanseri olduğumu 21 yaşında öğrendim; asla 'çok genç' değilsiniz",
+     "ozet": "Sophie, bağırsak kanseri teşhisi konulan giderek artan sayıda gençten biri.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "'Ailemle teması kesmek yıkıcıydı ama huzuru buldum'",
+     "ozet": "Afrika'da bazı gençler aile yaşamına dair geleneksel bakış açısından uzaklaşıp daha bireyselleşiyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Luigi Mangione, UnitedHealthcare CEO'sunu öldürdüğü için 'kahraman olmadığını' söyledi ve özür diledi",
+     "ozet": "Luigi Mangione, UnitedHealthcare CEO'su Brian Thompson'ı öldürdüğü için özür diledi ve mahkeme dosyasında kendisinin \"kahraman olmadığını\" söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Geç Gabriel kafa vuruşu Arsenal'in Spurs'a karşı puanını kurtardı",
+     "ozet": "Gabriel'in 74. dakikada Declan Rice'ın muhteşem vuruşu, Tottenham'daki kuzey Londra derbisinde Arsenal'e beraberlik kazandırdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report"
+      }
+     ]
+    },
+    {
+     "baslik": "Fulham, Everton'la berabere kalmak için iki kez arkadan geldi",
+     "ozet": "Fulham, Hugo Larsson ve Kenny Tete'nin golleriyle iki kez geriden gelerek Hill Dickinson Stadyumu'nda Everton ile 2-2 berabere kaldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report"
+      }
+     ]
+    },
+    {
+     "baslik": "Badminton Milli Takımı, Avrupa Şampiyonası finallerine yükseldi",
+     "ozet": "Badminton Milli Takımı, 2027 Avrupa Karışık Takımlar Badminton Şampiyonası elemelerinde Ukrayna'yı 3-2 mağlup ederek finallere katılma hakkı kazandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi/4149813"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "\"Oyuncakçı dede\"nin koleksiyonunun depremden kurtarılan parçaları müzede korunuyor",
+     "ozet": "Hatay'ın İskenderun ilçesinde 5 yıl önce Kovid-19 nedeniyle yaşamını yitiren Erdem Erozan'ın yarım asrı aşkın sürede biriktirdiği oyuncak ve süs eşyalarından bazıları, 6 Şubat depremlerinde hasar…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/oyuncakci-dedenin-koleksiyonunun-depremden-kurtarilan-parcalari-muzede-korunuyor/4149392"
+      }
+     ]
+    },
+    {
+     "baslik": "Burdur'un 2 bin 800 yıllık antik kenti: Boubon",
+     "ozet": "Burdur'un Gölhisar ilçesindeki yaklaşık 2 bin 800 yıl öncesine tarihlenen Boubon Antik Kenti, bölgenin tarihine ışık tutuyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/burdurun-2-bin-800-yillik-antik-kenti-boubon/4149380"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43131046",
+   "baslik_en": "Urinary Volume, Osmolality, and Risk of Recurrent Stones: A Secondary Analysis of a Randomized Clinical Trial.",
+   "baslik_tr": "İdrar Hacmi, Osmolalite ve Tekrarlayan Taş Riski: Randomize Bir Klinik Araştırmanın İkincil Analizi.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Harper JD",
+    "Lieske JC",
+    "Desai AC",
+    "et al."
+   ],
+   "tur": "Randomized Controlled Trial, Multicenter Study",
+   "ozet_en": "IMPORTANCE: Increased hydration is fundamental for prevention of urinary stone recurrence, but the optimal measure and amount of sufficient hydration are uncertain. OBJECTIVE: To investigate the association of urinary volume (UV), UV change, and urine osmolality (UO) with stone recurrence. DESIGN, SETTING, AND PARTICIPANTS: This secondary analysis of a randomized clinical trial included adult participants from the Prevention of Urinary Stones With Hydration (PUSH) trial at 6 US clinical centers from October 4, 2017, to April 16, 2024. Eligible participants had at least 1 symptomatic kidney stone event within 3 years and baseline 24-hour UV less than 2 L/d.",
+   "ozet_tr": "ÖNEMİ: Artan hidrasyon, idrar taşı tekrarının önlenmesi için temeldir, ancak yeterli hidrasyonun optimal ölçüsü ve miktarı belirsizdir. AMAÇ: İdrar hacmi (UV), UV değişimi ve idrar osmolalitesi (UO) ile taş nüksü arasındaki ilişkiyi araştırmak. TASARIM, YERLEŞİM VE KATILIMCILAR: Randomize bir klinik çalışmanın bu ikincil analizi, 4 Ekim 2017 ile 16 Nisan 2024 tarihleri ​​arasında ABD'deki 6 klinik merkezde gerçekleştirilen İdrar Taşlarını Hidrasyonla Önleme (PUSH) çalışmasına katılan yetişkin katılımcıları içermiştir. Uygun katılımcılarda 3 yıl içinde en az 1 semptomatik böbrek taşı olayı olmuş ve başlangıçta 24 saatlik UV 2 L/gün'den az olmuştur.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131046/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.46985"
+  },
+  {
+   "pmid": "43131369",
+   "baslik_en": "Compute-in-physics with a memristor dynamic system for combinatorial optimization.",
+   "baslik_tr": "Kombinatoryal optimizasyon için memristör dinamik sistemine sahip fizikte bilgi işlem.",
+   "dergi": "Science (New York, N.Y.)",
+   "yazarlar": [
+    "Jiang M",
+    "Shan K",
+    "Du Z",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "The exponential complexity of NP-hard optimization problems challenges conventional digital computing systems. Although quantum and classical physics-based Ising machines show promise, they are often limited by cryogenic requirements, discretized dynamics, or hybrid digital-analog operation. Here, we present a back-end-of-line (BEOL)-compatible memristor dynamic system. By embedding combinatorial optimization in the continuous physical dynamics of the circuit, our system closes the optimization loop entirely in analog hardware, eliminating iterative updates and data conversion.",
+   "ozet_tr": "NP-zor optimizasyon problemlerinin üstel karmaşıklığı, geleneksel dijital bilgi işlem sistemlerine meydan okuyor. Kuantum ve klasik fizik tabanlı Ising makineleri umut vaat etse de genellikle kriyojenik gereksinimler, ayrık dinamikler veya hibrit dijital-analog operasyonlarla sınırlıdır. Burada, hattın arka ucu (BEOL) uyumlu memristör dinamik sistemi sunuyoruz. Kombinatoryal optimizasyonu devrenin sürekli fiziksel dinamiklerine dahil ederek sistemimiz, optimizasyon döngüsünü tamamen analog donanımda kapatarak yinelemeli güncellemeleri ve veri dönüştürmeyi ortadan kaldırır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131369/",
+   "doi": "https://doi.org/10.1126/science.aec3435"
+  },
+  {
+   "pmid": "43131367",
+   "baslik_en": "A trove of antiviral TRIM family E3 ligases in reptiles.",
+   "baslik_tr": "Sürüngenlerde antiviral TRIM ailesi E3 ligazlarından oluşan bir hazine.",
+   "dergi": "Science (New York, N.Y.)",
+   "yazarlar": [
+    "Boys IN",
+    "Quinlan MR",
+    "Elde NC"
+   ],
+   "tur": "",
+   "ozet_en": "Scaled reptiles (squamates) naturally encounter orthoflaviviruses and in some cases robustly resist infection. To identify antiviral defenses encoded in reptile genomes, we screened a green iguana complementary DNA library and discovered a reptilian tripartite motif (TRIM)-family E3 ubiquitin ligase that reduces dengue virus replication ~10,000-fold in human cells. Experimental evolution identified the orthoflavivirus capsid as a key determinant of harbingerTRIM-mediated restriction, revealing a convergence of TRIMs on viral capsids as targets during viral infections. HarbingerTRIM is situated near an endogenized Harbinger transposon in various copy numbers in squamate genomes.",
+   "ozet_tr": "Ölçekli sürüngenler (squamatlar) doğal olarak ortoflavivirüslerle karşılaşır ve bazı durumlarda enfeksiyona karşı güçlü bir direnç gösterir. Sürüngen genomlarında kodlanan antiviral savunmaları tanımlamak için yeşil iguana tamamlayıcı DNA kütüphanesini taradık ve insan hücrelerinde dang virüsü replikasyonunu yaklaşık 10.000 kat azaltan bir sürüngen üçlü motifi (TRIM) ailesi E3 ubikuitin ligazını keşfettik. Deneysel evrim, ortoflavivirüs kapsidini, haberciTRIM aracılı kısıtlamanın önemli bir belirleyicisi olarak tanımladı ve viral enfeksiyonlar sırasında hedef olarak TRIM'lerin viral kapsidler üzerinde yakınsamasını ortaya çıkardı. HarbingerTRIM, skuamat genomlarındaki çeşitli kopya sayılarında endojenize edilmiş bir Harbinger transpozonunun yakınında bulunur.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131367/",
+   "doi": "https://doi.org/10.1126/science.adz8341"
+  }
+ ]
+}
