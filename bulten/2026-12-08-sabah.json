@@ -1,12 +1,11 @@
 {
  "tarih": "2026-12-08",
  "donem": "sabah",
- "giris": "Bugünkü bültende Bartın'daki maden kazası, kar nedeniyle birçok ilde ara verilen eğitim ve ABD'de olası hükümet kapanmasının Ukrayna ile yurt dışındaki askerlere etkisi öne çıkıyor. İsrail'de Eisenkot'un hükümet kurma çabası ve Almanya'da AfD'nin eyalet yönetimine yaklaşması dış gündemin başlıkları. Bilim tarafında NASA'nın Roman Teleskobu'ndan ilk görüntüler geldi.",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
  "one_cikanlar": [
   {
-   "baslik": "Bartın'da maden ocağında patlama: 16 yaralı",
-   "ozet": "Bartın'da özel bir maden ocağında meydana gelen patlamanın ardından göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavisi hastanede sürüyor; kazanın nedenini araştırmak üzere inceleme başlatıldı.",
-   "neden_onemli": "Maden güvenliği tartışmasını yeniden gündeme taşıyan bir iş kazası.",
+   "baslik": "Bartın'da maden ocağında patlama",
+   "ozet": "Bartın’da özel bir maden ocağında patlama meydana geldi. Göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri hastanede sürüyor. Kazanın araştırılması için Maden ve Petrol…",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -25,95 +24,104 @@
      "ad": "Independent Türkçe",
      "link": "https://www.indyturk.com/node/786195/haber/bart%C4%B1ndaki-maden-oca%C4%9F%C4%B1nda-patlama-16-i%C5%9F%C3%A7i-yaraland%C4%B1"
     }
-   ]
+   ],
+   "neden_onemli": ""
   },
   {
-   "baslik": "Trump: Hükümet kapanırsa Asya ve Avrupa'daki askerler çekilebilir, Ukrayna'ya yardım kesilebilir",
-   "ozet": "ABD Başkanı Donald Trump, Kongre hükümetin kapanmasını önleyemezse Asya ve Avrupa'daki Amerikan askerlerini geri çekmek zorunda kalacaklarını ve Ukrayna'ya yönelik finansmanı daha da kısabileceklerini söyledi. Kongre'nin bütçe yasalarını haftanın sonuna kadar geçirmesi gerekiyor.",
-   "neden_onemli": "Bütçe krizi ABD'nin yurt dışındaki askeri varlığını ve Ukrayna desteğini doğrudan etkileyebilir.",
+   "baslik": "Britain's sweeping social media ban for under-16s to begin in May 2027",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5"
+    },
+    {
      "ad": "France 24",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+     "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
     },
     {
      "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+     "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027"
     },
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/trump-hukumetin-kapanmasi-halinde-askerleri-asya-avrupa-ve-afrikadan-cekmek-zorunda-kalacaklarini-acikladi/4151054"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/08/trumptan-hukumetin-kapanmasi-halinde-abd-askerlerini-cekme-ve-ukraynaya-yardimi-kesme-tehd"
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
     }
-   ]
+   ],
+   "neden_onemli": ""
   },
   {
-   "baslik": "İsrail'de Eisenkot hükümet kurma çabasında: Netanyahu'nun yerini alması gündemde",
-   "ozet": "Gadi Eisenkot, haftalardır Netanyahu'nun eski koalisyon ortaklarıyla görüşerek koalisyonunu genişletmeye çalışıyor. Netanyahu ise Eisenkot'un partisindeki milletvekillerine yeni hükümete güvenoyu vermemeleri çağrısı yaptı.",
-   "neden_onemli": "Güvenoylaması İsrail'de hükümet değişikliği anlamına gelebilir.",
+   "baslik": "Belgian police put convict who swapped places with daughter in prison escape on most-wanted list",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5"
+    },
+    {
      "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Birçok ilde eğitime kar molası",
+   "ozet": "Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime bugün ara verildi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965754.html"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-yagisinda-son-durum-kar-kalinligi-30-santimetreyi-asti-bircok-ilde-okullar-tatil-edildi-istanbulda-kar-nedeniyle-43405742"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/bilgi/foto/kar-tatili-olan-iller-ve-ilceler-8-aralik-2026-sali-bugun-okullar-tatil-mi-hangi-illerde-kar-tatili-var-3933141"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXB4aWxGZjAzRDJKSi1oSGNNSkZWZlJGcG5VY3p5bFAxczdHTW5KRUNZbm8zQXNncmFYUjlGRFB0S21OT3FfZ3lDRDNjUzdNRVZDY3Bfb3FqbS1tREM5QWUyaElva05JVEVJUHM5Rm9yVFhKT0FiX19URnd2RXZnbFduODRIVnY4?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Australian accountant arrested on suspicion of spying for China",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
     },
     {
      "ad": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-eisenkotun-partisindeki-milletvekillerine-hukumete-guvenoyu-vermeyin-cagrisi/4151065"
-    },
-    {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "baslik": "Almanya'da AfD ilk kez bir eyalette iktidara yaklaşıyor",
-   "ozet": "The Guardian'a göre aşırı sağcı AfD, Saksonya-Anhalt'ta başbakan seçimi oylamasıyla bir eyaleti ilk kez yönetmenin eşiğinde. Ana akım partiler, Ulrich Siegmund'un seçilmesini engelleyecek bir aday bulmaya çalışıyor.",
-   "neden_onemli": "Almanya siyasetinde aşırı sağın ilk eyalet yönetimi anlamına gelebilir.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+     "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
     },
     {
      "ad": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+     "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
     }
-   ]
-  },
-  {
-   "baslik": "NASA, Roman Uzay Teleskobu'nun ilk görüntülerini yayınladı",
-   "ozet": "NASA, Nancy Grace Roman Uzay Teleskobu'nun ilk görüntülerini paylaştı. Görüntülerde Samanyolu'nun merkezi, yıldız oluşum bölgeleri ve çok sayıda uzak gökada yer alıyor.",
-   "neden_onemli": "Geniş görüş alanlı teleskop, gökbilimde yeni bir gözlem dönemi başlatıyor.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "Scientific American",
-     "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/"
-    },
-    {
-     "ad": "New Scientist",
-     "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-    },
-    {
-     "ad": "The Verge",
-     "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
-    },
-    {
-     "ad": "NASA",
-     "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
-    }
-   ]
+   ],
+   "neden_onemli": ""
   }
  ],
  "bolumler": [
@@ -122,46 +130,8 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Kar ve buzlanma nedeniyle çok sayıda ilde eğitime ara verildi",
-     "ozet": "Türkiye genelinde etkili olan kar yağışı ve soğuk hava nedeniyle bugün onlarca ilde ve çok sayıda ilçede eğitime ara verildi. Haberlerde il sayısı 11 ile 40 arasında değişiyor; İstanbul'da okullar açık kalacak. Meteoroloji ulaşımda aksama, buzlanma ve don uyarısı yapıyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786193/haber/yo%C4%9Fun-kar-ve-buzlanma-nedeniyle-40-ilde-okullar-tatil-edildi"
-      },
-      {
-       "ad": "Sözcü",
-       "link": "https://www.sozcu.com.tr/8-aralik-2026-sali-okullar-tatil-mi-hangi-illerde-egitime-ara-verildi-p387587"
-      },
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cqwy03d6n56yo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jYTh6eDduN3hrdkQ2SXFNT2hOa3c0WC1tSTRMQ01rVzJ5WV9GYVZEbXJtZ1YtMHplVjFjWjVid2J1dkdGOW1KbHdNTnB5bnl4WldrSmM0YVlTcmJGb2JvYW5PUlZXZUdCaXJmTnRtX3lhTmdCR2xDLXE3Uk4?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Erdoğan, KKTC seçim sonuçları nedeniyle CTP Genel Başkanı İncirli'yi kutladı",
-     "ozet": "Anadolu Ajansı'na göre Cumhurbaşkanı Erdoğan, KKTC'deki seçim sonuçları dolayısıyla CTP Genel Başkanı İncirli'yi kutladı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-kktcdeki-secim-sonuclari-dolayisiyla-ctp-genel-baskani-incirliyi-kutladi/4151146"
-      },
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-ctp-genel-baskani-incirli-yi-kutladi-3933120"
-      }
-     ]
-    },
-    {
-     "baslik": "DEM Parti'den Yeni Parti ve iktidara çağrı",
-     "ozet": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, Yeni Parti ve iktidara yönelik çağrılarda bulundu. Bakırhan, Yeni Parti'ye İzleme Komisyonu'na katılma davetini yineledi.",
+     "baslik": "DEM Parti Eş Genel Başkanı Bakırhan'dan Yeni Parti ve iktidara çağrı",
+     "ozet": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, yaptığı açıklamada Yeni Parti ve iktidara yönelik çağrılarda bulundu. Yeni Parti'ye İzleme Komisyonu'na katılma davetini yineleyen Bakırhan,…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -171,12 +141,76 @@
       {
        "ad": "Medyascope",
        "link": "https://medyascope.tv/2026/12/07/bakirhandan-iktidara-sureci-siyasi-operasyonlarin-arkasina-koymayin/"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-eisenkotun-partisindeki-milletvekillerine-hukumete-guvenoyu-vermeyin-cagrisi/4151065"
       }
      ]
     },
     {
-     "baslik": "Cevdet Yılmaz: Türkiye kritik bir eşikte",
-     "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Türkiye'nin farklı bir lige doğru yürüdüğünü ve bu üst ligde kalıcı olmak durumunda olduğunu söyledi.",
+     "baslik": "Yoğun kar ve buzlanma nedeniyle 40 ilde okullar tatil edildi",
+     "ozet": "Yurt genelinde etkisini sürdüren kar yağışı ve soğuk hava, eğitim faaliyetlerini de olumsuz etkiledi. Meteorolojik değerlendirmeler doğrultusunda ulaşımda yaşanabilecek aksamalar, buzlanma ve don…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786193/haber/yo%C4%9Fun-kar-ve-buzlanma-nedeniyle-40-ilde-okullar-tatil-edildi"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/8-aralik-2026-sali-okullar-tatil-mi-hangi-illerde-egitime-ara-verildi-p387587"
+      }
+     ]
+    },
+    {
+     "baslik": "Kış kapıyı bu kez daha sert çalacak: Önce kar sonra yağmur! İstanbul’da beyaz örtü için dikkat çeken beklenti",
+     "ozet": "Türkiye genelinde kar yağışı, soğuk hava ve sağanak yağış etkisini sürdürürken gözler haftalık hava durumu tahminlerine çevrildi. Meteoroloji Mühendisi Dr. Öğr. Üyesi Güven Özdemir, 8-13 Aralık…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/kis-kapiyi-bu-kez-daha-sert-calacak-once-kar-sonra-yagmur-istanbulda-beyaz-ortu-icin-dikkat-ceken-beklenti-43405002"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWW9Ia0R5aHc0bHJBZTRfUTRlOEszX0FXV1c2YmFzR01zaGRBcm40TlBVdmVFeWN6YWNjTTFoZU5NMWRGblhHcXJGdHEtdi1uRFhKd3NPS25oLVJQMk1mVTZWeTRpcmlWbUdvMDR5WmRkSTNERWxwemxhSHlhS1JWNUlwMGxGTi1uTEtIOFA3SFBkR042WGxjSmpRR1IzMFhVVW1tdzdYeFk2dDBveGpmbHpCZXc3S3JTN05FSlZYbkJsUWNxOWZUZWFIckR6T3BMcmdvS0pRZ0NueFl1VXBpc1dQNEs?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Diyabet ilacı pıhtıyı önlüyor",
+     "ozet": "ABD’li biliminsanları, diyabet ilacının tehlikeli kan pıhtılarını önleyerek kalp krizi ve felç riskini azaltabilecek şaşırtıcı bir etkiye sahip olduğunu keşfetti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/diyabet-ilaci-pihtiyi-onluyor-43405672"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yLU0wRkp6OU8wVlVOX1dESzFLNHNzMWdyMVNpeEdkelRSZlFlYnB5UGFTOGdVQ0dHQlF3c0xNS01YLXRxVTFET0lkbXQzNkJudDZKaF9rZWlEamFZTFdCSjR5SVk4MmhtVXcyRXc4VHZQQ0ZEZkJZZkU1MDY?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "BKM’nin kurucu ortağı Necati Akpınar yaşamını yitirdi",
+     "ozet": "Beşiktaş Kültür Merkezi’nin (BKM) kurucu ortağı ve yapımcı Necati Akpınar, 64 yaşında yaşamını yitirdi. BKM’den yapılan açıklamada, cenaze törenine ilişkin bilgilerin daha sonra paylaşılacağı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/bkm-nin-kurucu-ortagi-necati-akpinar-yasamini-yitirdi-2562933"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEhrVFVCd05uRVVBc3lQbVYtVWFlSDNjNklMUFZqeHprQnNPX25zS1ZJZzlaSXh2TkZlOHlMV2hmeHNTbUVtLXZ2YU9pSmdlaEZCTVhxX1dtYTJzUEtjODhaNWRHQU1oS3lSaVlCZndVbk83MUJTeTgtOHRTdUhKZTNxazA5QkhKUFBpTGtiaE9XQjFXcWFCM3JhcTRfSjdUMGFPaFM2dw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, artık farklı bir lige doğru yürür durumda. Bu üst ligde kalıcı olmak durumunda",
+     "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, kritik bir eşiğe geldi. Artık farklı bir lige doğru yürür durumda. Türkiye, bu üst ligde kalıcı olmak durumunda. Kalıcı olmasının şartı da niteliksel…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
@@ -186,28 +220,17 @@
      ]
     },
     {
-     "baslik": "Gazze'de yağış ve soğuk hava hastalık riskini artırıyor",
-     "ozet": "Gazze Hükümeti Medya Ofisi Genel Müdürü İsmail es-Sevabite'ye göre alçak basınç dalgaları çadırları su basmasının ötesinde bulaşıcı hastalıkların yayılmasına yol açıyor ve yeni can kayıpları riski doğuruyor.",
+     "baslik": "Mevlana'nın öğretileri asırlardır insanlığa rehber oluyor",
+     "ozet": "İslam aleminin büyük mutasavvıflarından Mevlana Celaleddin-i Rumi'nin öğretileri, asırlardır insanlığa rehber oluyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/israil-saldirilari-altindaki-gazzede-yagis-ve-soguk-hava-nedeniyle-hastalik-ve-can-kaybi-uyarisi/4150936"
+       "link": "https://www.aa.com.tr/tr/kultur/mevlananin-ogretileri-asirlardir-insanliga-rehber-oluyor/4151228"
       },
       {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786196/d%C3%BCnya/gazzede-ya%C4%9F%C4%B1%C5%9F-ve-so%C4%9Fuk-hava-alarm%C4%B1-y%C3%BCz-binlerce-ki%C5%9Fi-risk-alt%C4%B1nda"
-      }
-     ]
-    },
-    {
-     "baslik": "BM Genel Kurulu UNRWA'ya desteğini 148 oyla teyit etti",
-     "ozet": "BM Genel Kurulu, UNRWA'nın faaliyetlerine desteğini 11'e karşı 148 oyla yeniden teyit etti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-11e-karsi-148-oyla-unrwanin-faaliyetlerine-destegini-teyit-etti/4151025"
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/mevlananin-ogretileri-asirlardir-insanliga-rehber-oluyor/4151228"
       }
      ]
     }
@@ -218,120 +241,8 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Birleşik Krallık'ta 16 yaş altı sosyal medya yasağı Mayıs 2027'de başlıyor",
-     "ozet": "Reuters ve diğer kaynaklara göre Birleşik Krallık'ta 16 yaş altı çocuklara yönelik kapsamlı sosyal medya yasağı Mayıs 2027'de yürürlüğe girecek. The Guardian'a göre yasak 150 çevrimiçi hizmeti kapsayabilir.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
-      }
-     ]
-    },
-    {
-     "baslik": "Avustralya'da Çin adına casusluk şüphesiyle bir muhasebeci gözaltına alındı",
-     "ozet": "Reuters'a göre Avustralyalı bir muhasebeci Çin adına casusluk yaptığı şüphesiyle tutuklandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "ABD, İran bağlantılı 8 tankeri yaptırım listesinden çıkardı",
-     "ozet": "Reuters'a göre ABD, İran bağlantılı 8 tankeri yaptırım listesinden çıkardı; adımın gemilerin söküme gönderilmesinin önünü açtığı belirtiliyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "İran Dışişleri Bakanı: Ne savaş ne barış durumu sürdürülemez",
-     "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ne savaş ne de barış durumunun sürdürülemez olduğunu belirterek çözümün adil ve dengeli bir anlaşmadan geçtiğini söyledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/iran-ne-savas-ne-baris-durumu-surdurulemez-3797007"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/dunya/iran-disisleri-bakani-erakci-ne-savas-ne-baris-durumu-surdurulemez-haberi-850204"
-      }
-     ]
-    },
-    {
-     "baslik": "Fransız iş insanı Bolloré yolsuzluk davasının açılışında saldırıya uğradı",
-     "ozet": "Medya patronu Vincent Bolloré, yolsuzluk davasının ilk duruşması için mahkemeye gelirken eski bir rakibi tarafından tokatlandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-on-way-into-corruption-trial"
-      },
-      {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "baslik": "Fransa'da Lisnard'ın anketlerdeki yükselişi cumhurbaşkanlığı yarışını belirsizleştirdi",
-     "ozet": "Euronews'a göre Cannes belediye başkanı David Lisnard'ın anketlerdeki yükselişi Fransa'daki cumhurbaşkanlığı yarışına belirsizlik kattı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race"
-      },
-      {
-       "ad": "Politico Europe",
-       "link": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ekonomi",
-   "ad": "Ekonomi & Piyasalar",
-   "haberler": [
-    {
-     "baslik": "Çin'in ticaret fazlası rekor 1,16 trilyon dolara ulaştı",
-     "ozet": "Reuters'a göre Çin'in ticaret fazlası, ihracatın güçlü seyretmesiyle rekor düzey olan 1,16 trilyon dolara çıktı.",
+     "baslik": "China's trade surplus hits record $1.16 trillion as exports stay strong",
+     "ozet": "",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -345,58 +256,185 @@
      ]
     },
     {
-     "baslik": "Tesla ile SpaceX birleşme görüşmelerini sonlandırdı",
-     "ozet": "Tesla ve SpaceX, fiyat konusunda anlaşamamaları üzerine olası birleşme görüşmelerini bitirdi. Tesla, değerlemenin tıkanma noktası olduğunu açıkladı.",
+     "baslik": "New York City teens charged with murder on subway, China protests killing",
+     "ozet": "",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5"
       },
       {
        "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/international/article/2026/12/07/elon-musk-s-spacex-and-tesla-call-off-merger-talks_6797782_4.html"
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/08/teens-charged-with-murder-in-killing-of-chinese-chef-on-nyc-subway_6798079_4.html"
       },
       {
-       "ad": "The Guardian Business",
-       "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf"
       }
      ]
     },
     {
-     "baslik": "Borsa İstanbul günü yüzde 2,11 düşüşle tamamladı",
-     "ozet": "BIST 100 endeksi günü yüzde 2,11 değer kaybederek 10.692,37 puandan kapattı.",
+     "baslik": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+      }
+     ]
+    },
+    {
+     "baslik": "Nvidia investor sues board for damage caused by rehiring Huang",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
+      },
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "ozet": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "New York Times, Letterboxd film platformunu 330 milyon dolara satın alıyor",
+     "ozet": "ABD merkezli medya kuruluşu The New York Times Company, dünya genelindeki sinemaseverleri bir araya getiren Letterboxd platformunu 330 milyon dolar nakit karşılığında satın almak üzere anlaşmaya…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/new-york-times-letterboxd-film-platformunu-330-milyon-dolara-satin-aliyor/4150883"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/nyt-film-platformu-letterboxd-i-satin-aliyor-3796991"
+      }
+     ]
+    },
+    {
+     "baslik": "Elon Musk’s Tesla and SpaceX end merger talks",
+     "ozet": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian Business",
+       "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+      },
+      {
+       "ad": "CNBC",
+       "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İran: Ne savaş ne barış durumu sürdürülemez",
+     "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ne savaşın ne de barışın sürdürülemez olduğunu belirterek çözümün adil ve dengeli bir anlaşmadan geçeceğini söyledi. Erakçi, diplomasiyi tercih ettiklerini, ancak…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/iran-ne-savas-ne-baris-durumu-surdurulemez-3797007"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/iran-disisleri-bakani-erakci-ne-savas-ne-baris-durumu-surdurulemez-haberi-850204"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'de tüketici kredileri beklentilerin altında arttı",
+     "ozet": "ABD'de tüketici kredileri, Ekim'de 14,2 milyar dolarlık beklentiye karşılık 6,2 milyar dolar artarak 5,22 trilyon dolara ulaştı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-de-tuketici-kredileri-beklentilerin-altinda-artti-3797005"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/abdde-tuketici-kredileri-beklentilerin-altinda-artti-haberi-850203"
+      }
+     ]
+    },
+    {
+     "baslik": "Borsa günü düşüşle tamamladı",
+     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,11 değer kaybederek 10.692,37 puandan tamamladı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
        "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4150732"
-      }
-     ]
-    },
-    {
-     "baslik": "Ford, Köln'de otomobil üretimini 2028'in ortasında bitirmeye hazırlanıyor",
-     "ozet": "Bloomberg HT'ye göre Ford, elektrikli araç yatırımının beklentileri karşılamaması ve yüksek maliyetler nedeniyle Köln fabrikasında otomobil üretimini 2028'in ortasında sonlandırmaya hazırlanıyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/ford-koln-deki-bir-asirlik-otomobil-uretimini-sonlandirmaya-hazirlaniyor-3796999"
-      }
-     ]
-    },
-    {
-     "baslik": "Petrol, arz fazlası kaygısıyla düşüşünü sürdürdü",
-     "ozet": "Reuters'a göre petrol fiyatları, arz fazlası endişesinin Hürmüz'deki nakliye riskinden ağır basmasıyla gerilemeyi sürdürdü.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
       }
      ]
     }
@@ -407,58 +445,77 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "NATO Genel Sekreteri Rutte: Yapay zekâ şifreleme sistemlerini beklenenden erken kırabilir",
-     "ozet": "Mark Rutte, yapay zekâdaki hızlı gelişmelerin ittifakın askeri iletişim ve istihbarat bilgilerini koruyan şifreleme sistemlerini beklenenden erken kırabileceğini söyledi. İttifak tehdidi son derece ciddiye alıyor.",
+     "baslik": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
+     "ozet": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/rutte-nato-yapay-zekanin-sifreleme-tehdidini-son-derece-ciddiye-aliyor-3797001"
-      },
-      {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "baslik": "Çin uzay aracı Kamoʻoalewa asteroidinden örnek aldı",
-     "ozet": "Scientific American'a göre Çin'in uzay aracı, Dünya'nın 'yarı uydularından' Kamoʻoalewa'dan örnek topladı; bu, Çin'in uzay biliminde ilerlediğini gösteriyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
        "ad": "Scientific American",
-       "link": "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/"
+       "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/"
+      },
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      },
+      {
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+      },
+      {
+       "ad": "NASA",
+       "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
       }
      ]
     },
     {
-     "baslik": "Yeni çalışma: Venüs bir dönem yaşanabilir olsa da bu uzun sürmemiş olabilir",
-     "ozet": "Yeni bir çalışmaya göre Venüs geçmişte yaşama uygun sıcaklığa sahip olmuş olabilir, ancak bunu sağlayan koşullar gezegeni hızla yaşanamaz hale getirmiş olabilir.",
+     "baslik": "Kindle books are getting author commentaries",
+     "ozet": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"
       },
       {
-       "ad": "Scientific American",
-       "link": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/"
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/"
       }
      ]
     },
     {
-     "baslik": "Vagus siniri uyarımı epilepsi nöbetlerini bağırsak mikrobiyomu yoluyla azaltıyor olabilir",
-     "ozet": "New Scientist'e göre vagus siniri uyarımı epilepsi nöbetlerini önleyebiliyor; yeni bulgular bunun bağırsak mikrobiyomu üzerinden gerçekleşebileceğini düşündürüyor.",
+     "baslik": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+     "ozet": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+      },
+      {
+       "ad": "Hacker News",
+       "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
+     "ozet": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208"
+      }
+     ]
+    },
+    {
+     "baslik": "TEKNOFEST Mavi Vatan 1-4 Temmuz'da İzmir'de gerçekleştirilecek",
+     "ozet": "Türkiye Teknoloji Takımı Vakfı (T3 Vakfı) Mütevelli Heyeti Başkanı ve TEKNOFEST Yönetim Kurulu Başkanı Selçuk Bayraktar, TEKNOFEST Mavi Vatan'ın 1-4 Temmuz'da İzmir Tersanesi Komutanlığında…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknofest-mavi-vatan-1-4-temmuzda-izmirde-gerceklestirilecek/4151088"
       }
      ]
     }
@@ -469,50 +526,35 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Etik kurul: Embriyo araştırmalarında 14 günlük sınır 30 güne çıkarılsın",
-     "ozet": "Büyük bir rapora göre insan embriyosu araştırmalarındaki 14 günlük yasal sınırın 30 güne uzatılması, kısırlık gibi alanlardaki çalışmalara yardımcı olabilir. Çoğu ülke bugün 14 günden sonrasına izin vermiyor.",
-     "etiket": "teyitli",
+     "baslik": "Allow scientists to experiment on more advanced embryos, says major report",
+     "ozet": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
        "link": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
       }
      ]
     },
     {
-     "baslik": "Lilly'nin retatrutid ilacı doğrudan karşılaştırmada Zepbound'dan fazla kilo kaybettirdi",
-     "ozet": "STAT News'e göre Eli Lilly, yeni nesil obezite ilacı retatrutidin Zepbound ile doğrudan karşılaştırıldığı çalışmada daha fazla kilo kaybı sağladığını açıkladı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Kızamıkla ilişkili ölümler için yeni tanım benimsendi",
-     "ozet": "STAT News'e göre bir halk sağlığı grubu, kızamıkla ilişkili ölümleri tanımlamak için yeni bir standart kabul etti; amaç hastalığın etkisinin daha iyi anlaşılması.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "İskoçya'da kıdemli doktorlar grev kararı aldı",
-     "ozet": "BMA İskoçya'nın oylamasında kıdemli hekimlerin yüzde 79,9'u çalışma koşulları ve ücret anlaşmazlığı nedeniyle greve gitmeyi onayladı.",
+     "baslik": "Senior doctors in Scotland vote to strike in pay dispute",
+     "ozet": "In a ballot of the British Medical Association (BMA) Scotland, 79.9% of consultant doctors voted to strike over working conditions and pay.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
        "link": "https://www.bbc.co.uk/news/articles/cmwy8xxq1wz7o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+     "ozet": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss"
       }
      ]
     }
@@ -523,8 +565,23 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "FA Cup üçüncü turunda Chelsea–Manchester United eşleşmesi",
-     "ozet": "FA Cup üçüncü tur kurasında Manchester United, deplasmanda Chelsea ile eşleşti; altı eşleşme Premier League takımları arasında.",
+     "baslik": "Former England captain Knight retires from cricket",
+     "ozet": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket"
+      }
+     ]
+    },
+    {
+     "baslik": "Man Utd drawn away to Chelsea in FA Cup third round",
+     "ozet": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -538,19 +595,8 @@
      ]
     },
     {
-     "baslik": "Süper Lig'de 14. hafta Kasımpaşa–Göztepe 1-1 ile kapandı",
-     "ozet": "Trendyol Süper Lig'de 14. haftanın kapanış maçında Kasımpaşa ile Göztepe 1-1 berabere kaldı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/kasimpasa-ile-goztepe-berabere-kaldi/4150951"
-      }
-     ]
-    },
-    {
-     "baslik": "Galatasaray, Şampiyonlar Ligi'nde AEK'e konuk olacak",
-     "ozet": "UEFA Şampiyonlar Ligi'nin 6. haftasında Galatasaray, Yunanistan ekibi AEK'in konuğu olacak. Teknik direktör Okan Buruk zor bir atmosfer beklediklerini söyledi.",
+     "baslik": "Galatasaray Teknik Direktörü Okan Buruk: Zor bir atmosfer olacak",
+     "ozet": "UEFA Şampiyonlar Ligi'nin altıncı haftasında Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
@@ -566,48 +612,24 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "The Odyssey, 2027 Altın Küre adaylıklarında zirvede",
-     "ozet": "Christopher Nolan'ın The Odyssey filmi, 9 dalda aday gösterilerek 2027 Altın Küre Ödülleri'nde en fazla adaylık alan yapım oldu.",
-     "etiket": "teyitli",
+     "baslik": "The Odyssey, 2027 Altın Küre Ödülleri'nde \"en fazla adaylık kazanan film\" oldu",
+     "ozet": "Oscar ödüllü yönetmen Christopher Nolan'ın yönettiği The Odyssey filmi, 2027 Altın Küre Ödülleri'nde 9 farklı dalda \"en fazla aday gösterilen yapım\" oldu.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Kültür-Sanat",
        "link": "https://www.aa.com.tr/tr/kultur/the-odyssey-2027-altin-kure-odullerinde-en-fazla-adaylik-kazanan-film-oldu/4151083"
-      },
-      {
-       "ad": "BBC Culture & Arts",
-       "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
       }
      ]
     },
     {
-     "baslik": "Notre-Dame Katedrali'nde Claire Tabouret'in altı yeni vitrayı tanıtıldı",
-     "ozet": "Notre-Dame'da, 19. yüzyıldan kalma pencerelerin yerine geçen sanatçı Claire Tabouret imzalı altı çağdaş vitray açıldı. Vitraylar restorasyonun en uzun tartışmalarından birine konu oldu.",
-     "etiket": "teyitli",
+     "baslik": "Banksy tribute to Michael Caine appears in London",
+     "ozet": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
-      },
-      {
-       "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/12/07/notre-dame-de-parise-alti-yeni-vitray-macron-yeniden-dogusta-yeni-asamayi-ovdu"
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -617,58 +639,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43147578",
-   "baslik_en": "SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes.",
-   "baslik_tr": "Tip 2 diyabette kalp yetmezliği riski gruplarına göre SGLT2 inhibitörleri",
-   "dergi": "JAMA internal medicine",
-   "yazarlar": [
-    "Fan Z",
-    "Bidel Z",
-    "Zeng G",
-    "et al."
-   ],
-   "tur": "Journal Article",
-   "ozet_en": "This UK cohort study followed 107,419 adults with type 2 diabetes and no prior cardiovascular disease who started an SGLT2 inhibitor or a DPP-4 inhibitor. The 3-year incidence of heart failure was 2.11% with SGLT2 inhibitors versus 2.86% with DPP-4 inhibitors (HR 0.76), with lower stroke and major cardiovascular event risk but higher genital infection and diabetic ketoacidosis risk. It is an observational study, so causality cannot be proven.",
-   "ozet_tr": "Bu Birleşik Krallık kohort çalışması, kardiyovasküler hastalığı olmayan ve SGLT2 inhibitörü ya da DPP-4 inhibitörü başlayan 107.419 tip 2 diyabetli yetişkini izledi. 3 yıllık kalp yetmezliği görülme oranı SGLT2 inhibitörlerinde yüzde 2,11, DPP-4 inhibitörlerinde yüzde 2,86 idi (HR 0,76); inme ve majör kardiyovasküler olay riski de daha düşüktü, ancak genital enfeksiyon ve diyabetik ketoasidoz riski daha yüksekti. Çalışma gözlemsel olduğu için nedensellik kanıtlanamaz.",
-   "neden_onemli": "Diyabet ilacı seçiminde kalp yetmezliği riskinin ve yan etkilerin birlikte değerlendirildiğini gösteriyor.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147578/",
-   "doi": "https://doi.org/10.1001/jamainternmed.2026.6432"
-  },
-  {
-   "pmid": "43148163",
-   "baslik_en": "Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.",
-   "baslik_tr": "ABD'de bitişik eyaletlerde birleşik sıcaklık ve yangın kaynaklı hava kirliliğinden ölüm riski",
-   "dergi": "Annals of internal medicine",
-   "yazarlar": [
-    "Chu L",
-    "Wei J",
-    "Guo Y",
-    "et al."
-   ],
-   "tur": "Journal Article",
-   "ozet_en": "Researchers analysed 34.6 million deaths across 3,103 US counties from 2008 to 2020. Days with wildfire-related PM2.5 or ozone were linked to about 3-4% higher short-term mortality, and the risk was higher when such days coincided with heat. Estimated annual deaths were about 8,600 for PM2.5 fire days and 6,560 for ozone fire days. The analysis is population-level and cannot guide individual decisions.",
-   "ozet_tr": "Araştırmacılar 2008-2020 arasında ABD'nin 3.103 ilçesindeki 34,6 milyon ölümü inceledi. Orman yangınıyla ilişkili PM2,5 veya ozon yüksek olan günler kısa vadeli ölüm riskinde yaklaşık yüzde 3-4 artışla ilişkiliydi; bu günler sıcakla çakıştığında risk daha da yüksekti. Tahmini yıllık ölüm sayısı PM2,5 yangın günlerinde yaklaşık 8.600, ozon yangın günlerinde 6.560 idi. Analiz nüfus düzeyindedir ve bireysel kararlara yön veremez.",
-   "neden_onemli": "İklim kaynaklı sıcak hava ve yangın dumanının birlikte ölüm riskini artırdığını gösteriyor.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
-   "doi": "https://doi.org/10.7326/ANNALS-26-02412"
-  },
-  {
-   "pmid": "43147558",
-   "baslik_en": "Guillain-Barré Syndrome Risk After RSVpreF Vaccination in Older Adults.",
-   "baslik_tr": "65 yaş üstü yetişkinlerde RSVpreF aşısı sonrası Guillain-Barré sendromu riski",
+   "pmid": "43147561",
+   "baslik_en": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial.",
+   "baslik_tr": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial.",
    "dergi": "JAMA network open",
    "yazarlar": [
-    "Wu J",
-    "Bosan R",
-    "Cantos K",
+    "Girerd S",
+    "Jaisser F",
+    "Duarte K",
     "et al."
    ],
-   "tur": "Journal Article",
-   "ozet_en": "Using Medicare data on 1,584,636 adults aged 65 or older who received the RSVpreF vaccine, the study compared Guillain-Barré syndrome cases in the weeks after vaccination with a later control period. The incidence rate ratio was 2.86 (95% CI 1.03-7.94) for days 1-21 and 2.18 (not statistically significant) for days 1-42, corresponding to roughly 6.65 excess cases per million vaccinations in the first 21 days. The event is very rare and the confidence intervals are wide.",
-   "ozet_tr": "Medicare verilerinden 65 yaş ve üzeri 1.584.636 yetişkin incelendi; RSVpreF aşısından sonraki haftalardaki Guillain-Barré sendromu vakaları daha geç bir kontrol dönemiyle karşılaştırıldı. Oran artışı 1-21. günlerde 2,86 (%95 GA 1,03-7,94), 1-42. günlerde 2,18 idi (istatistiksel olarak anlamlı değil); bu, ilk 21 günde milyon aşıda yaklaşık 6,65 ek vaka demek. Olay çok nadirdir ve güven aralıkları geniştir.",
-   "neden_onemli": "Yaşlılarda RSV aşısının güvenlik izlemesi için nadir bir yan etkinin büyüklüğünü ortaya koyuyor.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147558/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47924"
+   "tur": "Randomized Controlled Trial, Multicenter Study",
+   "ozet_en": "IMPORTANCE: Kidney transplant from expanded criteria donors (ECDs) is associated with poorer graft function. Although mineralocorticoid receptor blockade prevents ischemia/reperfusion kidney injury in experimental models, clinical evidence in kidney transplant is limited. OBJECTIVE: To ascertain whether short-term perioperative eplerenone improves graft function after a kidney transplant from ECDs. DESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial was conducted in 7 transplant centers in France. Adult patients receiving hemodialysis and undergoing a single or dual kidney transplant from a deceased ECD were enrolled from October 19, 2016, to August 3, 2021.",
+   "ozet_tr": "IMPORTANCE: Kidney transplant from expanded criteria donors (ECDs) is associated with poorer graft function. Although mineralocorticoid receptor blockade prevents ischemia/reperfusion kidney injury in experimental models, clinical evidence in kidney transplant is limited. OBJECTIVE: To ascertain whether short-term perioperative eplerenone improves graft function after a kidney transplant from ECDs. DESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial was conducted in 7 transplant centers in France. Adult patients receiving hemodialysis and undergoing a single or dual kidney transplant from a deceased ECD were enrolled from October 19, 2016, to August 3, 2021.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147561/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47251"
+  },
+  {
+   "pmid": "43147917",
+   "baslik_en": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
+   "baslik_tr": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
+   "dergi": "Circulation",
+   "yazarlar": [
+    "Bray JE",
+    "Djarv T",
+    "Drennan IR",
+    "et al."
+   ],
+   "tur": "Consensus Statement, Review",
+   "ozet_en": "This is the annual summary of the International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid.",
+   "ozet_tr": "This is the annual summary of the International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147917/",
+   "doi": "https://doi.org/10.1161/CIR.0000000000001473"
+  },
+  {
+   "pmid": "43146459",
+   "baslik_en": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+   "baslik_tr": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+   "dergi": "Circulation",
+   "yazarlar": [
+    "Mukherjee M",
+    "Weber BN",
+    "Addison D",
+    "et al."
+   ],
+   "tur": "Review",
+   "ozet_en": "Myocardial inflammation is a shared pathway of injury across autoimmune, infectious, ischemic, hemodynamic, and toxic pathologies and a major contributor to adverse remodeling, arrhythmias, and heart failure. Despite substantial advances in cardiovascular science, diagnosis remains challenging because of nonspecific clinical presentations, limited biomarker specificity, and pronounced phenotypic heterogeneity, with important implications for prognosis and management.",
+   "ozet_tr": "Myocardial inflammation is a shared pathway of injury across autoimmune, infectious, ischemic, hemodynamic, and toxic pathologies and a major contributor to adverse remodeling, arrhythmias, and heart failure. Despite substantial advances in cardiovascular science, diagnosis remains challenging because of nonspecific clinical presentations, limited biomarker specificity, and pronounced phenotypic heterogeneity, with important implications for prognosis and management.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146459/",
+   "doi": "https://doi.org/10.1161/CIR.0000000000001487"
   }
  ]
 }
