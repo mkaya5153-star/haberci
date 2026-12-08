@@ -1,0 +1,674 @@
+{
+ "tarih": "2026-12-08",
+ "donem": "sabah",
+ "giris": "Bugünkü bültende Bartın'daki maden kazası, kar nedeniyle birçok ilde ara verilen eğitim ve ABD'de olası hükümet kapanmasının Ukrayna ile yurt dışındaki askerlere etkisi öne çıkıyor. İsrail'de Eisenkot'un hükümet kurma çabası ve Almanya'da AfD'nin eyalet yönetimine yaklaşması dış gündemin başlıkları. Bilim tarafında NASA'nın Roman Teleskobu'ndan ilk görüntüler geldi.",
+ "one_cikanlar": [
+  {
+   "baslik": "Bartın'da maden ocağında patlama: 16 yaralı",
+   "ozet": "Bartın'da özel bir maden ocağında meydana gelen patlamanın ardından göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavisi hastanede sürüyor; kazanın nedenini araştırmak üzere inceleme başlatıldı.",
+   "neden_onemli": "Maden güvenliği tartışmasını yeniden gündeme taşıyan bir iş kazası.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/amasra-da-maden-ocağında-patlama-meydana-geldi-14-madenci-yaralandı/a-80162767?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/07/bartinda-maden-ocaginda-patlama-iscilerin-tamami-tahliye-edildi"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786195/haber/bart%C4%B1ndaki-maden-oca%C4%9F%C4%B1nda-patlama-16-i%C5%9F%C3%A7i-yaraland%C4%B1"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump: Hükümet kapanırsa Asya ve Avrupa'daki askerler çekilebilir, Ukrayna'ya yardım kesilebilir",
+   "ozet": "ABD Başkanı Donald Trump, Kongre hükümetin kapanmasını önleyemezse Asya ve Avrupa'daki Amerikan askerlerini geri çekmek zorunda kalacaklarını ve Ukrayna'ya yönelik finansmanı daha da kısabileceklerini söyledi. Kongre'nin bütçe yasalarını haftanın sonuna kadar geçirmesi gerekiyor.",
+   "neden_onemli": "Bütçe krizi ABD'nin yurt dışındaki askeri varlığını ve Ukrayna desteğini doğrudan etkileyebilir.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/trump-hukumetin-kapanmasi-halinde-askerleri-asya-avrupa-ve-afrikadan-cekmek-zorunda-kalacaklarini-acikladi/4151054"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/08/trumptan-hukumetin-kapanmasi-halinde-abd-askerlerini-cekme-ve-ukraynaya-yardimi-kesme-tehd"
+    }
+   ]
+  },
+  {
+   "baslik": "İsrail'de Eisenkot hükümet kurma çabasında: Netanyahu'nun yerini alması gündemde",
+   "ozet": "Gadi Eisenkot, haftalardır Netanyahu'nun eski koalisyon ortaklarıyla görüşerek koalisyonunu genişletmeye çalışıyor. Netanyahu ise Eisenkot'un partisindeki milletvekillerine yeni hükümete güvenoyu vermemeleri çağrısı yaptı.",
+   "neden_onemli": "Güvenoylaması İsrail'de hükümet değişikliği anlamına gelebilir.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-eisenkotun-partisindeki-milletvekillerine-hukumete-guvenoyu-vermeyin-cagrisi/4151065"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "baslik": "Almanya'da AfD ilk kez bir eyalette iktidara yaklaşıyor",
+   "ozet": "The Guardian'a göre aşırı sağcı AfD, Saksonya-Anhalt'ta başbakan seçimi oylamasıyla bir eyaleti ilk kez yönetmenin eşiğinde. Ana akım partiler, Ulrich Siegmund'un seçilmesini engelleyecek bir aday bulmaya çalışıyor.",
+   "neden_onemli": "Almanya siyasetinde aşırı sağın ilk eyalet yönetimi anlamına gelebilir.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "baslik": "NASA, Roman Uzay Teleskobu'nun ilk görüntülerini yayınladı",
+   "ozet": "NASA, Nancy Grace Roman Uzay Teleskobu'nun ilk görüntülerini paylaştı. Görüntülerde Samanyolu'nun merkezi, yıldız oluşum bölgeleri ve çok sayıda uzak gökada yer alıyor.",
+   "neden_onemli": "Geniş görüş alanlı teleskop, gökbilimde yeni bir gözlem dönemi başlatıyor.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Scientific American",
+     "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/"
+    },
+    {
+     "ad": "New Scientist",
+     "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "ad": "The Verge",
+     "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+    },
+    {
+     "ad": "NASA",
+     "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    }
+   ]
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Kar ve buzlanma nedeniyle çok sayıda ilde eğitime ara verildi",
+     "ozet": "Türkiye genelinde etkili olan kar yağışı ve soğuk hava nedeniyle bugün onlarca ilde ve çok sayıda ilçede eğitime ara verildi. Haberlerde il sayısı 11 ile 40 arasında değişiyor; İstanbul'da okullar açık kalacak. Meteoroloji ulaşımda aksama, buzlanma ve don uyarısı yapıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786193/haber/yo%C4%9Fun-kar-ve-buzlanma-nedeniyle-40-ilde-okullar-tatil-edildi"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/8-aralik-2026-sali-okullar-tatil-mi-hangi-illerde-egitime-ara-verildi-p387587"
+      },
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cqwy03d6n56yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jYTh6eDduN3hrdkQ2SXFNT2hOa3c0WC1tSTRMQ01rVzJ5WV9GYVZEbXJtZ1YtMHplVjFjWjVid2J1dkdGOW1KbHdNTnB5bnl4WldrSmM0YVlTcmJGb2JvYW5PUlZXZUdCaXJmTnRtX3lhTmdCR2xDLXE3Uk4?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Erdoğan, KKTC seçim sonuçları nedeniyle CTP Genel Başkanı İncirli'yi kutladı",
+     "ozet": "Anadolu Ajansı'na göre Cumhurbaşkanı Erdoğan, KKTC'deki seçim sonuçları dolayısıyla CTP Genel Başkanı İncirli'yi kutladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-kktcdeki-secim-sonuclari-dolayisiyla-ctp-genel-baskani-incirliyi-kutladi/4151146"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-ctp-genel-baskani-incirli-yi-kutladi-3933120"
+      }
+     ]
+    },
+    {
+     "baslik": "DEM Parti'den Yeni Parti ve iktidara çağrı",
+     "ozet": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, Yeni Parti ve iktidara yönelik çağrılarda bulundu. Bakırhan, Yeni Parti'ye İzleme Komisyonu'na katılma davetini yineledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786194/siyaset/dem-parti-e%C5%9F-genel-ba%C5%9Fkan%C4%B1-bak%C4%B1rhandan-yeni-parti-ve-iktidara-%C3%A7a%C4%9Fr%C4%B1"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/12/07/bakirhandan-iktidara-sureci-siyasi-operasyonlarin-arkasina-koymayin/"
+      }
+     ]
+    },
+    {
+     "baslik": "Cevdet Yılmaz: Türkiye kritik bir eşikte",
+     "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Türkiye'nin farklı bir lige doğru yürüdüğünü ve bu üst ligde kalıcı olmak durumunda olduğunu söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-artik-farkli-bir-lige-dogru-yurur-durumda-bu-ust-ligde-kalici-olmak-durumunda/4151232"
+      }
+     ]
+    },
+    {
+     "baslik": "Gazze'de yağış ve soğuk hava hastalık riskini artırıyor",
+     "ozet": "Gazze Hükümeti Medya Ofisi Genel Müdürü İsmail es-Sevabite'ye göre alçak basınç dalgaları çadırları su basmasının ötesinde bulaşıcı hastalıkların yayılmasına yol açıyor ve yeni can kayıpları riski doğuruyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/israil-saldirilari-altindaki-gazzede-yagis-ve-soguk-hava-nedeniyle-hastalik-ve-can-kaybi-uyarisi/4150936"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786196/d%C3%BCnya/gazzede-ya%C4%9F%C4%B1%C5%9F-ve-so%C4%9Fuk-hava-alarm%C4%B1-y%C3%BCz-binlerce-ki%C5%9Fi-risk-alt%C4%B1nda"
+      }
+     ]
+    },
+    {
+     "baslik": "BM Genel Kurulu UNRWA'ya desteğini 148 oyla teyit etti",
+     "ozet": "BM Genel Kurulu, UNRWA'nın faaliyetlerine desteğini 11'e karşı 148 oyla yeniden teyit etti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-11e-karsi-148-oyla-unrwanin-faaliyetlerine-destegini-teyit-etti/4151025"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Birleşik Krallık'ta 16 yaş altı sosyal medya yasağı Mayıs 2027'de başlıyor",
+     "ozet": "Reuters ve diğer kaynaklara göre Birleşik Krallık'ta 16 yaş altı çocuklara yönelik kapsamlı sosyal medya yasağı Mayıs 2027'de yürürlüğe girecek. The Guardian'a göre yasak 150 çevrimiçi hizmeti kapsayabilir.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+      }
+     ]
+    },
+    {
+     "baslik": "Avustralya'da Çin adına casusluk şüphesiyle bir muhasebeci gözaltına alındı",
+     "ozet": "Reuters'a göre Avustralyalı bir muhasebeci Çin adına casusluk yaptığı şüphesiyle tutuklandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD, İran bağlantılı 8 tankeri yaptırım listesinden çıkardı",
+     "ozet": "Reuters'a göre ABD, İran bağlantılı 8 tankeri yaptırım listesinden çıkardı; adımın gemilerin söküme gönderilmesinin önünü açtığı belirtiliyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İran Dışişleri Bakanı: Ne savaş ne barış durumu sürdürülemez",
+     "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ne savaş ne de barış durumunun sürdürülemez olduğunu belirterek çözümün adil ve dengeli bir anlaşmadan geçtiğini söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/iran-ne-savas-ne-baris-durumu-surdurulemez-3797007"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/iran-disisleri-bakani-erakci-ne-savas-ne-baris-durumu-surdurulemez-haberi-850204"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransız iş insanı Bolloré yolsuzluk davasının açılışında saldırıya uğradı",
+     "ozet": "Medya patronu Vincent Bolloré, yolsuzluk davasının ilk duruşması için mahkemeye gelirken eski bir rakibi tarafından tokatlandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-on-way-into-corruption-trial"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransa'da Lisnard'ın anketlerdeki yükselişi cumhurbaşkanlığı yarışını belirsizleştirdi",
+     "ozet": "Euronews'a göre Cannes belediye başkanı David Lisnard'ın anketlerdeki yükselişi Fransa'daki cumhurbaşkanlığı yarışına belirsizlik kattı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race"
+      },
+      {
+       "ad": "Politico Europe",
+       "link": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Çin'in ticaret fazlası rekor 1,16 trilyon dolara ulaştı",
+     "ozet": "Reuters'a göre Çin'in ticaret fazlası, ihracatın güçlü seyretmesiyle rekor düzey olan 1,16 trilyon dolara çıktı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Tesla ile SpaceX birleşme görüşmelerini sonlandırdı",
+     "ozet": "Tesla ve SpaceX, fiyat konusunda anlaşamamaları üzerine olası birleşme görüşmelerini bitirdi. Tesla, değerlemenin tıkanma noktası olduğunu açıkladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/07/elon-musk-s-spacex-and-tesla-call-off-merger-talks_6797782_4.html"
+      },
+      {
+       "ad": "The Guardian Business",
+       "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+      }
+     ]
+    },
+    {
+     "baslik": "Borsa İstanbul günü yüzde 2,11 düşüşle tamamladı",
+     "ozet": "BIST 100 endeksi günü yüzde 2,11 değer kaybederek 10.692,37 puandan kapattı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4150732"
+      }
+     ]
+    },
+    {
+     "baslik": "Ford, Köln'de otomobil üretimini 2028'in ortasında bitirmeye hazırlanıyor",
+     "ozet": "Bloomberg HT'ye göre Ford, elektrikli araç yatırımının beklentileri karşılamaması ve yüksek maliyetler nedeniyle Köln fabrikasında otomobil üretimini 2028'in ortasında sonlandırmaya hazırlanıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/ford-koln-deki-bir-asirlik-otomobil-uretimini-sonlandirmaya-hazirlaniyor-3796999"
+      }
+     ]
+    },
+    {
+     "baslik": "Petrol, arz fazlası kaygısıyla düşüşünü sürdürdü",
+     "ozet": "Reuters'a göre petrol fiyatları, arz fazlası endişesinin Hürmüz'deki nakliye riskinden ağır basmasıyla gerilemeyi sürdürdü.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "NATO Genel Sekreteri Rutte: Yapay zekâ şifreleme sistemlerini beklenenden erken kırabilir",
+     "ozet": "Mark Rutte, yapay zekâdaki hızlı gelişmelerin ittifakın askeri iletişim ve istihbarat bilgilerini koruyan şifreleme sistemlerini beklenenden erken kırabileceğini söyledi. İttifak tehdidi son derece ciddiye alıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/rutte-nato-yapay-zekanin-sifreleme-tehdidini-son-derece-ciddiye-aliyor-3797001"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin uzay aracı Kamoʻoalewa asteroidinden örnek aldı",
+     "ozet": "Scientific American'a göre Çin'in uzay aracı, Dünya'nın 'yarı uydularından' Kamoʻoalewa'dan örnek topladı; bu, Çin'in uzay biliminde ilerlediğini gösteriyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/"
+      }
+     ]
+    },
+    {
+     "baslik": "Yeni çalışma: Venüs bir dönem yaşanabilir olsa da bu uzun sürmemiş olabilir",
+     "ozet": "Yeni bir çalışmaya göre Venüs geçmişte yaşama uygun sıcaklığa sahip olmuş olabilir, ancak bunu sağlayan koşullar gezegeni hızla yaşanamaz hale getirmiş olabilir.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      },
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/"
+      }
+     ]
+    },
+    {
+     "baslik": "Vagus siniri uyarımı epilepsi nöbetlerini bağırsak mikrobiyomu yoluyla azaltıyor olabilir",
+     "ozet": "New Scientist'e göre vagus siniri uyarımı epilepsi nöbetlerini önleyebiliyor; yeni bulgular bunun bağırsak mikrobiyomu üzerinden gerçekleşebileceğini düşündürüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Etik kurul: Embriyo araştırmalarında 14 günlük sınır 30 güne çıkarılsın",
+     "ozet": "Büyük bir rapora göre insan embriyosu araştırmalarındaki 14 günlük yasal sınırın 30 güne uzatılması, kısırlık gibi alanlardaki çalışmalara yardımcı olabilir. Çoğu ülke bugün 14 günden sonrasına izin vermiyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      }
+     ]
+    },
+    {
+     "baslik": "Lilly'nin retatrutid ilacı doğrudan karşılaştırmada Zepbound'dan fazla kilo kaybettirdi",
+     "ozet": "STAT News'e göre Eli Lilly, yeni nesil obezite ilacı retatrutidin Zepbound ile doğrudan karşılaştırıldığı çalışmada daha fazla kilo kaybı sağladığını açıkladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Kızamıkla ilişkili ölümler için yeni tanım benimsendi",
+     "ozet": "STAT News'e göre bir halk sağlığı grubu, kızamıkla ilişkili ölümleri tanımlamak için yeni bir standart kabul etti; amaç hastalığın etkisinin daha iyi anlaşılması.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "İskoçya'da kıdemli doktorlar grev kararı aldı",
+     "ozet": "BMA İskoçya'nın oylamasında kıdemli hekimlerin yüzde 79,9'u çalışma koşulları ve ücret anlaşmazlığı nedeniyle greve gitmeyi onayladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cmwy8xxq1wz7o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "FA Cup üçüncü turunda Chelsea–Manchester United eşleşmesi",
+     "ozet": "FA Cup üçüncü tur kurasında Manchester United, deplasmanda Chelsea ile eşleşti; altı eşleşme Premier League takımları arasında.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live"
+      }
+     ]
+    },
+    {
+     "baslik": "Süper Lig'de 14. hafta Kasımpaşa–Göztepe 1-1 ile kapandı",
+     "ozet": "Trendyol Süper Lig'de 14. haftanın kapanış maçında Kasımpaşa ile Göztepe 1-1 berabere kaldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/kasimpasa-ile-goztepe-berabere-kaldi/4150951"
+      }
+     ]
+    },
+    {
+     "baslik": "Galatasaray, Şampiyonlar Ligi'nde AEK'e konuk olacak",
+     "ozet": "UEFA Şampiyonlar Ligi'nin 6. haftasında Galatasaray, Yunanistan ekibi AEK'in konuğu olacak. Teknik direktör Okan Buruk zor bir atmosfer beklediklerini söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak/4151106"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "The Odyssey, 2027 Altın Küre adaylıklarında zirvede",
+     "ozet": "Christopher Nolan'ın The Odyssey filmi, 9 dalda aday gösterilerek 2027 Altın Küre Ödülleri'nde en fazla adaylık alan yapım oldu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/the-odyssey-2027-altin-kure-odullerinde-en-fazla-adaylik-kazanan-film-oldu/4151083"
+      },
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
+      }
+     ]
+    },
+    {
+     "baslik": "Notre-Dame Katedrali'nde Claire Tabouret'in altı yeni vitrayı tanıtıldı",
+     "ozet": "Notre-Dame'da, 19. yüzyıldan kalma pencerelerin yerine geçen sanatçı Claire Tabouret imzalı altı çağdaş vitray açıldı. Vitraylar restorasyonun en uzun tartışmalarından birine konu oldu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
+      },
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/07/notre-dame-de-parise-alti-yeni-vitray-macron-yeniden-dogusta-yeni-asamayi-ovdu"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43147578",
+   "baslik_en": "SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes.",
+   "baslik_tr": "Tip 2 diyabette kalp yetmezliği riski gruplarına göre SGLT2 inhibitörleri",
+   "dergi": "JAMA internal medicine",
+   "yazarlar": [
+    "Fan Z",
+    "Bidel Z",
+    "Zeng G",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "This UK cohort study followed 107,419 adults with type 2 diabetes and no prior cardiovascular disease who started an SGLT2 inhibitor or a DPP-4 inhibitor. The 3-year incidence of heart failure was 2.11% with SGLT2 inhibitors versus 2.86% with DPP-4 inhibitors (HR 0.76), with lower stroke and major cardiovascular event risk but higher genital infection and diabetic ketoacidosis risk. It is an observational study, so causality cannot be proven.",
+   "ozet_tr": "Bu Birleşik Krallık kohort çalışması, kardiyovasküler hastalığı olmayan ve SGLT2 inhibitörü ya da DPP-4 inhibitörü başlayan 107.419 tip 2 diyabetli yetişkini izledi. 3 yıllık kalp yetmezliği görülme oranı SGLT2 inhibitörlerinde yüzde 2,11, DPP-4 inhibitörlerinde yüzde 2,86 idi (HR 0,76); inme ve majör kardiyovasküler olay riski de daha düşüktü, ancak genital enfeksiyon ve diyabetik ketoasidoz riski daha yüksekti. Çalışma gözlemsel olduğu için nedensellik kanıtlanamaz.",
+   "neden_onemli": "Diyabet ilacı seçiminde kalp yetmezliği riskinin ve yan etkilerin birlikte değerlendirildiğini gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147578/",
+   "doi": "https://doi.org/10.1001/jamainternmed.2026.6432"
+  },
+  {
+   "pmid": "43148163",
+   "baslik_en": "Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.",
+   "baslik_tr": "ABD'de bitişik eyaletlerde birleşik sıcaklık ve yangın kaynaklı hava kirliliğinden ölüm riski",
+   "dergi": "Annals of internal medicine",
+   "yazarlar": [
+    "Chu L",
+    "Wei J",
+    "Guo Y",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "Researchers analysed 34.6 million deaths across 3,103 US counties from 2008 to 2020. Days with wildfire-related PM2.5 or ozone were linked to about 3-4% higher short-term mortality, and the risk was higher when such days coincided with heat. Estimated annual deaths were about 8,600 for PM2.5 fire days and 6,560 for ozone fire days. The analysis is population-level and cannot guide individual decisions.",
+   "ozet_tr": "Araştırmacılar 2008-2020 arasında ABD'nin 3.103 ilçesindeki 34,6 milyon ölümü inceledi. Orman yangınıyla ilişkili PM2,5 veya ozon yüksek olan günler kısa vadeli ölüm riskinde yaklaşık yüzde 3-4 artışla ilişkiliydi; bu günler sıcakla çakıştığında risk daha da yüksekti. Tahmini yıllık ölüm sayısı PM2,5 yangın günlerinde yaklaşık 8.600, ozon yangın günlerinde 6.560 idi. Analiz nüfus düzeyindedir ve bireysel kararlara yön veremez.",
+   "neden_onemli": "İklim kaynaklı sıcak hava ve yangın dumanının birlikte ölüm riskini artırdığını gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
+   "doi": "https://doi.org/10.7326/ANNALS-26-02412"
+  },
+  {
+   "pmid": "43147558",
+   "baslik_en": "Guillain-Barré Syndrome Risk After RSVpreF Vaccination in Older Adults.",
+   "baslik_tr": "65 yaş üstü yetişkinlerde RSVpreF aşısı sonrası Guillain-Barré sendromu riski",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Wu J",
+    "Bosan R",
+    "Cantos K",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "Using Medicare data on 1,584,636 adults aged 65 or older who received the RSVpreF vaccine, the study compared Guillain-Barré syndrome cases in the weeks after vaccination with a later control period. The incidence rate ratio was 2.86 (95% CI 1.03-7.94) for days 1-21 and 2.18 (not statistically significant) for days 1-42, corresponding to roughly 6.65 excess cases per million vaccinations in the first 21 days. The event is very rare and the confidence intervals are wide.",
+   "ozet_tr": "Medicare verilerinden 65 yaş ve üzeri 1.584.636 yetişkin incelendi; RSVpreF aşısından sonraki haftalardaki Guillain-Barré sendromu vakaları daha geç bir kontrol dönemiyle karşılaştırıldı. Oran artışı 1-21. günlerde 2,86 (%95 GA 1,03-7,94), 1-42. günlerde 2,18 idi (istatistiksel olarak anlamlı değil); bu, ilk 21 günde milyon aşıda yaklaşık 6,65 ek vaka demek. Olay çok nadirdir ve güven aralıkları geniştir.",
+   "neden_onemli": "Yaşlılarda RSV aşısının güvenlik izlemesi için nadir bir yan etkinin büyüklüğünü ortaya koyuyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147558/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47924"
+  }
+ ]
+}
