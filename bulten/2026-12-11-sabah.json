@@ -1,48 +1,44 @@
 {
  "tarih": "2026-12-11",
  "donem": "sabah",
- "giris": "İsrail'de Eisenkot hükümetinin güvenoyu almasıyla Netanyahu dönemi sona erdi; ABD Temsilciler Meclisi İran'a yönelik saldırıları sınırlayan tasarıyı onayladı. Piyasalarda faiz ve yapay zekâ harcamaları endişesiyle sert düşüş yaşanırken Putin Ukrayna'da savaşın süreceğini söyledi.",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
  "one_cikanlar": [
   {
-   "baslik": "İsrail'de Eisenkot hükümeti güvenoyu aldı, Netanyahu dönemi sona erdi",
-   "ozet": "Gadi Eisenkot liderliğindeki koalisyon Meclis'ten güvenoyu aldı ve Binyamin Netanyahu'nun yaklaşık dört yıllık iktidarı sona erdi. BBC'ye göre eski genelkurmay başkanı Eisenkot ilk kabine toplantısında ülkenin gidişatını \"değiştireceğini\" söyledi ve Trump tarafından tebrik edildi. Reuters, yeni liderin Trump'a Gazze ve İran diplomasisinde alan açtığını yazdı.",
+   "baslik": "Deniz Yavuzyılmaz Yeni Parti'den istifa etti",
+   "ozet": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz partisinden istifa ettiğini açıkladı.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-hukumeti-guvenoyu-aldi-4-yillik-netanyahu-donemi-sona-erdi/4155082"
-    },
-    {
      "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html"
+     "link": "https://www.trthaber.com/haber/gundem/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-966176.html"
     },
     {
      "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/10/netanyahunun-yerini-alabilecek-yeni-hukumet-icin-israil-parlamentosunda-guven-oylamasi-bas"
-    },
-    {
-     "ad": "Independent Türkçe",
-     "link": "https://www.indyturk.com/node/786328/haber/i%CC%87srailde-eisenkot-h%C3%BCk%C3%BCmeti-g%C3%BCvenoyu-ald%C4%B1-4-y%C4%B1ll%C4%B1k-netanyahu-d%C3%B6nemi-sona-erdi"
+     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss"
     },
     {
      "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/israilde-yeni-donem-netanyahu-gitti-eisenkot-geldi-43409881"
+     "link": "https://www.hurriyet.com.tr/gundem/son-dakika-yeni-parti-genel-baskan-yardimcisi-yardimcisi-deniz-yavuzyilmaz-istifa-etti-43409931"
     },
     {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/dunya/son-dakika-israil-de-netanyahu-donemi-sona-erdi-3934054"
-    },
-    {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMC1mSnRmYjZ3SkxJYm1sOF9RaFFuU3VoUlVXc29qZzlwdDJQM1g0U1FSZGJ0TlMtR2ZMa01jM24xUGYtX1BFOWFhMmhIMFhndmliSE44ZFRLZFJLN040MzhIbTA5TUVYWmU5VVBmbUJLQTdfWU1fdTl3aUtpQjdOVWd5UEZBUlVvS0RpRjEwX01FQXF4OUpqeEI5dXRjaDA3QjYzUmZwajVaelU?oc=5"
-    },
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/yasam/yeni-partide-istifa-soku-ozgur-ozele-en-yakin-isimlerdendi-deniz-yavuzyilmaz-partiden-ayrildi-7719913"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "En Son: Gadi Eisenkot, Netanyahu'yu koltuğundan ederek İsrail'in başbakanı oldu",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
     {
      "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
     },
     {
      "ad": "DW English",
@@ -53,123 +49,91 @@
      "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
     },
     {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
-    },
-    {
-     "ad": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-    },
-    {
-     "ad": "New York Times",
-     "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
-    },
-    {
-     "ad": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
-    },
-    {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
-    }
-   ],
-   "neden_onemli": "Bölgedeki diplomasi ve çatışma dengelerini doğrudan etkileyebilecek bir iktidar değişikliği."
-  },
-  {
-   "baslik": "ABD Temsilciler Meclisi İran'a yönelik saldırıları sınırlayan tasarıyı onayladı",
-   "ozet": "ABD Temsilciler Meclisi, Başkan Trump'ın Kongre onayı olmadan İran'a saldırı düzenlemesini engellemeyi öngören karar tasarısını kabul etti. Reuters'e göre petrol fiyatları, bu oylama ve Netanyahu'nun gitmesinin ardından geriledi.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
      "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisi-irana-saldirilari-engellemeyi-amaclayan-karar-tasarisini-onayladi/4155229"
-    },
-    {
-     "ad": "Sözcü",
-     "link": "https://www.sozcu.com.tr/temsilciler-meclisinden-trump-kizdiracak-iran-karari-p388612"
-    },
-    {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
+     "link": "https://www.aa.com.tr/tr/dunya/axios-trump-israilin-yeni-basbakani-eisenkotu-abdye-davet-etti/4155293"
     }
    ],
-   "neden_onemli": "Savaş yetkileri konusunda Kongre ile Beyaz Saray arasındaki gerilimi ve enerji piyasalarını etkiliyor."
+   "neden_onemli": ""
   },
   {
-   "baslik": "Trump borsadaki düşüşü Fed'e bağladı; ABD hisseleri sert geriledi",
-   "ozet": "Trump, Fed'in borsanın değerini 2,3 trilyon dolar aşağı çektiğini öne sürerek faiz politikasını \"tam bir delilik\" diye niteledi. Guardian'a göre kasımda enflasyon yıllık yüzde 3,7 oldu ve hisseler yapay zekâ harcamaları ile faiz endişeleriyle düştü. IMF Sözcüsü Kozack ise Fed'in 25 baz puanlık artışını destekledi.",
+   "baslik": "Folk rock destanı American Pie'ı seslendiren Don McLean 81 yaşında hayatını kaybetti",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/trump-borsadaki-dususten-fedin-faiz-politikasini-sorumlu-tuttu/4155050"
-    },
-    {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ka0hrcEswb284c3VVa0pSSDIzWk4yWlpzdENjUGV3blRlMTlRT296SmlIV1g3YVY3akVqcXpNVGV2YzVMVVktdTBXcGV3S1FXUnNpU2EtUmx6cm9FbmI1Y0lIcFdBOVByWmFadlpTdDJOYk1DdHlBcHZSMUpZV0k?oc=5"
-    },
-    {
-     "ad": "The Guardian Business",
-     "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
-    },
-    {
-     "ad": "Bloomberg HT",
-     "link": "https://www.bloomberght.com/imf-den-fed-in-faiz-artirimina-destek-3797365"
-    },
-    {
      "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
-    }
-   ],
-   "neden_onemli": "Küresel faiz ve piyasa görünümü yatırımcıları ve kredi maliyetlerini etkiler."
-  },
-  {
-   "baslik": "Putin: Doğu Ukrayna'nın fethi 'kaçınılmaz'",
-   "ozet": "Putin yıllık halk programında zafere ulaşana kadar Ukrayna'da savaşı sürdüreceğini söyledi. AP'ye göre Putin yıl sonu basın toplantısında Rusya'nın cephedeki konumuyla ve nükleer cephaneliğiyle öne çıktı.",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss"
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5"
     },
     {
      "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5"
     },
     {
-     "ad": "France 24",
-     "link": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "BBC Culture & Arts",
+     "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "neden_onemli": "Savaşın sona ermesine yönelik diplomatik beklentiler açısından Moskova'nın tutumunu gösteriyor."
+   "neden_onemli": ""
   },
   {
-   "baslik": "Trump: Erdoğan pazartesi Miami'de olacak, görüşeceğiz",
-   "ozet": "Trump, Cumhurbaşkanı Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı; Erdoğan hakkında övgü dolu sözler kullandı.",
+   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
+   "ozet": "Bolu'da saat 08.01'de 4,3 büyüklüğünde deprem meydana geldi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/10/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim"
+     "link": "https://www.trthaber.com/haber/turkiye/boluda-43-buyuklugunde-deprem-966178.html"
     },
     {
      "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/erdoganin-hayraniyim-haftaya-gorusuyoruz-43409876"
+     "link": "https://www.hurriyet.com.tr/gundem/son-dakika-boluda-4-3-buyuklugunde-deprem-43409947"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/gundem/2026/12/11/boluda-43-buyuklugunde-deprem-meydana-geldi"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/bolu-da-4-3-buyuklugunde-deprem-p388636"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmxPd1VHc3lCUFdZQUlJdEIzdUp3Y0luc3ZoNGN6TGY1bnlVSTVic2c4NkNuNEJCWElKSDhjMG5hZU1rZkdkYlFqT3pTVDVtODJIZVhyYVY1WGxmSktfSmFYR1VTd0hVckRzbENMaE52NXhjYnlHWmQxM0JEOHdySElNdTVLa0JLRF90VTAza3FWb25XN0tzT1JEQjlpWVQ4VV9VMEl4aXJMdw?oc=5"
     }
    ],
-   "neden_onemli": "Türkiye-ABD ilişkilerinde üst düzey bir temas."
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Son dakika... CHP Adana İl Başkanı gözaltına alındı",
+   "ozet": "Adana'da CHP İl Başkanı Orhan Bayram, polisin evine düzenlediği operasyonda gözaltına alındı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/son-dakika-chp-adana-il-baskani-gozaltina-alindi-43410046"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/adana-da-chp-il-baskani-orhan-bayram-gozaltina-alindi-3934124"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/son-dakika-chp-adana-il-baskani-orhan-bayram-gozaltinda-p388679"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/turkiye/chp-adana-il-baskani-orhan-bayram-gozaltina-alindi-2563960"
+    }
+   ],
+   "neden_onemli": ""
   }
  ],
  "bolumler": [
@@ -178,96 +142,107 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-     "ozet": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu. Ahmet Türk, MHP lideri Bahçeli'ye teşekkür etti.",
+     "baslik": "Yıl sonu enflasyon beklentisi geriledi, uzun vadeli beklentiler yükseldi",
+     "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) aralık ayı Piyasa Katılımcıları Anketi'ne göre Tüketici Fiyat Endeksi'nde (TÜFE) yıl sonu artış beklentisi yüzde 30,04'ten yüzde 29,93'e geriledi. TCMB,…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss"
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786338/ekonomi%CC%87/y%C4%B1l-sonu-enflasyon-beklentisi-geriledi-uzun-vadeli-beklentiler-y%C3%BCkseldi"
       },
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-43409913"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zMjFlWkV5dXh4UWkyZ041UUViWjFMVXB2dkdrWUQycGM2aWg5WHQxb2NOX2o2dzgzWF9xa3p3aUpDVUU2VGtiMHJhZ3dlZ296YmhfcVA4RWdzWENvalHSAWNBVV95cUxOcVVCNlk2YkI5YXI5QjNXQzJnYm1fOUFJSDZiZ09Qd2N6RklOeGdoaWtuRHc2QUhDdXFOa1lMcWRhbk1LQzd6QWVrTWI1aFRJN2V4ZV9acUR5LTZfUXV3cEtGb0U?oc=5"
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/ekonomi/piyasanin-yil-sonu-enflasyon-beklentisi-dustu-3934130"
       }
      ]
     },
     {
-     "baslik": "Deniz Yavuzyılmaz YENİ Parti'den istifa etti",
-     "ozet": "Parti Genel Başkan Yardımcısı Yavuzyılmaz, ailesi üzerinden kendisine yöneltilen siyasi saldırıları gerekçe göstererek istifa ettiğini açıkladı.",
+     "baslik": "TÜRK-İŞ'ten vergi adaleti için 1 saatlik iş bırakma eylemi",
+     "ozet": "TÜRK-İŞ Ege Bölge Başkanı Hayrettin Çakmak, kampanya kapsamında Türkiye Yol-İş Sendikası İzmir Şubesi'nin örgütlü olduğu Bornova ilçesindeki Karayolları 2'nci Bölge Müdürlüğü önünde düzenlenen eyleme…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-deniz-yavuzyilmaz-yeni-parti-den-istifa-etti-3934087"
-      },
-      {
-       "ad": "Sözcü",
-       "link": "https://www.sozcu.com.tr/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-p388618"
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786334/ekonomi%CC%87/t%C3%BCrk-i%CC%87%C5%9Ften-vergi-adaleti-i%C3%A7in-1-saatlik-i%C5%9F-b%C4%B1rakma-eylemi"
       },
       {
        "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/turkiye/deniz-yavuzyilmaz-yeni-parti-den-istifa-ettigini-duyurdu-2563931"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkdwMjh5bmNndGtmZ0p6UzZDNnF0T3BFZlVLTEVOUnhnbzlfQzJ3TXJZYUdEU2RPeFlqMWIzWGlINDY5ZlltSGN6ZWVhU3hPMHF0ZDhvamhpT2lmTEUwVUxDc0hrYm5lMjdlVGFKM0tZb2pMdTNtSFZxR282dmY0enNfWmo5ZjA5eDE1b0ZLc05WTVhfOU1Dd1hqNDYyTU9ucURCbC05M2xTN2lfSWdRbmltOWtQTG5pWlZKaElZNjdJTHlP?oc=5"
+       "link": "https://www.cumhuriyet.com.tr/calisma-yasami/izmir-de-iscilerden-1-saatlik-is-birakma-eylemi-iscilerin-uzerindeki-vergi-yuku-hafifletilmelidir-2563974"
       }
      ]
     },
     {
-     "baslik": "Bahçeli: Sağlığım iyi",
-     "ozet": "MHP Genel Başkanı Bahçeli CNN Türk'e yaptığı açıklamada \"Sağlığım gayet iyi, spekülasyonlara inanmayın\" dedi ve Ankara'nın soğuğu nedeniyle istirahatte olduğunu söyledi.",
+     "baslik": "Özgür Özel'den \"Manisa\" açıklaması: Besim Başkan AK Parti'ye geçmez",
+     "ozet": "Özel, Sosyal Demokrasi Derneği (SDD) tarafından Çankaya Belediyesi Doğan Taşdelen Çağdaş Sanatlar Merkezi'nde düzenlenen \"İnsan Hakları Günü Ödül Töreni\"ne katıldı. Burada konuşan Özel, Yeni Partiyi…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786333/siyaset/%C3%B6zg%C3%BCr-%C3%B6zelden-manisa-a%C3%A7%C4%B1klamas%C4%B1-besim-ba%C5%9Fkan-ak-partiye-ge%C3%A7mez"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/yasam/manisa-buyuksehir-belediye-baskani-besim-dutlulu-yolsuzluklari-ozgur-ozele-anlattim-hicbir-adim-atmadi-7719914"
+      }
+     ]
+    },
+    {
+     "baslik": "Kılıçdaroğlu: Bizden ayrılan herkes CHP'ye gelmelidir",
+     "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Sözcü gazetesine yaptığı açıklamada CHP'den AK Parti'ye geçen belediye başkanlarına ilişkin, \"Suçüstü olduğu zaman delili vardır, tukuklayabilir, hesabı sorulur.…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786332/siyaset/k%C4%B1l%C4%B1%C3%A7daro%C4%9Flu-bizden-ayr%C4%B1lan-herkes-chpye-gelmelidir"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/siyaset/butlan-chp-sinin-lideri-kilicdaroglu-bizden-ayrilan-herkes-chp-ye-gelmelidir-2563955"
+      }
+     ]
+    },
+    {
+     "baslik": "Karabük'te tarihi konağın bahçe duvarı çöktü… Yanındaki evde mahsur kalan 3 kişi kurtarıldı",
+     "ozet": "Karabük'ün Safranbolu ilçesinde tarihi konağın bahçe duvarının çökmesi sonucu yan evde mahsur kalan 3 kişi, itfaiye ekiplerinin müdahalesiyle tahliye edildi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/devlet-bahceliden-cnn-turke-ozel-aciklama-sagligim-iyi-43409740"
+       "link": "https://www.hurriyet.com.tr/gundem/karabukte-tarihi-konagin-bahce-duvari-coktu-yanindaki-evde-mahsur-kalan-3-kisi-kurtarildi-43409925"
       },
       {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnJ5ckkwNmFaT3p2MzEyZHppRjVkNWd2aGVhXzdZOURaVFpVb3M3c0JISVNkR3hZTUFkSkdwWkVkTW4tZ1F5SElLQVJ2T2dsb2hvaXhIVlgwaVM0MUZ0Skh6ZUtSUnptc3c4d3pycFdSUHUzR2RJeXRXYXh6Zk1PZ0NjeW1vWkc2UUhNQw?oc=5"
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/tarihi-konagin-bahce-duvari-coktu-mahsur-kalanlar-kurtarildi-2563958"
       }
      ]
     },
     {
-     "baslik": "Guterres Kıbrıs'taki üçlü görüşmeden 'cesaret aldı'",
-     "ozet": "BM Genel Sekreteri Guterres, New York'ta KKTC Cumhurbaşkanı Erhürman ve GKRY lideri Hristodulidis ile görüştü; güven artırıcı önlemlerdeki ilerlemeden ve ek geçiş noktaları açılması fikrinden cesaret aldığını belirtti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/bm-genel-sekreteri-guterres-new-yorktaki-uclu-kibris-gorusmesinden-cesaret-aldigini-belirtti/4155249"
-      }
-     ]
-    },
-    {
-     "baslik": "Trump: Irak, Türkiye'nin S-400'lerini almayı değerlendiriyor",
-     "ozet": "BBC Türkçe'ye göre Trump, Irak'ın Türkiye'nin Rus yapımı S-400 sistemlerini satın almayı değerlendirdiğini söyledi ve konuyu Erdoğan'la görüşeceğini belirtti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Ankara'da yoğun kar nedeniyle eğitime ara verildi",
-     "ozet": "Ankara Valiliği, beklenen yoğun kar, don ve buzlanma riski nedeniyle kentte bugün eğitime ara verildiğini duyurdu.",
+     "baslik": "Papara soruşturmasında yeni gelişme: Doktor tutuklandı",
+     "ozet": "Yasadışı bahisten elde edilen paraların Papara üzerinden aktarıldığı kripto cüzdan hesaplarının sahiplerinden birinin emekli bir doktor olduğu iddia edildi. Kripto cüzdanından 6 milyon 31 bin USDT…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/son-dakika-baskent-te-egitime-kar-engeli-3934012"
+       "link": "https://www.haberturk.com/papara-sorusturmasinda-yeni-gelisme-doktor-tutuklandi-3797407-ekonomi"
       },
       {
-       "ad": "Sözcü",
-       "link": "https://www.sozcu.com.tr/ankara-ve-eskisehir-de-egitim-ogretime-kar-engeli-p388544"
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/atm-de-unutulan-51-bin-950-lirayi-alip-kacti-sorusturmada-yeni-gelisme-2563967"
+      }
+     ]
+    },
+    {
+     "baslik": "12 ilde yasa dışı bahis operasyonu: 18 gözaltı",
+     "ozet": "İstanbul’da yasa dışı bahisle mücadele kapsamında operasyon düzenlendi. Dünya genelinde faaliyet gösteren ve ‘tahmin piyasası’ olarak adlandırılan platformlara sosyal medya üzerinden kullanıcı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/11/12-ilde-yasa-disi-bahis-operasyonu"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNThpWGdGSUpDakNDVWk1SlJEUG9xeEI5bTRnb0c5RjZpYjBYV3M1SllyOUtvbmxWTEQ3d1dCLTZ0VXEzMU42aEE0cWljOW1nVkozYUJQajE1c2p3c0ZiWUZuYnJZcW9UaGpoaEU5cTdmTVBUeExTN19yS2o2NkVCRG80TEJQa243dHVzOGN3Z1pzZUREdzNQczVCOTA4TjNhWDBNMXVsUFJmOGEzX3RFNWY1dlJfQ2E1TFExbzA5UEoybHlHSzFYOTNwTkE?oc=5"
       }
      ]
     }
@@ -278,127 +253,95 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Nobel Barış Ödülü sahibi Pillay: ABD'nin UCM yaptırımları utanç verici",
-     "ozet": "Nobel Barış Ödülü'nü alan hukukçu Navanethem Pillay, Oslo'daki törende Uluslararası Ceza Mahkemesi'ne yönelik ABD ve Rusya saldırılarını eleştirdi; ABD'nin yaptırımlarını \"utanç verici\" olarak niteledi.",
+     "baslik": "Milletvekilleri, Nvidia skandalını duyduktan sonra 'karşı istihbarat felaketi' olarak nitelendirdi",
+     "ozet": "Temsilciler Meclisi İstihbarat Komitesi üyeleri, CEO Jensen Huang'ın son ifadesinin kendilerine şirketin güvenlik ve uyumluluk uygulamaları hakkında cevaplardan çok sorular bıraktığını söyledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "DW Türkçe",
-       "link": "https://www.dw.com/tr/nobel-barış-ödülü-nü-alan-pillay-abd-nin-yaptırımları-utanç-verici/a-80193898?maca=tur-rss-tur-all-1495-rdf"
+       "ad": "NPR",
+       "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
       },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaTBQNm43VWlFN1lsOW1DYkZkVHR2aFVpeUNpdlVXd2tqMjVDT2c1RzU3OGFsSmRBLTB6M1p5NlhaU1VheWt0cmF0VjhrZUlzM2ktaUJTU1ZwVnJxN3RPejZ6em1nYlBVTXEySldRc0FOVF9XNW5KeU5iTnBaV3pFbXpVa3VIdXVUZWlXWV9VTTNVSC16V0k1TnIyVnFmUHVxdzhQWGM4eGV1UQ?oc=5"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkJFekpxOW1FeVo5bWVLWjRCN3BUMDRFMmU2R3pPQW1WVjVTOUllQ1FGcV9UMEZacC1VR1hSa0RMRUlWLTR2WGRJR2xDd0d4R3l1RGNHak1QT3pjenNpZDZYNlRpdnp3d3loS1UzSkZ4dGJEYm53Mzd3aEg2R2FlcGZ5azNZTE1rd0w3Sk1oaFhIX2JlT25QRjBsVnFEUG1fTmRpMUlqR1JfaHpN?oc=5"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Von der Leyen üçüncü dönem için aday olmayacak",
-     "ozet": "DW'ye göre AB Komisyonu Başkanı von der Leyen üçüncü bir dönem istemediğini söyledi; 2029'da görev süresi bittiğinde ne yapacağını belirtmedi, ailesine daha fazla zaman ayırmak istediğini vurguladı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president"
-      },
-      {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/france/article/2026/12/10/france-s-le-pen-says-she-will-not-speak-english-if-elected-president_6800587_7.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Lübnan ile İsrail ABD arabuluculuğunda yeniden görüştü",
-     "ozet": "İki aylık aranın ardından Lübnan ve İsrail, ABD arabuluculuğunda video konferansla yeni bir tur askeri görüşme yaptı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-israil-iki-aylik-aranin-ardindan-abd-arabuluculugunda-yeniden-gorusme-masasina-oturdu/4155076"
-      }
-     ]
-    },
-    {
-     "baslik": "ABD, Lübnanlılar için geçici koruma statüsünü sonlandırıyor",
-     "ozet": "Guardian'a göre ABD, Lübnan için geçici koruma statüsünü (TPS) sonlandırıyor; Dışişleri Bakanlığı ABD vatandaşlarına hiçbir gerekçeyle Lübnan'a seyahat etmemelerini uyardı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "İngiltere, Eritreli vatandaşlara vize yasağı getirdi",
-     "ozet": "İngiltere, göçmen iadelerinde iş birliği yapılmaması nedeniyle Eritre vatandaşlarına ziyaretçi vizesi yasağı getirdi; bir ülkenin tüm vatandaşlarına bu gerekçeyle ilk kez böyle bir yasak uygulanıyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Gazze'de yağmurlar nedeniyle can kaybı sürüyor",
-     "ozet": "BM, Gazze'de devam eden yağmurlar nedeniyle daha fazla insanın öldüğünü, yaralandığını ve yerinden edildiğini belirtti.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/dunya/bm-gazzede-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor/4155105"
-      }
-     ]
-    },
-    {
-     "baslik": "Nvidia: Çip kaçakçılığına karşı yeni güvenceler",
-     "ozet": "Nvidia CEO'su Jensen Huang, gelişmiş yapay zekâ çiplerinin Çin'e yasa dışı yoldan ulaşmasını önlemek için tedarik zincirini elden geçireceğini açıkladı; şirket yapay zekâ bulut sistemlerinin mülkiyetini elinde tutacak.",
-     "etiket": "teyitli",
-     "kaynaklar": [
       {
        "ad": "France 24",
-       "link": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+       "link": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker"
+      }
+     ]
+    },
+    {
+     "baslik": "Bira içmek sizi sivrisineklere karşı daha çekici kılar mı? Yeni çalışma evet diyor",
+     "ozet": "Yeni bir çalışma, biranın, güneş kreminin ve hatta yatağı paylaştığınız kişinin bile sivrisinekler için ne kadar çekici olduğunuzu etkileyebileceğini öne sürüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/11/does-drinking-beer-make-you-more-attractive-to-mosquitoes-new-study-suggests-yes"
       },
       {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed"
+      }
+     ]
+    },
+    {
+     "baslik": "ÖZEL: Çin enstitüsü, ABD ve Avrupa'daki araştırmaları finanse eden casuslarla bağlantı kurmakla suçlanıyor",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWU1bTkxY1VxZm5ZR1N1dmxWdjRfc2Vyek95YkxxT3pnVXFreGlOR2ZkZTlEUm9yRTBQajNrSEd0UXJkTEg5THNoNXJUTVNQQ19NSDhQVUFldGViR0FFa252OTdiczNRYzRodmQ2N1JJSzZKck1IVGZ6ZjhRbERYb183bVRBYkdyZy1kYUQxQUM2WTVvQlNadUhLTEoyaGttaEJoYzVLYmptczFieXJsVlFteEFDZFJPWXc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Yapay zeka borç krizi kredi piyasalarını sarsmaya başlıyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5"
       },
       {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/nvidia-ciplerin-cin-e-yonlendirilmesine-karsi-is-modelini-degistiriyor-3797384"
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-fedin-faiz-artirimlarini-surdurecegi-beklentisi-ve-yapay-zeka-endiseleriyle-negatif-seyrediyor/4155291"
       },
       {
-       "ad": "The Verge",
-       "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-      },
+       "ad": "Ars Technica",
+       "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+      }
+     ]
+    },
+    {
+     "baslik": "Eisenkot devlet soruşturmasını hazırlarken Netanyahu 7 Ekim'de hesaplaşmayla karşı karşıya kalabilir",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
-       "ad": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Altın, güçlü dolar ve Fed'in sıkılaştırma görünümü karşısında haftalık kayıplara yöneldi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Petrol, ABD Meclisi'nin İran savaşını durdurma ve Netanyahu'nun devrilmesi yönündeki oylamasının ardından düştü",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
       }
      ]
     }
@@ -409,76 +352,77 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
-     "baslik": "Fitch küresel büyüme tahminini yükseltti",
-     "ozet": "Fitch Ratings, dünya ekonomisi büyüme tahminini 2026 ve 2027 için 0,2'şer puan artırarak sırasıyla yüzde 2,8 ve yüzde 2,7'ye çıkardı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/ekonomi/fitch-kuresel-ekonomik-buyume-tahminini-yukseltti/4155159"
-      }
-     ]
-    },
-    {
-     "baslik": "Şimşek: 2027'de reel sektörü önceliklendireceğiz",
-     "ozet": "Hazine ve Maliye Bakanı Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek 2027'de reel sektöre destek vereceklerini söyledi.",
+     "baslik": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine yeni düzenleme",
+     "ozet": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine asgari standartlar getirilirken sigorta şirketleri nakit tazminat ödemelerini KDV dahil tutar üzerinden gerçekleştirecek, hasar dosyalarının…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakani-simsek-2027de-cok-daha-guclu-bir-sekilde-reel-sektoru-onceliklendirecegiz/4155001"
+       "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-arac-sigortalarinda-hasar-ve-tazminat-islemlerine-yeni-duzenleme/4155349"
       },
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/simsek-ten-2027-mesaji-reel-sektoru-destekleyecegiz-emeklimizi-gozetecegiz-3797369"
+       "link": "https://www.bloomberght.com/trafik-sigortasi-ve-kaskoda-yeni-duzenleme-3797386"
       }
      ]
     },
     {
-     "baslik": "Trafik sigortası ve kaskoda yeni düzenleme",
-     "ozet": "SEDDK, hasar ve tazminat işlemlerine yeni standartlar getirdi; hasar dosyaları en geç ihbarı izleyen ilk iş gününde açılacak.",
+     "baslik": "Lisanslı depoculuk faaliyetlerinde uygulanacak idari para cezaları güncellendi",
+     "ozet": "Lisanslı depoculuk faaliyetlerinde gelecek yıl uygulanacak idari para cezaları 113 bin 764 lira ile 2 milyon 308 bin 836 lira arasında olacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/lisansli-depoculuk-faaliyetlerinde-uygulanacak-idari-para-cezalari-guncellendi/4155267"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tarim-urunleri-lisansli-depoculugunda-para-cezalari-artirildi-3797383"
+      }
+     ]
+    },
+    {
+     "baslik": "Rekabet cezalarının alt sınırı 2027 yılı için 386 bin 666 lira olarak belirlendi",
+     "ozet": "Rekabetin Korunması Hakkında Kanun'da yer alan idari para cezalarının alt sınırı, 2027 yılı için yeniden değerleme oranı esas alınarak 386 bin 666 lira 40 kuruşa yükseltildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-cezalarinin-alt-siniri-2027-yili-icin-386-bin-666-lira-olarak-belirlendi/4155266"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/rekabet-cezalarinin-alt-siniri-artirildi-3797381"
+      }
+     ]
+    },
+    {
+     "baslik": "Fitch, küresel ekonomik büyüme tahminini yükseltti",
+     "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, dünya ekonomisine ilişkin büyüme tahminlerini 2026 ve 2027 yılları için 0,2'şer puan artırarak sırasıyla yüzde 2,8 ve yüzde 2,7'ye yükseltti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/fitch-kuresel-ekonomik-buyume-tahminini-yukseltti/4155159"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/fitch-turkiye-nin-buyume-tahminlerini-dusurdu-3797382"
+      }
+     ]
+    },
+    {
+     "baslik": "Ekim'de toplam ciro endeksi yıllık yüzde 29 arttı",
+     "ozet": "Ekim ayında toplam ciro aylık yüzde 1,1, yıllık yüzde 29,0 arttı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/trafik-sigortasi-ve-kaskoda-yeni-duzenleme-3797386"
+       "link": "https://www.bloomberght.com/ekim-de-toplam-ciro-endeksi-yillik-yuzde-29-artti-3797431"
       },
       {
        "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/sektorler/sigortacilik/trafik-sigortasi-ve-kaskoda-yeni-donem-hasar-odemelerine-siki-takip-geliyor-haberi-850610"
-      }
-     ]
-    },
-    {
-     "baslik": "Araç plakalarına karekod ve seri numarası geliyor",
-     "ozet": "Plakaların ölçü, güvenlik özelliği ve üretim standartları yeniden düzenlendi; düzenleme 1 Ocak 2027'de yürürlüğe girecek.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/arac-plakalarina-karekod-ve-seri-numarasi-geliyor-3797385"
-      }
-     ]
-    },
-    {
-     "baslik": "Fed bankaların sermaye kurallarını gevşetti",
-     "ozet": "Fed, bankaların sermaye gerekliliklerini sadeleştiren ve azaltması beklenen nihai düzenlemeleri dört üyenin desteğiyle onayladı.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/fed-bankalarin-sermaye-kurallarini-gevsetti-3797371"
-      }
-     ]
-    },
-    {
-     "baslik": "ABD'de hanehalkı serveti 1,5 yıl sonra ilk kez azaldı",
-     "ozet": "Hanehalkı ve kâr amacı gütmeyen kuruluşların net varlığı üçüncü çeyrekte 1,3 trilyon dolar azalarak 196,3 trilyon dolara geriledi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/abd-de-hanehalki-serveti-1-5-yil-sonra-ilk-kez-azaldi-3797367"
+       "link": "https://www.dunya.com/ekonomi/tuik-acikladi-toplam-ciro-ekimde-yuzde-29-artti-haberi-850642"
       }
      ]
     }
@@ -489,61 +433,65 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "Samanyolu'nun Andromeda ile çarpışması artık daha belirsiz",
-     "ozet": "New Scientist'e göre galaksimizin 10 milyar yıl sonra Andromeda ile çarpışması bekleniyordu, ancak bu artık daha az kesin.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-      }
-     ]
-    },
-    {
-     "baslik": "Ekvatorun iki yanında nadir ikiz siklon",
-     "ozet": "Scientific American'a göre iki fırtına, ekvatora kayıtlardaki neredeyse tüm fırtınalardan daha fazla yaklaştı ve siklonların dayanabileceği sınırları test ediyor.",
-     "etiket": "tek kaynak",
+     "baslik": "Alışılmadık ikiz siklonlar ekvatorun zıt taraflarında dönüyor",
+     "ozet": "İki fırtına, Dünya'nın ekvatoruna şimdiye kadar kaydedilen neredeyse tüm fırtınalardan daha fazla yaklaştı ve siklonların hayatta kalabileceği yerlerin sınırlarını test etti",
+     "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Scientific American",
        "link": "https://www.scientificamerican.com/article/unusual-twin-cyclones-spin-on-opposite-sides-of-the-equator/"
-      }
-     ]
-    },
-    {
-     "baslik": "Kamburlu balinalar yüzgeçlerini radyatör gibi kullanıyor",
-     "ozet": "New Scientist'e göre Alaska'dan Hawaii'ye göç eden kamburlu balinaların büyük yüzgeç ve kuyrukları aşırı ısınmayı önlemek için ısı atımına yardımcı olabilir.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
+      },
       {
-       "ad": "New Scientist",
-       "link": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+       "ad": "NASA",
+       "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
       }
      ]
     },
     {
-     "baslik": "Microsoft, aktif saldırı altındaki kritik açık için acil yama yayımladı",
-     "ozet": "Reuters'e göre Microsoft aktif biçimde istismar edilen kritik bir güvenlik açığı için acil düzeltme yayımladı. Ars Technica, binlerce kuruluşun etkilendiğini bildirdi.",
+     "baslik": "Jensen Huang, Nvidia'nın çip kaçakçılığıyla mücadele etmek için AI bulut sistemlerinin 'sahipliğini sürdüreceğini' söyledi",
+     "ozet": "Nvidia CEO'su Jensen Huang, şirketin çip kaçakçılığıyla ilgili endişelere yanıt olarak yeni bir uyumluluk politikası benimseyeceğini söyledi. ABD Meclisi önünde kapalı kapılar ardında yapılacak duruşma için hazırlanan açıklamalarda…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
       },
       {
-       "ad": "Ars Technica",
-       "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
       }
      ]
     },
     {
-     "baslik": "Google mühendisi 'yapay zekâda pervasız tempo' diyerek istifa etti",
-     "ozet": "TechCrunch'a göre 14 yıllık Google çalışanı Jeff Klingner, şirketin yapay zekâ silahlarına ilişkin tutumundan sapmasını ve yapay zekâ gelişimindeki \"pervasız tempoyu\" gerekçe göstererek görevinden ayrıldı.",
+     "baslik": "Aşılar Otizme Neden Olur mu?",
+     "ozet": "Aşılar, doğrudan veya dolaylı olarak otizme hiçbir şekilde neden olmamaktadır. Tiyomersal veya alüminyum içeren formülasyonlar ile kızamık, kabakulak ve kızamıkçık aşısı da dahil olmak üzere çocukluk…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/asilar-otizme-neden-olur-mu-24334"
+      }
+     ]
+    },
+    {
+     "baslik": "Samsung'tan Telefon Fiyatlarını Doğrudan Etkileyecek Önemli Karar",
+     "ozet": "Samsung, Galaxy telefonlarında Snapdragon işlemcileri bırakıp Exynos'a ağırlık verebilir. Maliyetleri düşürme hedefi ve Galaxy S27 serisindeki işlemci planları dikkat çekiyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/samsung-telefon-fiyatlarini-etkileyecek-karar-h230452.html"
+      }
+     ]
+    },
+    {
+     "baslik": "GTA 6, The Game Awards Tarihinde Rekor Kırdı: 10 Ödüle Ulaştı",
+     "ozet": "GTA 6, The Game Awards 2026'da sekiz ödül kazanarak toplam ödül sayısını 10'a çıkardı. Rockstar Games'in yeni oyunu, organizasyon tarihinin en çok ödül alan yapımı oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/gta-6-the-game-awards-odul-rekoru-h230449.html"
       }
      ]
     }
@@ -554,35 +502,35 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Kalp hastalığı önleme kılavuzlarında büyük değişiklik",
-     "ozet": "STAT News'e göre tıp dernekleri kalp hastalığından korunmanın doğum öncesinden başlayıp yaşlılığa kadar sürmesi gerektiğini belirten kapsamlı bir kılavuz güncellemesi açıkladı.",
+     "baslik": "Milletvekilleri, Kovid dolandırıcılığı nedeniyle kaybedilen 9 milyar sterlinden fazlasının hâlâ kurtarılması gerektiği konusunda uyardı",
+     "ozet": "Milletvekilleri, satın alma sözleşmelerindeki yolsuzluk ve adam kayırma iddialarına ilişkin kapsamlı bir soruşturma yapılmasını istiyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss"
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Profesyonel futbolcularda motor nöron hastalığı riski iki kat",
-     "ozet": "BBC'ye göre profesyonel futbolcularda motor nöron hastalığı riski iki kat; çoğu sporcu hastalığa yakalanmıyor.",
+     "baslik": "Koridor bakımında en kötü A&E'ler ortaya çıktı - yerel hastaneniz bunlardan biri mi?",
+     "ozet": "Geçen ay koridor vakalarının yarısı İngiltere'deki 120 hastane vakfının yalnızca 26'sında görüldü.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Profesyonel futbolcular motor nöron hastalığına yakalanma riskini iki katına çıkarıyor",
+     "ozet": "Çoğu sporcuda bu durum hiçbir zaman gelişmez, ancak teoriye göre profesyonel seviyede oynama becerisine sahip kişilerin bu duruma daha duyarlı olabileceği yönünde.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
        "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "İngiltere'de her hamile kadına adı belli ebe ekibi",
-     "ozet": "BBC'ye göre 70 milyon sterlinlik yatırımla İngiltere'de her hamile kadına isimli bir ebelik ekibi atanacak.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -593,39 +541,35 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Beşiktaş Leverkusen'de 4-0 yenildi",
-     "ozet": "UEFA Avrupa Ligi'nin 6. haftasında Bayer Leverkusen'e deplasmanda 4-0 yenilen Beşiktaş turnuvadaki ikinci yenilgisini aldı.",
+     "baslik": "FIVB Kadınlar Dünya Kulüpler Şampiyonası'nda yarı final heyecanı yaşanacak",
+     "ozet": "Kadın voleybolunda dünyanın en büyük takımının belirleneceği FIVB Kadınlar Dünya Kulüpler Şampiyonası'nda Eczacıbaşı Peron İstanbul ve VakıfBank, yarı finalde Brezilya temsilcileriyle mücadele edecek.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191"
+       "link": "https://www.aa.com.tr/tr/spor/fivb-kadinlar-dunya-kulupler-sampiyonasinda-yari-final-heyecani-yasanacak/4155366"
       }
      ]
     },
     {
-     "baslik": "Trabzonspor Konferans Ligi'nde ilk 8 yolunda",
-     "ozet": "Trabzonspor, Konferans Ligi'nin beşinci haftasında Jablonec'i 2-0 yenerek ilk 8 hedefinde avantaj elde etti.",
+     "baslik": "Futbolda haftanın programı",
+     "ozet": "Futbolda Trendyol Süper Lig'e 15, Trendyol 1. Lig'e 18, Nesine 2. Lig ve Nesine 3. Lig'e ise 16. hafta müsabakalarıyla devam edilecek.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-ilk-8-yolunda/4155047"
+       "link": "https://www.aa.com.tr/tr/spor/futbolda-haftanin-programi/4155319"
       }
      ]
     },
     {
-     "baslik": "Satranç: Sindarov, Gukesh'i yenerek dünya şampiyonu oldu",
-     "ozet": "Özbekistanlı Sindarov, Gukesh'i yenerek dünya satranç şampiyonluğunu kazandı.",
-     "etiket": "teyitli",
+     "baslik": "Galatasaray, Süper Lig'de Eyüpspor ile karşılaşacak",
+     "ozet": "Galatasaray, Trendyol Süper Lig'in 15. haftasında yarın Eyüpspor'a konuk olacak.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVpCc1lOSUZoTjBhMjdfazc1NjhIdmJVczJzN1hsSUhWZHhmdThCbFFLT01ySS0xdk9IWnZMUjI0NnRzUHFNQ3F3RmZNQXdWN0JEY296UW9waFg2ZmlOOGpUcXVWYURoT2RQTVhBbHJnVGZOdE5iUlBITEdVeHNzWU9tWVdfWldwdnlwSGFYVF9Gekl1MFp3YW5xWXN0NDdOQkJ0MUNVX2RhT2JL?oc=5"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss"
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-eyupspor-ile-karsilasacak/4155316"
       }
      ]
     }
@@ -636,67 +580,24 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "Turner Ödülü Simeon Barclay'in",
-     "ozet": "Simeon Barclay, İngiliz kimliğini işleyen \"The Ruin\" ile 2026 Turner Ödülü'nü kazandı; BBC'ye göre bir performans sanatı eseri ilk kez bu ödülü aldı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Culture & Arts",
-       "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Euronews",
-       "link": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity"
-      },
-      {
-       "ad": "The Guardian",
-       "link": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
-      }
-     ]
-    },
-    {
-     "baslik": "'American Pie'ın sanatçısı Don McLean 81 yaşında öldü",
-     "ozet": "1971 tarihli 'American Pie' şarkısıyla tanınan ABD'li folk sanatçısı Don McLean 81 yaşında hayatını kaybetti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Culture & Arts",
-       "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Culture",
-       "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
-      },
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Edirne Sarayı'ndaki Cihannüma Kasrı ihya edildi",
-     "ozet": "Milli Saraylar Başkanlığı, ihyası tamamlanan Cihannüma Kasrı ile Selimiye Camisi'nin gece ışıklarıyla aynı karede görüntülendiği fotoğrafı paylaştı.",
+     "baslik": "\"Çağrı\" filminin 50 yıllık mirası Esenler'de konuşuldu",
+     "ozet": "Suret göstermeden kurduğu anlatım diliyle sinema tarihinde özgün bir yer edinen \"Çağrı\" filmi, Esenler'de akademisyenler ve sinemacılar tarafından sinematografik ve tarihsel boyutlarıyla…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda/4154928"
+       "link": "https://www.aa.com.tr/tr/kultur/cagri-filminin-50-yillik-mirasi-esenlerde-konusuldu/4154981"
+      }
+     ]
+    },
+    {
+     "baslik": "İzzet Keribar, \"Müşterek\" sergisi kapsamında 75 yıllık fotoğraf serüvenini anlattı",
+     "ozet": "90 yaşındaki usta fotoğrafçı İzzet Keribar, KÜME Vakfı ve Anadolu Ajansı (AA) işbirliğiyle Karaköy Palas'ta açılan \"Müşterek\" sergisi kapsamında düzenlenen söyleşiye konuk oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/izzet-keribar-musterek-sergisi-kapsaminda-75-yillik-fotograf-seruvenini-anlatti/4154995"
       }
      ]
     }
@@ -706,58 +607,57 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43161440",
-   "baslik_en": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
-   "dergi": "Nature medicine",
+   "pmid": "43165632",
+   "baslik_en": "A New Era of Integrated Cardiovascular Disease Primary Prevention Across the Life Course.",
+   "baslik_tr": "Yaşam Boyunca Entegre Kardiyovasküler Hastalıkların Birincil Önlenmesinde Yeni Bir Dönem.",
+   "dergi": "Circulation",
    "yazarlar": [
-    "Chen H",
-    "Zhou S",
-    "Zhao Z",
-    "et al."
+    "Mangione MC",
+    "Polonsky TS",
+    "Blumenthal RS"
    ],
-   "tur": "Journal Article",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
-   "doi": "https://doi.org/10.1038/s41591-026-04765-0",
-   "baslik_tr": "Nadir hastalık tanısı için akıl yürüten büyük dil modeli: randomize yapay zekâ hekim desteği çalışması",
-   "ozet_en": "Researchers built RaDaR, an open-source 32-billion-parameter reasoning language model for rare-disease diagnosis, trained on public and synthetic cases. In a retrospective cohort, it ranked the final diagnosis in its top five before clinicians documented suspicion in 61.1% of cases. In a randomized trial, physicians assisted by RaDaR improved diagnostic accuracy by 21.4 percentage points compared with internet search alone. Long-term clinical impact and generalization beyond the tested settings remain to be shown.",
-   "ozet_tr": "Araştırmacılar, nadir hastalık tanısı için kamuya açık ve sentetik vakalarla eğitilmiş, 32 milyar parametreli açık kaynaklı bir akıl yürütme modeli olan RaDaR'ı geliştirdi. Geriye dönük kohortta model, klinisyenler şüpheyi kayda geçirmeden önce nihai tanıyı vakaların %61,1'inde ilk beş önerisine yerleştirdi. Randomize çalışmada RaDaR destekli hekimlerin tanı doğruluğu, yalnızca internet aramasına kıyasla 21,4 puan arttı. Uzun vadeli klinik etki ve test edilenler dışındaki ortamlara genellenebilirlik henüz gösterilmedi.",
-   "neden_onemli": "Nadir hastalıklarda tanı gecikmesini kısaltma potansiyeli taşıyan yapay zekâ destekli bir araç."
+   "tur": "Review",
+   "ozet_en": "This Clinical Primer contextualizes the key points of the 2026 ACC/AHA/Multisociety Guideline on the Primary Prevention of Cardiovascular Disease. First, start prevention early to have the greatest benefit over a life span. Sections on maternal gestational health and pediatric and adolescent management of cardiovascular disease risk factors emphasize that optimal primary prevention often requires comanagement with pediatricians, obstetrician-gynecologists, internists, family medicine physicians, and other primary care clinicians.",
+   "ozet_tr": "Bu Klinik Başlangıç, Kardiyovasküler Hastalığın Birincil Önlenmesine ilişkin 2026 ACC/AHA/Çok Toplumlu Kılavuzunun kilit noktalarını bağlamsallaştırır. Öncelikle, yaşam boyu en büyük faydayı elde etmek için önlemeye erken başlayın. Anne gebelik sağlığı ve kardiyovasküler hastalık risk faktörlerinin pediatrik ve adölesan yönetimi ile ilgili bölümler, optimal birincil korunmanın sıklıkla pediatri uzmanları, doğum uzmanı-jinekologlar, dahiliye uzmanları, aile hekimliği doktorları ve diğer birinci basamak klinisyenleri ile birlikte yönetimi gerektirdiğini vurgulamaktadır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165632/",
+   "doi": "https://doi.org/10.1161/CIRCULATIONAHA.126.083262"
   },
   {
-   "pmid": "43155144",
-   "baslik_en": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
-   "dergi": "Nature medicine",
+   "pmid": "43165658",
+   "baslik_en": "Geometric-phase resonators.",
+   "baslik_tr": "Geometrik fazlı rezonatörler.",
+   "dergi": "Science (New York, N.Y.)",
    "yazarlar": [
-    "Bergamino Sirvén M",
-    "de La Motte Rouge T",
-    "Pascual T",
+    "Smirnova D",
+    "Kawaguchi Y",
+    "Komissarenko F",
     "et al."
    ],
-   "tur": "Journal Article",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43155144/",
-   "doi": "https://doi.org/10.1038/s41591-026-04804-w",
-   "baslik_tr": "Yüksek riskli erken evre HR+/HER2- meme kanserinde neoadjuvan endokrin tedavi ve ribosiklib: faz 2 RIBOLARIS çalışması",
-   "ozet_en": "In this ongoing phase 2 trial, 1,100 patients with high-risk stage II hormone receptor-positive, HER2-negative breast cancer received six months of ribociclib plus endocrine therapy before surgery. Of 1,055 evaluable patients, 51.8% reached a low recurrence-risk classification and skipped adjuvant chemotherapy, while grade 3 or higher adverse events occurred in 57.6%. The key survival data are not yet mature, so the safety of omitting chemotherapy is still unproven.",
-   "ozet_tr": "Devam eden bu faz 2 çalışmada, yüksek riskli evre II hormon reseptörü pozitif, HER2 negatif meme kanserli 1.100 hasta ameliyat öncesi altı ay ribosiklib ve endokrin tedavi aldı. Değerlendirilebilen 1.055 hastanın %51,8'i düşük nüks riski sınıfına girerek adjuvan kemoterapiden kaçındı; derece 3 ve üzeri yan etkiler hastaların %57,6'sında görüldü. Temel sağkalım verileri henüz olgunlaşmadığından kemoterapiyi atlamanın güvenliği kanıtlanmış değil.",
-   "neden_onemli": "Bazı meme kanseri hastalarında kemoterapinin gerekmeyebileceğine dair erken ama henüz kesin olmayan bir işaret."
+   "tur": "",
+   "ozet_en": "Geometric phases govern wave and quantum dynamics in systems ranging from optical waveguides and metasurfaces to topological materials. Unlike conventional propagation phases, they arise from the path traced by a multimodal state during adiabatic evolution and can reshape interference and resonance. We introduce a geometric-phase resonator, whose resonance is set solely by a geometric phase. Implemented in a photonic topological metasurface, the resonator guides modes through an evolution that accumulates a 2π geometric phase, producing resonance without a dynamical propagation phase. As a result, the resonant frequency is independent of the resonator's shape and length.",
+   "ozet_tr": "Geometrik fazlar, optik dalga kılavuzlarından meta yüzeylere ve topolojik materyallere kadar uzanan sistemlerde dalga ve kuantum dinamiklerini yönetir. Geleneksel yayılma aşamalarından farklı olarak, adyabatik evrim sırasında çok modlu bir durumun izlediği yoldan ortaya çıkarlar ve girişimi ve rezonansı yeniden şekillendirebilirler. Rezonansı yalnızca geometrik faz tarafından belirlenen geometrik fazlı bir rezonatör sunuyoruz. Fotonik topolojik bir meta yüzeyde uygulanan rezonatör, modları 2π geometrik fazı biriktiren bir evrim boyunca yönlendirir ve dinamik bir yayılma aşaması olmadan rezonans üretir. Sonuç olarak rezonans frekansı rezonatörün şeklinden ve uzunluğundan bağımsızdır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165658/",
+   "doi": "https://doi.org/10.1126/science.aej9101"
   },
   {
-   "pmid": "43165175",
-   "baslik_en": "Smartphone Use and Risk of Musculoskeletal Pain and Headache.",
-   "dergi": "JAMA network open",
+   "pmid": "43161483",
+   "baslik_en": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.",
+   "baslik_tr": "Paralog taramaları, RNF19A-RNF19B'nin tümör bağışıklığının gereksiz baskılayıcıları olduğunu ortaya koyuyor.",
+   "dergi": "Nature",
    "yazarlar": [
-    "Takaoka S",
-    "Kawate M",
-    "Tanaka C",
+    "Jiang A",
+    "Kim SY",
+    "Shinkre R",
     "et al."
    ],
-   "tur": "Journal Article",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43165175/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.48229",
-   "baslik_tr": "Akıllı telefon kullanımı ve kas-iskelet ağrısı ile baş ağrısı riski",
-   "ozet_en": "This Japanese nationwide longitudinal cohort analyzed 13,919 adults followed over several survey waves between 2022 and 2025. Using a smartphone four or more hours per day was linked to higher risks of new severe back pain (HR 1.39) and severe headache (HR 1.33) than one hour or less. PC or tablet use was not associated with higher risk. Pain was self-reported and the design cannot prove causation.",
-   "ozet_tr": "Japonya'daki bu ulusal boylamsal kohort analizinde 2022-2025 arasında birden fazla anket dalıyla izlenen 13.919 yetişkin incelendi. Günde dört saat ve üzeri akıllı telefon kullanımı, günde bir saat ve altına göre yeni şiddetli bel ağrısı (HR 1,39) ve şiddetli baş ağrısı (HR 1,33) riskinin artmasıyla ilişkiliydi. Bilgisayar veya tablet kullanımında risk artışı görülmedi. Ağrı öz bildirime dayanıyor ve tasarım nedensellik kanıtlayamaz.",
-   "neden_onemli": "Uzun süreli telefon kullanımının ağrı için değiştirilebilir bir risk etkeni olabileceğini düşündürüyor."
+   "tur": "",
+   "ozet_en": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype1,2. Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexed CRISPR screens targeting 2,147 paralogue pairs across syngeneic tumour models under immune checkpoint blockade. This combinatorial screen revealed paralogue pairs for which their simultaneous loss, but not individual deletion, markedly enhanced immune checkpoint blockade efficacy.",
+   "ozet_tr": "CRISPR taramaları, tümör bağışıklığında yeni terapötik hedefleri belirlemek için sağlam ve tarafsız bir yöntem sunar. Bununla birlikte, paralog genler arasındaki genetik fazlalık sıklıkla temel düzenleyici yolları maskeler; çünkü tek bir genin kaybı genellikle bir fenotip oluşturmak için yetersizdir1,2. Burada, bağışıklık kontrol noktası blokajı altında genetik tümör modellerinde 2.147 paralog çiftini hedef alan büyük ölçekli in vivo çoğullanmış CRISPR ekranlarını kullanarak kanserden bağışıklıktan kaçınmadaki paralog fazlalığını sistematik olarak sorguladık. Bu kombinatoryal tarama, bireysel olarak silinmeden eşzamanlı olarak kaybedilen paralog çiftlerini ortaya çıkardı ve bağışıklık kontrol noktası blokaj etkinliğini belirgin şekilde arttırdı.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161483/",
+   "doi": "https://doi.org/10.1038/s41586-026-11404-8"
   }
  ]
 }
