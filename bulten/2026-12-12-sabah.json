@@ -4,14 +4,38 @@
  "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
  "one_cikanlar": [
   {
-   "baslik": "ABD medyası: Milwaukee'deki camiye düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, 1 kişi de yaralandı",
-   "ozet": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye silahlı saldırı düzenlendiği ve saldırıda 1 kişinin hayatını kaybettiği, 1 kişinin de yaralandığı bildirildi.",
+   "baslik": "ABD Senatosu, hükümetin hafta sonu kapanmasını önlemek için geçici yasa tasarısını kabul etti",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/abd-medyasi-milwaukeedeki-camiye-duzenlenen-silahli-saldirida-1-kisi-hayatini-kaybetti-1-kisi-de-yaralandi/4156290"
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5"
     },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+    },
+    {
+     "ad": "Anadolu Ajansı Ekonomi",
+     "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "ABD'de İslami merkeze silahlı saldırı",
+   "ozet": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi.…",
+   "etiket": "teyitli",
+   "kaynaklar": [
     {
      "ad": "TRT Haber",
      "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html"
@@ -21,12 +45,16 @@
      "link": "https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "ad": "Independent Türkçe",
-     "link": "https://www.indyturk.com/node/786371/d%C3%BCnya/abdde-i%CC%87slami-merkeze-silahl%C4%B1-sald%C4%B1r%C4%B1-%C3%A7ok-say%C4%B1da-ki%C5%9Fi-vuruldu"
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/11/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-oldugu-bildirildi"
     },
     {
-     "ad": "DW English",
-     "link": "https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-rdf"
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786375/d%C3%BCnya/abdde-camiye-d%C3%BCzenlenen-silahl%C4%B1-sald%C4%B1r%C4%B1da-1-ki%C5%9Fi-%C3%B6ld%C3%BC-1-ki%C5%9Fi-yaraland%C4%B1"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQanBLWm13NHF3Z0NpQkJReHBSOEQ4QU1mTFJEM3hQQXpKYkNuaUt4NWstSnpTVTl1RGtjOTR0eXd2ZkN2WnlEMzBUQXVrR2puV2xsZWlMSU94bmZFc0dzNjZabDdRQ3c5ektGVGJ6MmNHczlaZU9xRTVkVWEySTBhOEp3eDVwcmZmRUdjalp4MjdhalJoMFV0MnBHY1I4MUpRdFFMX1RqN19CTGs3eFAzcklrYUV3QU1aMjFWWUhwSQ?oc=5"
     }
    ],
    "neden_onemli": ""
@@ -45,88 +73,64 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5"
     },
     {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "ad": "DW English",
-     "link": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-gecici-ateskes-olacagini-acikladi/4156155"
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
     }
    ],
    "neden_onemli": ""
   },
   {
-   "baslik": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara tarafından kabul edildi",
-   "ozet": "Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.",
+   "baslik": "Mersin merkezli yasa dışı bahis ve şike operasyonunda 13'ü futbolcu 43 şüpheli tutuklandı",
+   "ozet": "Mersin merkezli 25 ilde düzenlenen yasa dışı bahis ve şike operasyonunda gözaltına alınan 56 şüpheliden 3'ü hakem, 13'ü futbolcu olmak üzere 43'ü tutuklandı.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edildi/4156246"
+     "link": "https://www.aa.com.tr/tr/gundem/mersin-merkezli-yasa-disi-bahis-ve-sike-operasyonunda-13u-futbolcu-43-supheli-tutuklandi/4156491"
     },
     {
-     "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu-966288.html"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-ahmed-sara-ile-gorustu-43411022"
-    },
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/gundem/tbmm-baskani-kurtulmus-sara-ile-gorustu-3934338"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Mevlüt İmamoğlu tutuklandı",
-   "ozet": "Beylikdüzü’nde İmamoğlu İnşaat tarafından yapıldığı belirtilen 4 ayrı projede ruhsata aykırılıklar bulunduğu iddiasıyla yürütülen soruşturma kapsamında gözaltına alınan Mevlüt İmamoğlu adliyeye sevk…",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/gundem/mevlut-imamoglu-tutuklandi-43411054"
-    },
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/gundem/son-dakika-mevlut-imamoglu-tutuklandi-3934345"
-    },
-    {
-     "ad": "Sözcü",
-     "link": "https://www.sozcu.com.tr/mevlut-imamoglu-ruhsata-aykirilik-sorusturmasinda-adliyeye-sevk-edildi-p388806"
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/spor/futbol/2026/12/12/yasa-disi-bahis-ve-sike-operasyonunda-43-tutuklama-4-hakem-13-futbolcu"
     },
     {
      "ad": "Cumhuriyet",
-     "link": "https://www.cumhuriyet.com.tr/turkiye/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-tutuklandi-2564170"
+     "link": "https://www.cumhuriyet.com.tr/turkiye/yasa-disi-bahis-sebekesinden-hakemler-ve-futbolcular-cikti-gozaltina-alinanlardan-43-u-tutuklandi-2564229"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnJaQ29tSlUwSmx1LUVrYzYzel92dE5CdkVDYTlPXzIyYTZyeWhyZ3o4a0doYVdNdVNFa0QwR3FuNDk1YnRDVW41a1dlZ3pRcElaaVNqUDFRcWxTeHFxWGRueFhxdUtuaFQ5MWhHOGtRMmdhYVUzcjJJc0YzSjRNS1FZaDduMGJOMHVCTWZRLU9WQ0EzZTBaWg?oc=5"
     }
    ],
    "neden_onemli": ""
   },
   {
-   "baslik": "Deniz Yavuzyılmaz'ın istifasının nedeni ne, Yeni Parti ne diyor?",
-   "ozet": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı. BBC Türkçe Yeni Partili yetkilerle istifanın…",
+   "baslik": "Milwaukee camisinde gamalı haç taşıyan silahlı adam 1 kişiyi öldürdü, ardından vurularak öldürüldü",
+   "ozet": "",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "BBC Türkçe",
-     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss"
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5"
     },
     {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/deniz-yavuzyılmaz-yeni-parti-den-neden-istifa-etti/a-80197041?maca=tur-rss-tur-all-1495-rdf"
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf"
     },
     {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/11/deniz-yavuzyilmazin-yeni-partiden-istifasina-dair-bilinenler"
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting"
     },
     {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHdERlMtZzQxaXRUMXdHTEZSZTVoQ1B2NWg4R0ZBZzJCLW1yVF9oTGluWk8xVXNNVFloR3FERE93VzhrV3Z2Y2F5WlZLLS0ta19FeERWRTlQdExFbnlJU0dwLTV4QVY3aXlMWEJZMzFPclpTVU85c1IxUVZRY2tWM2tpcFMzQTk1YUQ3alZxU1LSAZABQVVfeXFMTUE5YWh3VVhPY1NKbV9tT1FPZU1ONEJvaWx4dl85X3N2RUd4WXdpNWtrZ3JfclR2cGVKX1BqZHZibURjeTE4SThkbXZyMUJNY0xVaS1Mc05jajNpcGpjSE9qc3pObUFHanRmZGZpMkhPTWdneEdRQVpaVFduYzBNZlExX3k3N1pxM1RzX0hfbUto?oc=5"
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/12/gunman-19-kills-one-at-milwaukee-mosque-before-being-shot-by-guard_6801709_4.html"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5"
     }
    ],
    "neden_onemli": ""
@@ -138,123 +142,103 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Amed Sportif Faaliyetler, Arca Çorum FK'yi 4-0 yendi",
-     "ozet": "Trendyol Süper Lig'de 15. haftanın açılış maçında Amed Sportif Faaliyetler, deplasmanda Arca Çorum FK'yi 4-0 yendi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-arca-corum-fkyi-4-0-yendi/4156191"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOak1vTHpTY1NVdXd2NWsyaWNnUzlieTBIdmxuSUJLSXpueDFvNVNmRlZaNzh1YWRNUHBQNXNlNS12cTVMR1hGY1I4S29ZLVhJY2gyR1p6Sndsdm5CVjNveXRBZ2VqdDdaVXJrcWRFZ2h6d3RES05KYUVTWVk5RXhfcGozY2paT1RWbnlwNWlzS3RyM1FXMUlTZ25nZHgwaU92eXduUGVNRUVYcUowSkE?oc=5"
-      },
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-arca-corum-fkyi-4-0-yendi/4156191"
-      }
-     ]
-    },
-    {
-     "baslik": "Beşiktaş, Dubai Basketbol'a 103-82 mağlup oldu",
-     "ozet": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Beşiktaş, deplasmanda Birleşik Arap Emirlikleri temsilcisi Dubai Basketbol'a 103-82 mağlup oldu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/spor/besiktas-dubai-basketbola-103-82-maglup-oldu/4156201"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM24yam5pQVZoN19WOWJXRDQyRHViTno4ZUpJUjVYdVZ5SUFONm5MT1QtYkZtT0NteVVlaDBxbVBfUjNrSzFRME9USU93QkRoZVlqYUlhRmtmSFpya3ZvejhabnFJUWJpTk5aQXp1eWsxVVNpYlBHTEJlU0FDRnNXbnhkSXhwN29tRjhUZUN4THFheWMzekdmYmExMkZFTXY4LXBEZGpNM0l4dw?oc=5"
-      },
-      {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/besiktas-dubai-basketbola-103-82-maglup-oldu/4156201"
-      }
-     ]
-    },
-    {
-     "baslik": "Bartın'da 3 kişinin öldüğü maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı",
-     "ozet": "Bartın'ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı",
-       "link": "https://www.aa.com.tr/tr/gundem/bartinda-3-kisinin-oldugu-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi/4156153"
-      },
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786366/haber/bart%C4%B1nda-3-ki%C5%9Finin-%C3%B6ld%C3%BC%C4%9F%C3%BC-maden-oca%C4%9F%C4%B1ndaki-g%C3%B6%C3%A7%C3%BCkle-ilgili-bir-%C5%9F%C3%BCpheli-daha"
-      }
-     ]
-    },
-    {
-     "baslik": "Ahmet Türk Mardin Belediyesi'nde: 'Adımları önemsiyoruz ama yeterli görmüyoruz'",
-     "ozet": "Ahmet Türk, yaklaşık iki yıl önce İçişleri Bakanlığı kararıyla uzaklaştırıldığı Mardin Büyükşehir Belediye Başkanlığı'na 11 Aralık'ta geri döndü. Türk, belediye gelişi sonrası bir konuşma yaptı ve…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Türkçe",
-       "link": "https://www.bbc.com/turkce/articles/c64gnyvd81pro?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNaGxtMFFEYlg2WFotVU01TzRLcmJWdnh3cktBRnBTMmswOXdCMjdnaHdKLTcxM21BdXQtZEZReU9rQjJ4cXBVeXRqSWUwNTJkX2NBUkJNdEI4NkhNWlHSAWNBVV95cUxPLVh3dEQxQktydUh0blJPNXdYczhLRXplT19qakJuVHRpdG5HaDljcjBpZmd6WWdYQUp0czJwVUt4ZmtKY1F4WTFQMTVaczhkbEItdllDNWZ4WWRaNmh1bC01YUE?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Guterres açıkladı: Kıbrıs'ta iki yeni sınır kapısı daha açılıyor",
-     "ozet": "Görev süresinin dolmasına sayılı gün kalan BM Genel Sekreteri Guterres, son kez bir araya geldiği Kıbrıslı liderlerin Ada'da iki yeni sınır kapısı daha açılması için anlaştığını duyurdu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "DW Türkçe",
-       "link": "https://www.dw.com/tr/guterres-açıkladı-kıbrıs-ta-iki-yeni-sınır-kapısı-daha-açılıyor/a-80199056?maca=tur-rss-tur-all-1495-rdf"
-      },
-      {
-       "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/12/11/new-yorkta-uclu-kibris-zirvesi-iki-yeni-sinir-kapisi-icin-uzlasma-saglandi"
-      }
-     ]
-    },
-    {
-     "baslik": "Cumhurbaşkanı Erdoğan'dan Türk dünyası için 5 maddelik yol haritası",
-     "ozet": "Türk Dünyası için 5 maddelik yol haritasını açıklayan Erdoğan, \"Türk dünyası olarak küresel sistemde hak ettiğimiz yeri almak istiyorsak şu beş alana özellikle ağırlık vermek zorundayız. Birincisi…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786361/haber/cumhurba%C5%9Fkan%C4%B1-erdo%C4%9Fandan-t%C3%BCrk-d%C3%BCnyas%C4%B1-i%C3%A7in-5-maddelik-yol-haritas%C4%B1"
-      },
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43410448"
-      }
-     ]
-    },
-    {
-     "baslik": "FETÖ üyesi eski Danıştay Genel Sekreteri Hasan Demir yakalandı",
-     "ozet": "'FETÖ silahlı terör örgütüne üye olmak' suçundan hakkında hapis cezası bulunan, eski Danıştay Genel Sekreteri Hasan Demir yakalandı.",
+     "baslik": "Malatya'da korkunç olay: Cezaevinden çıktı, 16 yaşındaki kız arkadaşını vurdu",
+     "ozet": "Malatya'da cezaevinden yeni çıkan H.H.K. (20) parkta tartıştığı kız arkadaşı E.E.'yi (16) tüfekle vurarak ağır yaraladı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/feto-uyesi-eski-danistay-genel-sekreteri-hasan-demir-yakalandi-43410933"
+       "link": "https://www.hurriyet.com.tr/gundem/malatyada-korkunc-olay-cezaevinden-cikti-16-yasindaki-kiz-arkadasini-vurdu-43411199"
       },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/cezaevinden-cikti-16-yasindaki-kiz-arkadasini-tufekle-vurdu-2564225"
+      }
+     ]
+    },
+    {
+     "baslik": "Son dakika... Sırbistan'da peş peşe patlamalar! Halka tahliye çağrısı yapıldı",
+     "ozet": "Sırbistan'ın beşkenti Belgrad yakınlarında peş peşe patlamalar yaşandığını bildirdi. Çok sayıda ev, patlama nedeniyle hasar görürken yetkliler halka tahliye çağrısında bulundu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/son-dakika-sirbistanda-pes-pese-patlamalar-halka-tahliye-cagrisi-yapildi-43411177"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUJaejBFSHRTd01GSE5hUGxZdDg0TkQwQUgzQlNkSnRZdlNuOXVZWExkaGkwYmVmTVNzU3g3aWVleHRXZEh0U0ppYm5kTnlvLUFoQnFFcTRET2ZYejBXQ01mRzV5b0FUbkx1OF9TTGE4THAtM1VvdjhWZDdQeWF3bXNlQUpZYXBQd1JRczl5b1Fidzc4T19zN21XOG1ENzk4WHNETl9XVnY2M3NFSnR0eDl3ZVRiQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Aralarında İstanbul ve Antalya da var: 23 ilde alarm! AKOM saat verdi, hava bir anda değişecek | Kuvvetli sağanak, sel, fırtına ve hortum...",
+     "ozet": "Meteoroloji Genel Müdürlüğü, aralarında İstanbul, İzmir ve Antalya’nın da bulunduğu 23 il için sağanak ve kar nedeniyle sarı kodlu uyarıda bulundu. Önümüzdeki 24 saat boyunca Marmara, Ege ve…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/aralarinda-istanbul-ve-antalya-da-var-23-ilde-alarm-akom-saat-verdi-hava-bir-anda-degisecek-kuvvetli-saganak-sel-firtina-ve-hortum-43411136"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQkNKeWtWTDlFdVFPdVhlUHNTN1pBS3hteXZhcFJmX1VEUk1vWHhHNWN2R21kWGRERVFKTkFpUjVrZHk2cHpsMFZHN0dtcXhtXzRQTE10WEEtZXBBWEM5bEdrVVViVzBNSzlCc2FycDh3VHBNVXhKbDkxMnpiamFNaHBXNUt6ekxBNzV1TmN2eXNEYWpSQVpDaDRGRWptMVRXM2pEWmVIN193VUhvVVZ6UGo3OFBRWGFVZ01XdVQ1bFBFdXNiQWVIRmZ3ZUhmTW9hbW9zRkNEN1VwRHk0SGY0bU80SDVXbklHdDUwRkNWT2ZSdmJuWnpSMzg2MUY5NVN2SnZfVw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Tek başına tatile gitmek boşanma sebebi!",
+     "ozet": "Yargıtay 2. Hukuk Dairesi bir boşanma davasında dikkat çeken bir karar verdi. Yüksek mahkeme kendi başına tatile giden kocayı, eve misafir kabul etmeyen kadından fazla kusurlu olduğuna karar verdi",
+     "etiket": "teyitli",
+     "kaynaklar": [
       {
        "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/feto-uyeligi-sucundan-hakkinda-7-yil-6-ay-kesinlesmis-hapis-cezasi-bulunan-gorevinden-ihrac-edilmis-3934321"
+       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-yargitay-dan-karar-tek-basina-tatile-gitmek-bosanma-sebebi-3934393"
       },
       {
        "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/gundem/2026/12/11/fetonun-kritik-ismine-antalyada-darbe-7-yil-6-ay-cezasi-bulunan-hasan-demir-yakalandi"
+       "link": "https://www.sabah.com.tr/yasam/yargitaydan-emsal-bosanma-karari-esini-yalniz-birakan-kocaya-kotu-haber-tek-basina-tatile-giden-es-kusurlu-bulundu-7720607"
+      }
+     ]
+    },
+    {
+     "baslik": "Küba: Ülkemizi ABD'ye teslim etmeyeceğiz",
+     "ozet": "Küba Dışişleri Bakanlığı (Minrex) Uluslararası Kuruluşlar Genel Müdürü Alejandro Gonzalez, ABD Dışişleri Bakanı Marco Rubio'yu kastederek, \"Biz egemenliğimizi teslim etmeyeceğiz, ülkemizi teslim…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/kuba-dan-egemenlik-vurgusu-abd-ye-ulkemizi-teslim-etmeyecegiz-3934374"
       },
       {
        "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd3dTcDdUZ0daa2NXT2c3SHJsQ29RSUU0VzM3NC1fWms0OU5TdVRBZnZGWXFGV215T25oaFBic3NpOVNhdHRZWHlOc0VPaG9TTjJFNllPUGNhSkRJVEozeFRxQVlMeVduQ2RuVDNBVDd3V1U3QXpfR21KV3JDalM4VUZDYWFBUnJieEExOVNRb0dFRHlaVkJwZlByRWhCOWlOYTNQNnNaNUZESzFvbURuUDlWdlpXdW1Kdll3N1FqMWRicUVscDRZVW42TzdPREswYTU1Yjhzbw?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUdzUU0yRG9JNzBpTndFUlRELUx5UXB6dWJ0UWxmUWhoc0FrSEV5UHFpTTZ6OWNWRkZBbXRNZDMzMFBLRW5jV0Q1cU5yZmtjQ3JNalh1Wjg3QkRoOGtzQTBpTnhQeHMwa2t5Q0ozWTJ1X0NkS05MT2NIcVFVVk9sQVVQeVBudUp1MzZKc1pzUkNRU1loOFFDeEg5cjdVQkZVOHdxaGgxS0YtOU0?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/okullarda-guvenlik-tedbirleri-artirilacak-yeni-duzenleme-resmi-gazetede-p388890"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGxwTDhBalFTTjlEd1Y1TEczd1JsejY1UHFjYURScG0xNk43NjFvT0RwemZTSWN3V09IeklKSGZwSEt0cDhHaHhnSC1OVDJ6T0hkczRwUUVGY2c0YTBkbk5vaVRlVFRZMUpLT2RVRkxnU0RiaU1YRkFhVDVEdjlWcFhNQ3ZoUWM5dnFsaEd0Wm5yeFFqdk56NE9GRnE2Y18wcEdSaFZXajF0bjlqbDRz?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "TBMM'de sandalye dağılımı değişti",
+     "ozet": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatı ve Zonguldak Milletvekili Deniz Yavuzyılmaz'ın Yeni Parti'den istifası sonrası TBMM'deki sandalye dağılımı değişti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/tbmmde-sandalye-dagilimi-degisti/4156516"
       }
      ]
     }
@@ -265,107 +249,107 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "AB elçileri, Rus savaşçıları ve sporcuları yasaklayan yeni Rusya yaptırımları üzerinde anlaşmaya vardı",
+     "baslik": "Yüksek Mahkeme, Trump'ın müttefiklerini üst düzey federal savcılar olarak tutma teklifini değerlendirecek",
      "ozet": "",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEE5Q2hiT2wxaUN6amhqTVlWTXpQM0VHSzRpQXc0OTJQdWQ0RWpGYjJDUlJaNC1tYjJWeWFldXdmaXNRZkNvaXN3WUY1b2JFT3FKMW1SSnd1TWJ6dGYxNjJyd0x0WlAtNWNSRlpsbGZvNTIwbzhwVXF0WFV4WG0tckxMVnV0UTRRNkNSUEFvcFpQR3laX2QweXRZejNvQVo4Sk5yc1NGVmlCd1k?oc=5"
       },
       {
-       "ad": "Politico Europe",
-       "link": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5"
       }
      ]
     },
     {
-     "baslik": "ABD Meclisi, Demokratların desteklediği gıda yardımı da dahil olmak üzere beş yıllık tarım tasarısını kabul etti",
+     "baslik": "Shen Yun'ün avukatı, federal ajanların grubun New York genel merkezini aradığını söyledi",
      "ozet": "",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVh3NjR1VFl4bjZDZnNJdzRlc1pxZVpReC1fek4xdVdlMDh4dVJSNFNJeDd3bk4zQTYzYnlEWmRLU2xLRFBIVzREcDNCWEFYNC0zc083T3gtVjBKdFI1cEZGVllrOTZOMUdNWnJkaXIyMFlqeFZWRDQxdld4OWl1M1plamJZZFFOYVJjQ3Zja05pU0wxekxYSENDUzJTRS1ScjFvM0RwSHZ4M2FxZTZmNzgzOXpMS3p0bWVZ?oc=5"
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMW15b1lseUhObjdoaE5pelJRbFhzc1lOMkNNNldiM21OSk93NGwwZVE0eDVDU1l2YzVheUNHcXNJYXFLV0xCaFl3X0NWaF9ncjd5T0hEV09HTFV5d2xyM01rLUkwWDIzNUFWNkJlNlRPa1N3aWc2X3ljWU5DNU14RFZIOWwxQWRGM1I0?oc=5"
       },
       {
        "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss"
+       "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss"
       }
      ]
     },
     {
-     "baslik": "Yetkililer iddia edilen komployu araştırırken Endonezya parlamentosu yeni başkan yardımcısını seçti",
-     "ozet": "",
+     "baslik": "Hindistan haberleri: Modi'nin Toronto mitingine protestocuların yanı sıra binlerce kişi katıldı",
+     "ozet": "Hindistan Başbakanı Narendra Modi, Toronto'da binlerce kişinin toplanmasıyla Kanadalı mevkidaşı Mark Carney'i ilişkileri yeniden inşa ettiği için övürken, Sih protestocular onun ziyaretini kınadı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5"
-      },
-      {
-       "ad": "NPR",
-       "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
-      }
-     ]
-    },
-    {
-     "baslik": "Hintli Modi, diplomatik sınır dışı edilmelerden 2 yıl sonra görünürde bir serbest ticaret anlaşmasıyla Kanada'yı ziyaret etti",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5"
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"
       },
       {
        "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+       "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html"
       }
      ]
     },
     {
-     "baslik": "İnternetin ünlü maymunu Punch, Japon hayvanat bahçesinde bir yaşında öldü",
-     "ozet": "Makak, annesinin yerine kendisine verilen peluş oyuncağa sarılırken görüldükten sonra internette viral oldu.",
+     "baslik": "Ryanair veri ihlali 500.000 yolcunun kişisel bilgilerini açığa çıkarıyor",
+     "ozet": "Üçüncü taraf bir ödeme sağlayıcısına yapılan siber saldırı, yüz binlerce Ryanair müşterisinin kişisel bilgilerini açığa çıkardı. Diğer iki Avrupalı ​​havayolu da veri ihlalleri bildirdi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
       },
       {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/international/article/2026/12/11/baby-monkey-punch-who-was-abandoned-at-birth-and-became-an-internet-sensation-dies-in-japan_6801148_4.html"
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "Tanrı, uyuşturucu ve rock 'n' roll - Don McLean'ın Amerikan Pastası'nın ardındaki gerçek anlamlar",
-     "ozet": "Şarkının sözleri hararetli spekülasyonlara yol açtı ama McLean birkaç yıl önce şarkının sırlarını açığa çıkardı.",
+     "baslik": "FIFA Kadınlar Dünya Kupası kura çekimi: ABD, İsveç ile rövanş maçı yapacak",
+     "ozet": "Amerika Birleşik Devletleri'nin İsveç'ten intikam alma şansı varken, şampiyon olan İspanya ilk kez Malavi ile oynayacak. Ev sahibi Brezilya, Kuzey Kore ile ilgi çekici bir beraberlikle, Almanya ise…",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf"
       },
       {
        "ad": "NPR",
-       "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81"
+       "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
       }
      ]
     },
     {
-     "baslik": "Popüler kenevir ürünlerine yönelik yeni ABD yasağı hakkında bilinmesi gerekenler",
-     "ozet": "Yeni kenevir yasağının yürürlüğe girmesiyle birlikte sakızlar, içecekler ve elektronik sigaralar ülke genelinde raflardan kaldırılacak.",
+     "baslik": "ABD'nin Küba Ablukası Hakkında Bilmeniz Gerekenler",
+     "ozet": "Trump yönetiminin neredeyse bir yıldır petrol ithalatını kesmesi insani krizi daha da kötüleştirdi.",
      "etiket": "teyitli",
      "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss"
-      },
       {
        "ad": "New York Times",
        "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Öfkeli Z kuşağı için tek bir şey kesin görünüyor: ileride daha fazla sorun var",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5"
       }
      ]
     }
@@ -376,77 +360,81 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
-     "baslik": "Borsa günü düşüşle tamamladı",
-     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,59 değer kaybederek 10.775,95 puandan tamamladı.",
+     "baslik": "ABD, bazı kritik kuantum ve yarı iletken teknolojilerine ihracat lisansı zorunluluğu getirecek",
+     "ozet": "ABD yönetimi, ulusal güvenlik açısından kritik öneme sahip belirli kuantum ve yarı iletken malzeme, yazılım ve teknolojilerin ihracatına dünya genelinde lisans zorunluluğu getirmeye hazırlanıyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052"
+       "link": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367"
       },
       {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-kapatti-haberi-850704"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-bazi-kuantum-ve-cip-teknolojilerinin-ihracatina-lisans-sarti-getiriyor-3797523"
       }
      ]
     },
     {
-     "baslik": "Petrol fiyatları, İran savaşında gerilimin azalacağı umutlarıyla ağustos ayından bu yana en düşük seviyesine geriledi",
-     "ozet": "Küresel borsalar, ABD'nin faiz oranlarını artırmaya devam edeceği korkusuyla düşüşte Petrol fiyatları, İran'daki çatışmanın azalması umuduyla Ağustos ayından bu yana en düşük seviyesine geriledi.",
+     "baslik": "New York Fed, rezerv yönetimi alımlarına yeniden başlayacak",
+     "ozet": "ABD Merkez Bankasının (Fed) New York Şubesi, 14 Aralık-14 Ocak 2027 döneminde yaklaşık 10 milyar dolarlık rezerv yönetimi alımı gerçekleştirmeyi planladığını bildirdi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "The Guardian Business",
-       "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak/4156405"
       },
       {
-       "ad": "CNBC",
-       "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/new-york-fed-rezerv-alimlarina-yeniden-basliyor-3797527"
+      }
+     ]
+    },
+    {
+     "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+     "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/epdkdan-sehit-yakinlari-ve-gazilerin-elektrik-aboneliklerine-iliskin-yeni-duzenleme-haberi-850732"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump, yapay zeka destekli siber güvenlik memorandumunu imzaladı",
+     "ozet": "ABD Başkanı Donald Trump, federal kurumları ve kritik altyapıyı yapay zeka teknolojilerinden yararlanarak siber tehditlere karşı korumayı amaçlayan ulusal güvenlik memorandumunu imzaladı. Düzenleme,…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/trump-yapay-zeka-destekli-siber-guvenlik-memorandumunu-imzaladi-3797528"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/trumptan-super-zeka-cagi-icin-kritik-imza-abdde-siber-guvenlik-sistemi-yenilenecek-haberi-850739"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
       },
       {
        "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-riskini-dusuk-tutmasina-ragmen-agustostan-bu-yana-arttigini-acikladi/4155894"
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi/4156426"
       }
      ]
     },
     {
-     "baslik": "Japonya savunmaya 5 yılda 411 milyar dolar harcayacak",
-     "ozet": "Japonya Başbakanı Takaiçi Sanae, Nisan 2027'de başlayacak beş yıllık dönemde temel savunma harcamalarına 411 milyar dolar ayıracağını açıkladı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/japonya-savunmaya-5-yilda-411-milyar-dolar-harcayacak-3797522"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/dunya/japonyadan-410-milyar-dolarlik-dev-savunma-hamlesi-haberi-850692"
-      }
-     ]
-    },
-    {
-     "baslik": "Hürmüz'de deniz trafiği yüzde 80 azaldı",
-     "ozet": "UKMTO, Hürmüz Boğazı'ndaki deniz trafiğinin savaş öncesine kıyasla yaklaşık yüzde 80 azaldığını bildirdi. Kurum, 3-9 Aralık döneminde Boğaz'dan 161 geçişin doğrulandığını belirtti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/hurmuz-de-deniz-trafigi-yuzde-80-azaldi-3797496"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-deniz-trafigi-yuzde-80-azaldi-haberi-850706"
-      }
-     ]
-    },
-    {
-     "baslik": "\"Türkiye'de Yılın Otomobili\" yarışması 2027'de yeni formatıyla düzenlenecek",
-     "ozet": "Otomotiv Gazetecileri Derneği (OGD) tarafından düzenlenen \"Türkiye'de Yılın Otomobili\" yarışması gelecek yıl nisan ayında yeni formatı ve takvimiyle yapılacak.",
+     "baslik": "Çin'in yerli üretim \"C919\" uçaklarıyla taşınan yolcu sayısı 10 milyona ulaştı",
+     "ozet": "Çin'in yerli üretim \"C919\" uçaklarıyla taşınan yolcu sayısı 3,5 yılda 10 milyona ulaştı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yilin-otomobili-yarismasi-2027de-yeni-formatiyla-duzenlenecek/4156190"
+       "link": "https://www.aa.com.tr/tr/ekonomi/cinin-yerli-uretim-c919-ucaklariyla-tasinan-yolcu-sayisi-10-milyona-ulasti/4156504"
       }
      ]
     }
@@ -468,50 +456,46 @@
      ]
     },
     {
-     "baslik": "Bill Gates'ten \"yapay zekanın yaygınlaşmasıyla 2027'de her hafta siber saldırı yaşanacağı\" mesajı",
-     "ozet": "Microsoft'un kurucu ortağı Bill Gates, \"yapay zekanın küresel ölçekte giderek yaygınlaşmasıyla 2027'de siber saldırıların her hafta yaşanacağını\" belirtti.",
+     "baslik": "Curved Monitör mü Düz Monitör mü? Kavisli ve Düz Monitör Farkı",
+     "ozet": "Tek monitörle sürükleyici oyun için kavisli, dikey kullanım ve çoklu ekran için düz monitör daha uygun. Casper Excalibur E27FVC-E (7.999 TL) 1500R ve 300 Hz, E27QIF-D (10.999 TL) düz IPS, 2K ve 240…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bill-gatesten-yapay-zekanin-yayginlasmasiyla-2027de-her-hafta-siber-saldiri-yasanacagi-mesaji/4156165"
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/kavisli-mi-duz-mu-monitor-secimi-nasil-yapilir-h230428.html"
       }
      ]
     },
     {
-     "baslik": "Yapay zeka sağlıkta ilaç keşfi ve erken teşhis süreçlerini dönüştürüyor",
-     "ozet": "Yapay zeka, ilaç geliştirme süreçlerini hızlandırmaktan yeni moleküller tasarlamaya, hastalıkları henüz ortaya çıkmadan öngörmekten kişiselleştirilmiş tedavilere kadar sağlık sektöründe köklü bir…",
-     "etiket": "teyitli",
+     "baslik": "ABD'li milletvekilleri Beyaz Saray'ın tartışmalı bilim revizyonunu engelledi",
+     "ozet": "Nature, Çevrimiçi yayınlandı: 12 Aralık 2026; doi:10.1038/d41586-026-04068-x Harcama tasarısı hükümetin kapanmasını önlüyor ve araştırmacıları rahatlatacak şekilde, kapsamlı Beyaz Saray planındaki duraklamanın süresini uzatıyor…",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-saglikta-ilac-kesfi-ve-erken-teshis-sureclerini-donusturuyor/4155486"
-      },
-      {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss"
+       "ad": "Nature",
+       "link": "https://www.nature.com/articles/d41586-026-04068-x"
       }
      ]
     },
     {
-     "baslik": "OECD: Yapay zeka yaygın kullanılıyor ancak iş amaçlı kullanım sınırlı",
-     "ozet": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) dünyada üretken yapay zeka kullanımının yaygın olduğunu ancak iş yerlerinde yapay zekayı benimseme düzeyinin daha düşük seyrettiğini ve kullanımının henüz…",
+     "baslik": "Bu kar tanesi matematiksel bir gizemi gizliyor. Çözebilir misin?",
+     "ozet": "Bu matematik bulmacasıyla hesaplamalı origamiyi keşfedin",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/oecd-yapay-zeka-yaygin-kullaniliyor-ancak-is-amacli-kullanim-sinirli/4155761"
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/math-puzzle-cut-snowflakes/"
       }
      ]
     },
     {
-     "baslik": "Anket: Afrikalı gençlerin yüzde 60'ı çocuklara sosyal medya yasağını destekliyor",
-     "ozet": "Afrika'nın 16 ülkesinde yapılan anket, gençlerin yüzde 60'ının 16 yaş ve altındaki çocuklara sosyal medya yasağı getirilmesini desteklediğini ortaya koydu.",
+     "baslik": "Şifreleme nasıl çalışır ve yapay zeka kriptografları neden endişelendiriyor?",
+     "ozet": "Yapay zeka, dijital sırlarımızı güvende tutmak için güvendiğimiz matematik problemlerini çözmede giderek daha iyi hale geliyor. Bu, kriptografinin geleceği açısından ne anlama geliyor?",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anket-afrikali-genclerin-yuzde-60i-cocuklara-sosyal-medya-yasagini-destekliyor/4155782"
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/"
       }
      ]
     }
@@ -522,35 +506,35 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Sağlık grupları grip hazırlıklarıyla ilgili 'ciddi endişeler' konusunda uyarıyor",
-     "ozet": "İki sağlık grubu, grip mevsiminde \"kış hazırlığının bariz eksikliği\" olarak tanımladıkları durum hakkında sağlık bakanına mektup yazıyor.",
+     "baslik": "NHS tarafından rafa kaldırılan ameliyat hastaları için modası geçmiş 'su yok' tavsiyesi",
+     "ozet": "Yeni kılavuzlara göre, ameliyattan iki saat önce tüm sıvı alımını durdurmak yerine, artık çoğu hastanın bıçağın altına girene kadar su yudumlamasına izin verilecek.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cwvg2m231qepo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Bazı HRT ürünlerinde 'tedarik kesintileri'",
-     "ozet": "Sağlık Bakanlığı, \"ilaç kıtlığının hastalar üzerindeki etkisini anladığını ancak etkilenen hastalara çok çeşitli HRT ilaçlarının mevcut olduğundan emin olmak istediğini\" söyledi.",
+     "baslik": "Oğlumun hastane yatağında nefes yolunu tıkayan bir tümör nedeniyle boğulmasını izledim - NHS'nin değişmesi gerekiyor",
+     "ozet": "Michael, hava yolunu tıkayan tümörün yeterince hızlı analiz edilmediğini gösteren taramanın ardından 26 yaşında öldü.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Inquest, merhumun daha uygun bir konaklamaya ihtiyaç duyduğunu duydu",
-     "ozet": "On yedi yaşındaki Annaleece McAlorum, Nisan 2022'nin başlarında Belfast'ın güneyindeki Beechcroft'ta öldü.",
+     "baslik": "Biyolojik yaşımı 10 haftada 10 yıl düşürmeye çalıştım - işte böyle",
+     "ozet": "Yaşlanma sürecine müdahale edip edemeyeceğini öğrenen BBC'den Chloe Hayward'a katılın.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/c62e8y9z17j4o?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -561,47 +545,43 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "İngiltere, 2027 Kadınlar Dünya Kupası'nda Kolombiya ile eşleşti",
-     "ozet": "İngiltere, 2027 Kadınlar Dünya Kupası'nda kendi grubunda Danimarka, Kolombiya ve Fas ile eşleşiyor.",
+     "baslik": "Maresca, acı ayrılığın ardından Chelsea'yle yeniden bir araya gelmekle karşı karşıya",
+     "ozet": "Manchester City yöneticisi Enzo Maresca, Chelsea deneyiminden \"çok mutlu\" olduğunu ancak Cumartesi günü eski kulübünü yenmesi halinde bunu kutlayacağını söyledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt"
+       "link": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets"
       }
      ]
     },
     {
-     "baslik": "Man City denetçisi finans düzenleyicisi tarafından soruşturuldu",
-     "ozet": "Kulübün Premier Lig mali kurallarını ihlal etmekten suçlu bulunduğu dönemde Manchester City'nin hesaplarını inceleyen denetçiler, bir mali düzenleyici tarafından soruşturma altında.",
+     "baslik": "Arsenal Everton'a karşı galibiyette 4'e çıktı",
+     "ozet": "Taylor Hinds, Alessia Russo'nun çifte vuruşundan önce muhteşem bir bireysel gol attı ve Arsenal, Renee Slegers'ın Everton'daki etkileyici Kadınlar Süper Lig zaferiyle hayata başlamasından sonra hayata başladı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts"
+       "link": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton"
       }
      ]
     },
     {
-     "baslik": "Yüzlerce kafa travması iddiası dönüm noktası niteliğindeki ragbi davasından çıkarıldı",
-     "ozet": "Kafa yaralanmaları nedeniyle ragbi yetkililerine karşı açılan 500'den fazla iddia, dönüm noktası niteliğindeki bir davadan çıkarıldı.",
-     "etiket": "teyitli",
+     "baslik": "Gençlerbirliği, Süper Lig'de yarın Kocaelispor'a konuk olacak",
+     "ozet": "Gençlerbirliği, Trendyol Süper Lig'in 15. haftasında yarın deplasmanda Kocaelispor ile karşılaşacak.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims"
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-super-ligde-yarin-kocaelispora-konuk-olacak/4156474"
       }
      ]
     }
@@ -612,28 +592,24 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "GTA 6, 2026 Oyun Ödüllerini kaptı... ve Lady Gaga sürpriz bir şekilde sahneye çıktı",
-     "ozet": "Rockstar Games'in başyapıtı Los Angeles'taki törende büyük açıklamalar yapılırken çok sayıda ödül kazandı.",
-     "etiket": "teyitli",
+     "baslik": "Ruth Jones ve Steve Speirs'ın '35 yıllık yapım' komedisine ilk bakış",
+     "ozet": "BBC komedisi Better Later, hayatta ve \"tehlikeli dizlerde\" yol bulmaya çalışan iki beklenmedik arkadaşı konu alıyor.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Culture & Arts",
-       "link": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Culture",
-       "link": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+       "link": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "İstanbul Devlet Opera ve Balesi, \"Fındıkkıran\"ı İtalya'da sahneleyecek",
-     "ozet": "İstanbul Devlet Opera ve Balesi (İDOB), Pyotr İlyiç Çaykovski'nin klasik eseri \"Fındıkkıran\" balesini İtalya'nın Cagliari kentinde sanatseverlerle buluşturacak.",
+     "baslik": "Gotye, Anxiety'de örneklerin netleştirilmediğini iddia ederek Doechii'ye 10 milyon dolarlık dava açtı",
+     "ozet": "Somebody That I Know'un arkasındaki müzisyen, 2025'in hit şarkısından 'tek bir dolar bile almadığını' iddia ediyor Müzisyen Gotye, hit parçasının sample'lanması nedeniyle Doechii ve plak şirketine dava açtı…",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/istanbul-devlet-opera-ve-balesi-findikkirani-italyada-sahneleyecek/4155724"
+       "ad": "The Guardian Culture",
+       "link": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
       }
      ]
     }
@@ -643,57 +619,57 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43153223",
-   "baslik_en": "Dual-Eligible Special Needs Plan Integration and Enrollee Satisfaction With Access and Quality.",
-   "baslik_tr": "Erişim ve Kaliteyle Çift Uygun Özel İhtiyaç Planı Entegrasyonu ve Kayıtlı Kişi Memnuniyeti.",
-   "dergi": "JAMA network open",
+   "pmid": "43165660",
+   "baslik_en": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon.",
+   "baslik_tr": "Multidisipliner yaklaşım, Amazon'daki arkeolojik Yerli ekmekleri ortaya çıkarıyor.",
+   "dergi": "Science (New York, N.Y.)",
    "yazarlar": [
-    "Perry ME",
-    "Alam IZ",
-    "Hoffman GJ"
+    "Furquim LP",
+    "Brandão K",
+    "Jha DK",
+    "et al."
    ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Policymakers are enthusiastic about Medicare-Medicaid integration in the increasingly popular Medicare Advantage (MA) Dual-Eligible Specials Needs Plans (D-SNPs). However, no national-level study has assessed enrollee perspectives of health care quality and access under a single managed care organization (fully integrated D-SNPs [FIDE SNPs]) vs less integrated, coordination-only D-SNPs (CO D-SNPs). OBJECTIVE: To compare enrollee-reported satisfaction with health care quality and access in FIDE SNPs vs CO D-SNPs.",
-   "ozet_tr": "ÖNEMİ: Politika yapıcılar, giderek daha popüler hale gelen Medicare Advantage (MA) İkili Uygun Özel İhtiyaç Planlarına (D-SNP'ler) Medicare-Medicaid entegrasyonu konusunda heveslidir. Bununla birlikte, ulusal düzeyde hiçbir çalışma, tek bir yönetilen bakım organizasyonu (tamamen entegre D-SNP'ler [FIDE SNP'ler]) ve daha az entegre, yalnızca koordinasyona dayalı D-SNP'ler (CO D-SNP'ler) altında sağlık hizmeti kalitesi ve erişimine ilişkin kayıtlı kişilerin perspektiflerini değerlendirmemiştir. AMAÇ: Kayıtlı kişiler tarafından bildirilen memnuniyeti, sağlık hizmeti kalitesi ve FIDE SNP'lere karşı CO D-SNP'lere erişimle karşılaştırmak.",
+   "tur": "Historical Article",
+   "ozet_en": "Bread making is among the oldest food technologies worldwide and is a milestone for cultural diversity, dating back to 14,000 years ago in the Near East. It was developed independently in different periods and regions and is connected to both mobile hunter-gatherers and agricultural or state-based societies. This study fills a regional gap in the global history of breads by documenting a technology of bread burying and conservation in the Amazon rainforest, connecting past and present Indigenous foodways.",
+   "ozet_tr": "Ekmek yapımı, Yakın Doğu'da 14.000 yıl öncesine dayanan, dünya çapındaki en eski gıda teknolojileri arasında yer almakta ve kültürel çeşitlilik açısından bir dönüm noktasıdır. Farklı dönemlerde ve bölgelerde bağımsız olarak gelişmiştir ve hem gezici avcı-toplayıcılarla hem de tarıma dayalı veya devlete dayalı toplumlarla bağlantılıdır. Bu çalışma, Amazon yağmur ormanlarında ekmek gömme ve saklama teknolojisini belgeleyerek, geçmiş ve şimdiki Yerli yemek yollarını birbirine bağlayarak, ekmeğin küresel tarihindeki bölgesel bir boşluğu doldurmaktadır.",
    "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43153223/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47905"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165660/",
+   "doi": "https://doi.org/10.1126/science.aee9865"
   },
   {
-   "pmid": "43167388",
-   "baslik_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
-   "baslik_tr": "Cilt patolojik nişlerinin tek hücreli ve uzaysal transkriptomik atlası.",
-   "dergi": "Nature medicine",
+   "pmid": "43165624",
+   "baslik_en": "Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth.",
+   "baslik_tr": "Trehaloz 6-fosfatı algılayan proteinler, sükrozun kullanılabilirliğini bitki büyümesine bağlar.",
+   "dergi": "Science (New York, N.Y.)",
    "yazarlar": [
-    "Steele L",
-    "Foster AR",
-    "Admane C",
+    "Reis-Barata D",
+    "Smorscek T",
+    "Van Leene J",
     "et al."
    ],
    "tur": "",
-   "ozet_en": "Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions.",
-   "ozet_tr": "Histopatolojik özellikler klinik uygulamada tanı amaçlı yaygın olarak kullanılmaktadır. Bununla birlikte, yaygın kullanımına rağmen histopatoloji, bilinen patolojik nişlerin hücresel ve moleküler bileşiminin tamamını ortaya çıkarmamaktadır. Burada, sağlık ve hastalıktaki 26 cilt nişini çözmek için yaklaşık 3,7 milyon insan derisi hücresinden oluşan, mekansal olarak çözümlenmiş bir moleküler atlas oluşturduk. Hastalıkla ilişkili çeşitli nişler, bilinen histopatolojik özelliklere karşılık geldi ve bunların hücresel ve moleküler özelliklerini, ortak lokalizasyonlarını ve etkileşimlerini tanımladık.",
+   "ozet_en": "In plants, trehalose 6-phosphate (T6P) signals sucrose availability and promotes growth by inhibiting SUCROSE NON-FERMENTING 1 (SNF1)-RELATED PROTEIN KINASE 1 (SnRK1) through poorly understood mechanisms. Here, we identify catalytically inactive class II T6P synthases (TPS-II) as T6P sensors mediating SnRK1 inhibition. In Arabidopsis thaliana, loss of TPS5/6/7 severely compromised growth, particularly in roots, with metabolic signatures indicative of T6P insensitivity and defective sucrose utilization. SnRK1 knockdown largely rescued growth, implicating SnRK1 misregulation in the mutant phenotype.",
+   "ozet_tr": "Bitkilerde, trehaloz 6-fosfat (T6P), sükrozun mevcudiyetine işaret eder ve yeterince anlaşılmamış mekanizmalar yoluyla SEKROZ FERMENTE OLMAYAN 1 (SNF1)-İLGİLİ PROTEİN KİNAZ 1'i (SnRK1) inhibe ederek büyümeyi destekler. Burada, katalitik olarak aktif olmayan sınıf II T6P sentezlerini (TPS-II), SnRK1 inhibisyonuna aracılık eden T6P sensörleri olarak tanımlıyoruz. Arabidopsis thaliana'da TPS5/6/7 kaybı, özellikle köklerde büyümeyi ciddi şekilde tehlikeye attı; metabolik imzalar, T6P duyarsızlığının ve kusurlu sukroz kullanımının göstergesiydi. SnRK1'in devre dışı bırakılması, büyümeyi büyük ölçüde kurtardı ve bu, mutant fenotipte SnRK1'in yanlış düzenlemesini ima etti.",
    "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
-   "doi": "https://doi.org/10.1038/s41591-026-04738-3"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165624/",
+   "doi": "https://doi.org/10.1126/science.aei9115"
   },
   {
-   "pmid": "43166479",
-   "baslik_en": "Learning patient similarity from tumor genomics for precision oncology.",
-   "baslik_tr": "Hassas onkoloji için tümör genomiğinden hasta benzerliğini öğrenmek",
-   "dergi": "Cell",
+   "pmid": "43161489",
+   "baslik_en": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
+   "baslik_tr": "Teminat mutajenezi, çeşitli DNA hasar türlerini imza SBS5'e yönlendirir.",
+   "dergi": "Nature",
    "yazarlar": [
-    "Shady M",
-    "Reardon B",
-    "Jiang S",
-    "et al."
+    "Spisak N",
+    "de Manuel M",
+    "Przeworski M"
    ],
    "tur": "",
-   "ozet_en": "Precision oncology is challenging for patients without actionable biomarkers or with resistance to biomarker-directed therapies. Using real-world clinicogenomic data from breast cancer and pan-cancer cohorts, we developed a deep learning framework to measure patient similarity based on embedded tumor genomic profiles and associate patient subgroups with shared therapeutic outcomes.",
-   "ozet_tr": "Hassas onkoloji, uygulanabilir biyobelirteçleri olmayan veya biyobelirteçlere yönelik tedavilere dirençli hastalar için zordur. Meme kanseri ve pan-kanser kohortlarından elde edilen gerçek dünyadaki klinikogenomik verileri kullanarak, yerleşik tümör genomik profillerine dayalı olarak hasta benzerliğini ölçmek ve hasta alt gruplarını paylaşılan terapötik sonuçlarla ilişkilendirmek için derin bir öğrenme çerçevesi geliştirdik.",
+   "ozet_en": "Mutations reflect the net effects of myriad damage types, replication errors and repair mechanisms, and are therefore expected to differ across cell types with distinct exposures to mutagens, division rates and cellular programs. Yet when mutations in humans are decomposed into a set of 'signatures', one single-base substitution signature, SBS5, is present across cell types and tissues, and is common in postmitotic neurons as well as male and female germlines1-3. The aetiology of SBS5 is unknown. By modelling the processes by which mutations arise, we infer that SBS5 is the footprint of errors in DNA synthesis triggered by distinct types of DNA damage.",
+   "ozet_tr": "Mutasyonlar, sayısız hasar tipinin, replikasyon hatalarının ve onarım mekanizmalarının net etkilerini yansıtır ve bu nedenle mutajenlere, bölünme oranlarına ve hücresel programlara farklı maruziyetlere sahip hücre tipleri arasında farklılık göstermesi beklenir. Ancak insanlardaki mutasyonlar bir dizi 'imzaya' ayrıştırıldığında, tek bazlı bir ikame imzası olan SBS5, hücre tipleri ve dokularda mevcuttur ve erkek ve dişi germline'ların yanı sıra postmitotik nöronlarda da yaygındır1-3. SBS5'in etiyolojisi bilinmemektedir. Mutasyonların ortaya çıktığı süreçleri modelleyerek, SBS5'in farklı DNA hasarı türleri tarafından tetiklenen DNA sentezindeki hataların ayak izi olduğu sonucunu çıkarıyoruz.",
    "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
-   "doi": "https://doi.org/10.1016/j.cell.2026.11.017"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161489/",
+   "doi": "https://doi.org/10.1038/s41586-026-11407-5"
   }
  ]
 }
