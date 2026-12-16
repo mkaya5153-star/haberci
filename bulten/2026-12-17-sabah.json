@@ -1,0 +1,688 @@
+{
+ "tarih": "2026-12-17",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "İsrail'in Suriye'deki BM tesisine düzenlediği saldırıda en az dört Nepalli barış gücü askeri öldürüldü",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/israil-ordusu-suriyedeki-bm-tesisini-vurdu-2-asker-oldu-15-yarali-43416614"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Erdoğan S-400'ler konusunda Endonezya temasını doğruladı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nden dönüşünde uçakta S-400'ler ve bağlantılı olarak F-35'lerle ilgili açıklamalar yaptı. Erdoğan, Rus yapımı füzeler konusunda Endonezya ile…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmj6lj468plpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/16/erdogandan-s-400-aciklamasi-endonezyayla-temaslar-oldu"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786538/haber/erdo%C4%9Fan-f-35-program%C4%B1na-d%C3%B6n%C3%BC%C5%9F-i%C3%A7in-siyasi-irade-g%C3%BC%C3%A7lendi-s-400-konusunda"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "ABD elçileri izlerken Rusya ve Ukrayna savaştaki en büyük esir takasını gerçekleştiriyor",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Avrupa Birliği ve Hindistan 'dönüm noktası' ticaret anlaşması imzaladı",
+   "ozet": "Hindistan ile AB arasında imzalanan anlaşma, küresel GSYİH'nın yaklaşık %25'ini oluşturan yaklaşık 2 milyar insan arasındaki serbest ticareti düzenleyecek.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/16/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/economy/article/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people_6805571_19.html"
+    },
+    {
+     "ad": "Anadolu Ajansı Ekonomi",
+     "link": "https://www.aa.com.tr/tr/ekonomi/ab-ve-hindistan-20-yillik-muzakerelerin-ardindan-serbest-ticaret-anlasmasina-imza-atti/4161777"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Irak Başbakanı Zeydi'den orduya Ketaib Hizbullah'ın bulunduğu bölgeye ilerleme talimatı",
+   "ozet": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-bolgeye-ilerleme-talimati/4162012"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/irak-basbakani-zeydi-den-orduya-tartismali-bolgeye-ilerleme-talimati-3935558"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/turkiye/irak-ta-askeri-hareketlilik-kritik-bolgeye-ordunun-ilerlemesi-talimati-2565619"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHlIZ1g4Yjg4OXVkR09Dc1g4MWJoQjlLRWRyakN6YlhPNUJqbWpqYkhORU1XS0RFTjFwcVJsT0FPaVpzYWNNZUVwQWJhOV9MdmJhWmhPMFZNaVZuejdaajg5Y28yQ2JmVlFKeWJiRlYxVlhWZXYxZlFEeXhvb21SMEMyNkVyNWFCNEYwVEdjVExZNmcyV3IyalBR?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Sağlık Bakanlığı'na 38 bin personel alınacak",
+     "ozet": "Sağlık Bakanlığı'na 38 bin personel alımına ilişkin planlama çalışmaları tamamlandı. Bakanlıktan yapılan açıklamada, \"Sağlık insan gücümüzün güçlendirilmesi ve sağlık hizmetlerinin sunum…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2taUENkV3FhR3lXR0szSUNsaUpqLThjUDJWLVV0VGVYNnU3WTQ5RkI1a1FtUmFGQ0loZUwwLUtNM3A0V2Z0WUVjSU5DUmVNMXBma3Zmdk1SMUlZc19LLUFGbGoyM0xJZWpidDZsOTRwS3k4TlhrMmdrM2ZZdkxYTHdjWHNENDhXYUdoWTdrVFVad1haMGxYQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilciliği görevini 6 ay uzattı",
+     "ozet": "ABD Dışişleri Bakanlığı Sözcüsü, konuya ilişkin yaptığı açıklamada, ABD yönetiminin Büyükelçi Tom Barrack’ın Suriye ve Irak Özel Başkanlık Temsilcisi olarak görev süresini 180 gün uzatma hakkını…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786542/haber/abd-tom-barrack%E2%80%99%C4%B1n-suriye-ve-irak-%C3%B6zel-temsilcili%C4%9Fi-g%C3%B6revini-6-ay-uzatt%C4%B1"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/siyaset/abd-tom-barrack-in-gorev-suresini-180-gun-uzatti-2565617"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Işıkhan: Emekli aylıklarına yasal zammın üzerinde artış için çalışıyoruz",
+     "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, TBMM Genel Kurulu'nda bakanlığının 2027 yılı bütçe görüşmeleri sırasında emekli aylıklarına yapılacak ocak zammına ilişkin açıklamalarda bulundu. Ocak…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786541/ekonomi%CC%87/bakan-i%C5%9F%C4%B1khan-emekli-ayl%C4%B1klar%C4%B1na-yasal-zamm%C4%B1n-%C3%BCzerinde-art%C4%B1%C5%9F-i%C3%A7in-%C3%A7al%C4%B1%C5%9F%C4%B1yoruz"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGE5RkVJTnpvdkdtX3J6d0dKWmNiTHlmZmFiRnpScENaaXhhbnUzNVlFc0EwbUUxanktQVp4a2Rmemh4aV83VlJWeDRvTmc2LVlicVc2Y01tQUt5dFVJNGF3bU5MVl9wY1ZtMjFMUTFRN2JBQTFxUG4yYkhTQmhRZXJzanlZTU1pTTVUUzd1c1dET3VVSnRHeHdaUGhXQQ?oc=5"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-43416660"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/vedat-isikhan-asgari-ucret-ve-emekli-maasi-aciklamasi-p390219"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail basını: Türkiye’nin F-35 alması Orta Doğu’daki hava gücü dengesini değiştirecek",
+     "ozet": "ABD Başkanı Donald Trump’ın Türkiye’nin F-35 savaş uçaklarını “hızlı bir şekilde” alacağını açıklaması, İsrail basınında askeri ve diplomatik tartışmalara yol açtı. İsrail basınında yer alan…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786539/haber/i%CC%87srail-bas%C4%B1n%C4%B1-t%C3%BCrkiye%E2%80%99nin-f-35-almas%C4%B1-orta-do%C4%9Fu%E2%80%99daki-hava-g%C3%BCc%C3%BC-dengesini"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/dunya/turkiyenin-f-35leri-alacak-olmasi-israili-rahatsiz-etti-orta-dogu-ve-dogu-akdenizde-dengeleri-degistirecek-7723384"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye’den iki keşif dünya arkeolojisinin radarında",
+     "ozet": "Kültür ve Turizm Bakanlığı Turizm Geliştirme Ajansından (TGA) yapılan açıklamaya göre, Antalya'nın Kekova açıklarında bulunan yaklaşık 4 bin 500 yıllık gemi batığı ile Şanlıurfa'nın Sefertepe…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786536/haber/t%C3%BCrkiye%E2%80%99den-iki-ke%C5%9Fif-d%C3%BCnya-arkeolojisinin-radar%C4%B1nda"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiyeden-43416128"
+      },
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/turkiyeden-iki-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda/4161262"
+      }
+     ]
+    },
+    {
+     "baslik": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 17 Aralık 2026",
+     "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 17 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "NTV",
+       "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-17-aralik-2026-1755874"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/son-dakika-malatya-da-korkutan-deprem-p390140"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUFKVFJSLU1KbWd5bFNldmlLZUlETGRlU2ozdVZDS2hnd3dENXhKVnBwMVVYaGNtYXlPZXdKUnVKZF8yV3ZaaW5pcGF2S3lIN0dXVTJIWGdvaFhwU2dWQ0I4WUVCTTZRTUNZZ0ZxZmNLbzc4cjhJbmE4cVl5Vk9WWHNYSExjRm53TEdKVmVxcmdLNlU2aFlia1VvbFNReG1wWE1KSkI1cG0zQTVFb2R3QVFn?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Prof. Dr. Pampal’dan dikkat çeken deprem uyarısı: ‘Pütürge çok kaygılandırmıyor’ diyerek 200-250 yıldır kırılmayan faya dikkat çekti!",
+     "ozet": "Malatya’nın Pütürge ilçesinde meydana gelen deprem sonrası Prof. Dr. Süleyman Pampal’dan dikkat çeken uyarılar geldi. Pampal, bölgedeki deprem riskini değerlendirerek yakından takip edilmesi gereken…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/prof-dr-pampaldan-dikkat-ceken-deprem-uyarisi-puturge-cok-kaygilandirmiyor-diyerek-200-250-yildir-kirilmayan-faya-dikkat-cekti-43416327"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd2c4XzlBcWlOcWV2U0h5QWlFUDVNSTNrNmNaMklQTHoxWk05bkR0TU5hTUhZODNKZ2FjMzc3NWVocWo1OXpiZ21KZjlzbmo5TG1sU0NQVGt2SnpTOU11cXdaMXlGWHJpWldhSk11cFUzbFVzYmlmVkx6SVZwU1hWTW1YcGtLaGhVSHR1NTBDRDZsQTExQ0JpSkZFLTdCb2tXaEFiM1lWQVBKT2RjRFpseWZocG5JUnNTdnRCTjNjYUVzaUJhbzRzTm05cUd6azNLMGVic01CcnFPREwxRlpsakpjT09zWkxGdU1qQ0JwRW9GSjJ0b2w2WkFHbG44RVU?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Kaynaklar, Stellantis'in tedarikçilere yapılan ödemeleri ertelediğini söylüyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2pGblJBdVFGekpsRUNBb1hudDRVRGZKdE5peEM5NEI1YzFrcjFDWkhjSTZUSEhCbmZkNkVoeGYyNE8yZUtQSDFDbE90R1JnWGJQU2dDM2wxMFpqQkc4MTMwUjdMdExIT0pVQXVEVGRKWThBUEo4VGVLWUxJdXNidzliM05EZWtXZjB2M2RMZGNOYjNtblFieXJUcDBsV29ZbHZVUDh4VTNCV21ZcmllMmxWcDBCdw?oc=5"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops"
+      }
+     ]
+    },
+    {
+     "baslik": "BM Güvenlik Konseyi, BM şefi konusundaki çıkmazı çözemedi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"
+      }
+     ]
+    },
+    {
+     "baslik": "Teksas'ta ICE memuru tarafından vurulan Venezuelalı teslimat şoförü saldırı suçunu kabul etti",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1MyUXU5RzM5ekl6aEoyc0ZiTE41NThjWEVaZWpNMGlheEJxd1g1ZVN1NjdncW1KTVZhaTlpZGRRNWgyeENJYnBfdkI3UkJLTnVIXy1ZTTJEX2Q2b0hQUDJ5NFg5UmVDcm9QQmRjTlBzWnJvVlk2QW5WRDB3OE9aSWtWV2ZxaVNUNXRZeEFEbmgyZ1N0QVN3QzhpeWZ1ZS1FS0tj?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas"
+      }
+     ]
+    },
+    {
+     "baslik": "Şarbon bulaşmış su aygırı eti Kenya'da 5 kişiyi öldürdü ve 23 kişiyi hastaneye gönderdi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Minnesota, Alex Pretti'nin ölümüyle suçlanan göçmenlik bürosu görevlisinin tutuklanmasını istiyor",
+     "ozet": "ABD vatandaşını öldürmesi nedeniyle cinayetle suçlanan Jesus Ochoa için ülke çapında tutuklama emri çıkarıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "NPR",
+       "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail Başbakanı, hükümet karşıtı protestolarda Araplara yönelik 'ırkçı' saldırıları kınadı",
+     "ozet": "Gadi Eisenkot, Kudüs'teki göstericilerin yoldan geçenlere ve sürücülere saldırarak \"kırmızı çizgiyi\" aştığını söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransa yüksek mahkemesi Marine Le Pen'in zimmete para geçirme davasındaki itirazını reddetti",
+     "ozet": "Karar, gelecek yıl yapılacak seçimler öncesinde aşırı sağcı cumhurbaşkanı adayı için bir başarısızlık anlamına geliyor. Le Pen, Avrupa Parlamentosu'ndaki sahte iş dolandırıcılığı nedeniyle geçen yıl aldığı mahkûmiyet kararının bozulmasını istiyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Kaliforniya'da iki kamyonda 200 milyon doların üzerinde çalıntı Nvidia çipi bulundu",
+     "ozet": "Müfettişler, çalındığı iddia edilen kamyonların mallarla dolu olduğunu ve kamyon park yerlerine park edildiğini söyledi. Kaliforniya'daki yetkililer, tahminen 200 milyon dolar değerinde çalıntı Nvidia bilgisayarı ele geçirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian Business",
+       "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
+      },
+      {
+       "ad": "CNBC",
+       "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+      }
+     ]
+    },
+    {
+     "baslik": "TCMB, reeskont ve avans faiz oranlarını düşürdü",
+     "ozet": "TCMB, reeskont işlemlerinde uygulanan yıllık iskonto faizini yüzde 36,75'e, avans faizini ise yüzde 37,75'e düşürdü.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tcmb-reeskont-ve-avans-faiz-oranlarini-dusurdu-3797962"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/tcmb-reeskont-ve-avans-faiz-oranlarini-yeniden-belirledi-haberi-851267"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya'da yaklaşık 300 Amerikan şirketi faaliyetlerini sürdürüyor",
+     "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkede yaklaşık 300 Amerikan şirketinin faaliyet gösterdiğini, Amerikan şirketlerinin yalnızca yüzde 17'sinin Rusya'dan ayrıldığını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor/4161940"
+      }
+     ]
+    },
+    {
+     "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Bütçe yükünün azalmasıyla bir mali alanın oluştuğunu görüyoruz",
+     "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bütçe yükünün azalmasıyla bir mali alanın oluştuğunu ve bunu iki öncelikli alanda değerlendireceklerini belirtti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskani-yardimcisi-yilmaz-butce-yukunun-azalmasiyla-bir-mali-alanin-olustugunu-goruyoruz/4161848"
+      }
+     ]
+    },
+    {
+     "baslik": "Alman Meclisi, İsrail ile 7 milyar avroyu aşan roket tedarikinin de yer aldığı silahlanma paketini onayladı",
+     "ozet": "Alman Meclisi Bütçe Komisyonu, ordunun ateş gücünü büyütmek amacıyla İsrailli Elbit Systems iş birliğiyle üretilecek \"Mars 3\" roketlerinin de bulunduğu 20,7 milyar avroluk dev savunma paketini kabul…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/alman-meclisi-israil-ile-7-milyar-avroyu-asan-roket-tedarikinin-de-yer-aldigi-silahlanma-paketini-onayladi/4161780"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "ABD'de 4 eyalet güvenlik endişeleri nedeniyle önde gelen yapay zeka şirketlerine dava açtı",
+     "ozet": "ABD'de 4 eyalet, önde gelen yapay zeka şirketlerine güvenli olmayan ürünleri kasıtlı geliştirdikleri ve piyasaya sürülmemiş modellerin güvenlik önlemlerini atlatabildiği gerekçesiyle dava açtı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-4-eyalet-guvenlik-endiseleri-nedeniyle-onde-gelen-yapay-zeka-sirketlerine-dava-acti/4161324"
+      },
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/abd-dort-eyalet-yapay-zeka-guvenlik-davasi-h230782.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Muse ile artık Meta'nın AI akıllı gözlükleri üzerinden konuşabilirsiniz",
+     "ozet": "Meta, kullanıcıların gözlüklerini Muse'un adıyla uyandırmalarını sağlayan bir beta özellik olarak ABD'deki AI akıllı gözlüklerinde Muse'u kullanıma sunmaya başlıyor. Meta, uyumlu gözlüklerde kullanabileceğinizi söylüyor…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      },
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+      }
+     ]
+    },
+    {
+     "baslik": "Algoritmalar aynı ürün için farklı kullanıcılara farklı fiyatlar sunabiliyor",
+     "ozet": "Dijital platformlarda aynı ürün veya hizmetin farklı kullanıcılara farklı fiyatlarla sunulması, kişisel verilerin kullanımı ve tüketiciler arasında fiyat ayrımcılığı yapılması tartışmalarını gündeme…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/algoritmalar-ayni-urun-icin-farkli-kullanicilara-farkli-fiyatlar-sunabiliyor-/4162035"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD, yapay zekanın iş gücüne etkilerini izlemeye yönelik merkezi hayata geçirdi",
+     "ozet": "ABD yönetimi, yapay zeka teknolojilerinin Amerikan iş gücünü nasıl dönüştürdüğünü analiz etmek ve çalışanları yeni döneme hazırlamak için \"SI Workforce Hub\" adlı merkezi hayata geçirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-yapay-zekanin-is-gucune-etkilerini-izlemeye-yonelik-merkezi-hayata-gecirdi/4161890"
+      }
+     ]
+    },
+    {
+     "baslik": "Samsung, Texas'taki yarı iletken yatırımlarını 133 milyar dolara çıkaracak",
+     "ozet": "Samsung Electronics, ABD'nin Texas eyaletindeki yarı iletken üretim yatırımlarını toplam 133 milyar dolara çıkarmayı ve 3 yeni üretim tesisi kurmayı planladığını duyurdu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/samsung-texastaki-yari-iletken-yatirimlarini-133-milyar-dolara-cikaracak/4161833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "'Aslında hâlâ çocuğuz': Genç İskoçlar evsizlikle karşı karşıya",
+     "ozet": "İskoçya'da gençlerin evsizliği artmaya devam ediyor. Ergenlik çağında evsizlik deneyimi yaşayan iki genç, bunun hayatlarını, ilişkilerini ve geleceklerini nasıl etkilediğini paylaştı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Yeni doğum hastanesindeki gecikmelerle ilgili kamu soruşturması çağrısı",
+     "ozet": "Projenin vadesi on yıldan fazla gecikti ve maliyeti 100 milyon £'dan fazla olacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Hamilelik hastalığı kampanyacıları daha fazla destek istiyor",
+     "ozet": "Hamilelik sırasında aşırı hastalık yaşayan kadınlara daha fazla destek verilmesi çağrısında bulunan kampanyacılar bir milletvekili tarafından desteklendi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/videos/ck9q8zrl8y23o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Baker IPL'nin en pahalı İngiltere oyuncusu oldu & Stokes geri döndü",
+     "ozet": "Ben Stokes'un Kolkata Knight Riders'a transfer olmasıyla Sonny Baker, Hindistan Premier Ligi tarihindeki en pahalı İngiltere oyuncusu oldu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket"
+      }
+     ]
+    },
+    {
+     "baslik": "McIlroy, 2031 Ryder Cup'a ev sahipliği yapacak parkuru ortak tasarlayacak",
+     "ozet": "Rory McIlroy, mimar Gil Hanse ve ortağı Jim Wagner ile birlikte Camiral'deki 2031 Ryder Cup sahasının tasarlanmasına yardımcı olacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral"
+      }
+     ]
+    },
+    {
+     "baslik": "Newcastle United yeni stadyum inşa etme planını duyurdu",
+     "ozet": "Newcastle United, yeni bir stadyum inşa etmenin kulübün gelecek için \"tercih ettiği yön\" olduğunu duyurdu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "İstanbul'da düzenlenen 14. İpekyolu Film Festivali başladı",
+     "ozet": "İstanbul'da bu yıl 14'üncüsü düzenlenen \"İpekyolu Film Festivali\", yönetmen Engin Ayça'nın \"Soğuktu ve Yağmur Çiseliyordu\" filminin gösterimiyle başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/istanbulda-duzenlenen-14-ipekyolu-film-festivali-basladi/4161761"
+      }
+     ]
+    },
+    {
+     "baslik": "Paris'teki UNESCO Genel Merkezi'nde \"Dünya Türk Dili Ailesi Günü\" ilk kez kutlandı",
+     "ozet": "Fransa'nın başkenti Paris'teki Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Genel Merkezi'nde \"15 Aralık Dünya Türk Dili Ailesi Günü\" vesilesiyle ilk kez kutlama programı düzenlendi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/paristeki-unesco-genel-merkezinde-dunya-turk-dili-ailesi-gunu-ilk-kez-kutlandi/4161701"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43185229",
+   "baslik_en": "A Diabetes Navigator and Use of Advanced Diabetes Technologies in Type 1 Diabetes: The IMPACT Randomized Clinical Trial.",
+   "baslik_tr": "Bir Diyabet Yönlendiricisi ve Tip 1 Diyabette Gelişmiş Diyabet Teknolojilerinin Kullanımı: IMPACT Randomize Klinik Çalışması.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Parimi N",
+    "Zade D",
+    "Bromberger L",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: Advanced diabetes technologies (ADTs) improve glycemic outcomes among patients with type 1 diabetes, yet there are barriers to their use. Although patient-, clinician-, and system-level barriers are well described, few solutions have been identified to address these barriers. OBJECTIVE: To assess whether assistance of a lay diabetes navigator could increase uptake and sustained use of ADTs in children and adults with type 1 diabetes. DESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial enrolled children (aged 5-20 years) and adults (aged 21-75 years) with type 1 diabetes.",
+   "ozet_tr": "ÖNEMİ: Gelişmiş diyabet teknolojileri (ADT'ler), tip 1 diyabetli hastalarda glisemik sonuçları iyileştirir, ancak bunların kullanımının önünde engeller vardır. Hasta, klinisyen ve sistem düzeyindeki engeller iyi tanımlanmış olmasına rağmen, bu engelleri ortadan kaldıracak çok az çözüm belirlenmiştir. AMAÇ: Meslekten olmayan bir diyabet uzmanının yardımının, tip 1 diyabetli çocuklarda ve yetişkinlerde ADT'lerin alımını ve sürekli kullanımını artırıp artırmayacağını değerlendirmek. TASARIM, YER VE KATILIMCILAR: Bu randomize klinik araştırmaya tip 1 diyabetli çocuklar (5-20 yaş arası) ve yetişkinler (21-75 yaş arası) dahil edildi.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185229/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.48988"
+  },
+  {
+   "pmid": "43185230",
+   "baslik_en": "Unintended Prolonged Opioid Use and Clinician Factors.",
+   "baslik_tr": "İstenmeyen Uzun Süreli Opioid Kullanımı ve Klinisyen Faktörleri.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Hooten WM",
+    "Chawarski MC",
+    "Jeffery MM",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: Unintended prolonged opioid use is a recognized pathway to longer-term opioid use, but clinician characteristics, attitudes, and beliefs associated with opioid prescribing remain understudied. OBJECTIVE: To assess clinician characteristics, attitudes, and beliefs associated with unintended prolonged opioid use. DESIGN, SETTING, AND PARTICIPANTS: This survey study included data obtained from a medical records linkage system serving Olmsted County, Minnesota. Included in the analysis were clinicians who issued index opioid prescriptions to opioid-naive patients and completed the validated Clinicians' Attitudes and Beliefs About Opioids Survey (CAOS).",
+   "ozet_tr": "ÖNEMİ: İstenmeyen uzun süreli opioid kullanımı, uzun vadeli opioid kullanımına giden bilinen bir yoldur, ancak opioid reçetelemeyle ilişkili klinisyen özellikleri, tutumları ve inançları yeterince araştırılmamıştır. AMAÇ: Klinisyenin istenmeyen uzun süreli opioid kullanımıyla ilişkili özelliklerini, tutumlarını ve inançlarını değerlendirmek. TASARIM, YER VE KATILIMCILAR: Bu anket çalışması, Olmsted County, Minnesota'ya hizmet veren bir tıbbi kayıt bağlantı sisteminden elde edilen verileri içeriyordu. Analize, daha önce opioid kullanmamış hastalara indeks opioid reçeteleri veren ve doğrulanmış Klinisyenlerin Opioidlere İlişkin Tutumları ve İnançları Araştırmasını (CAOS) tamamlayan klinisyenler dahil edilmiştir.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185230/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.48930"
+  },
+  {
+   "pmid": "43181264",
+   "baslik_en": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+   "baslik_tr": "Doğu Uganda'da orak hücreli anemisi olan çocuklarda sıtmanın kemoprevensiyonu için haftalık dihidroartemisinin-piperakin ve sülfonamid bazlı ilaçlar (H-PRIME): çok merkezli, açık etiketli, faktöriyel, randomize, faz 3 çalışma.",
+   "dergi": "Lancet (London, England)",
+   "yazarlar": [
+    "Williams TN",
+    "Amorut D",
+    "Ongodia P",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "BACKGROUND: Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. METHODS: H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda.",
+   "ozet_tr": "AMAÇ: Sıtma, Sahra altı Afrika'da orak hücreli anemili çocuklarda ciddi morbidite ve mortaliteye neden olur. Aylık sülfadoksin-primetamin genellikle kemopreventif olarak tavsiye edilir ancak Plasmodium falciparum antifolat direncinin artması ilacın etkinliğini sınırlayabilir. Bu nedenle dihidroartemisinin-piperakini sülfonamid bazlı kemoprevensiyonla karşılaştırmayı amaçladık. YÖNTEMLER: H-PRIME, Doğu Uganda'da çok merkezli, faz 3, açık etiketli, 2 ×2 × 2 faktöriyel, randomize kontrollü bir çalışmadır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
+   "doi": "https://doi.org/10.1016/S0140-6736(26)02410-4"
+  }
+ ]
+}
