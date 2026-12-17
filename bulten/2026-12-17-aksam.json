@@ -1,0 +1,637 @@
+{
+ "tarih": "2026-12-17",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Trump vetoes Epstein bill requiring release of more files",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Philippine Senate convicts VP Duterte, disqualifies her from future office",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ExbXlrMTdMNmZkWFZra09HZklTOHRCTlpiTHA5Y0s1bWNHbHhSTDFqN0NpTE5Obm5zX0ctRV8ycFVZbDlXQ2w1NnNndGJ0Z0xIZjFhUU1XUEVFdHc3SW9HS1ZHZFFxLXI0RTJIc1U0elhBTUpILUlNeEZJVUloZzJZVXFIcThuVXAtQVZoUlczV05SNElLWTlRR1pyQjliRnNFemZsQzM2VGRvcHlRaWptaGVLWE9qZXB1V1JiMzM?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/17/philippine-senate-removes-vp-sara-duterte-from-office-over-claims-of-unexplained-wealth_6806131_4.html"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html"
+    },
+    {
+     "ad": "Politico Europe",
+     "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/hype-or-hope-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "MSB’den F-35 açıklaması: S-400 ve CAATSA süreci eş zamanlı yürütülebilir",
+   "ozet": "Milli Savunma Bakanlığınca (MSB), \"S-400 hava savunma sistemlerinin devir işlemlerinin tamamlanmasının ardından, CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786560/haber/msb%E2%80%99den-f-35-a%C3%A7%C4%B1klamas%C4%B1-s-400-ve-caatsa-s%C3%BCreci-e%C5%9F-zamanl%C4%B1-y%C3%BCr%C3%BCt%C3%BClebilir"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/msbden-s-400-ve-f-35-aciklamasi-devir-islemlerinin-ardindan-surec-es-zamanli-yurutulebilecek-43417264"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/son-dakika-msb-den-s-400-ve-f-35-aciklamasi-p390405"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/msb-den-s-400-ve-f-35-aciklamasi-3797999"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Trump daha fazla Epstein belgesi yayımlanmasını isteyen tasarıyı son dakikada veto etti",
+   "ozet": "ABD Başkanı Donald Trump, cinsel suç hükümlüsü Jeffrey Epstein ile bağlantılı daha çok belgenin yönetimi tarafından kamuoyuna açıklanmasını zorunlu kılacak yasa tasarısını veto etti.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/17/trump-daha-fazla-epstein-belgesinin-yayimlanmasini-ongoren-tasariyi-veto-etti-kongre-vetoy"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/17/trump-epstein-belgelerinin-aciklanmasini-ongoren-tasariyi-son-dakikada-veto-etti/"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Dervişoğlu: Asgari ücret taban ücret olmaktan çıkarılıp ortalama ücrete dönüştürüldü",
+     "ozet": "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, 2027 yılında geçerli olacak asgari ücretin belirlenmesi sürecine ilişkin görüş alışverişinde bulunmak üzere TÜRK-İŞ Genel Başkanı Ergün Atalay’ı ziyaret…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786558/siyaset/dervi%C5%9Fo%C4%9Flu-asgari-%C3%BCcret-taban-%C3%BCcret-olmaktan-%C3%A7%C4%B1kar%C4%B1l%C4%B1p-ortalama-%C3%BCcrete"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/iyi-parti-lideri-dervisoglu-ergun-atalay-i-ziyaret-etti-3935683"
+      }
+     ]
+    },
+    {
+     "baslik": "'Made in EU'da Türkiye tartışması... Avrupa Parlamentosu'nda görevli danışman anlattı: Yunan vekil aylar önce itiraz etmiş",
+     "ozet": "Türkiye, AB'nin 'Made in EU' düzenlemesinde kapsam dışında kaldı ancak süreç henüz tamamlanmadı. Kararın Gümrük Birliği'nin geleceğini de etkileyebileceğini belirten Avrupa Parlamentosu'nda görevli…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/made-in-euda-turkiye-tartismasi-avrupa-parlamentosunda-gorevli-danisman-anlatti-yunan-vekil-aylar-once-itiraz-etmis-43416347"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdG5FS2FuYTJmSTRJQ1ZsUWdyQkVCT09DeklPcm1XZXplQ000VHZQaFBIV3l6MXoyYXFibjNxYktUOUt4X2JaUi1BRC03eEtCZE1LQzA3cUpBU0JncEVQYW1nRnJKX1ZwMTVkcWI2ZzBwSjRUN2liY25mQzZGblhURi1VOE9mcXgtMmRvZEFRZ0RJZVBfR1ZBbFh5TzBxcTVsT0pSS2ExYXdyQjRIZFRkdXRKVUZNajVwLXFfQm1RZzNPRHEwRUR1RlAtODdLWUliRWxkdnZvclpheUxXYkJNYTdfQVFyd0s2TUVxUndiTQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Sivas’ta doktor eşini öldüren başsavcı yaşamına son verdi",
+     "ozet": "Sivas’ta asistan doktor eşi Nazlı Can Eroğlu'nu tabancayla vurarak öldüren Cumhuriyet Başsavcısı Yunus Kağan Eroğlu, aynı silahla yaşamına son verdi. Olayla ilgili soruşturma başlatıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/sivasta-doktor-esini-olduren-bassavci-yasamina-son-verdi-43416880"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmVFdS1EMUthdEdpRWUtSjVpdm9rT2l1ZDRZUnRRME53TVhVZE15RURBcUV0WElBX01zNmRxUVhHN2xlWkpOdFo3c2hpWl92eG1CcWx2S1RUTWtMd3lScThQZW1sN19EXzNuTmhpOEVWODNzUWtYdl9Kb3o5UUswYWlxNmYyNzZ4YlFES2ZmWXlBWkhsNm1mOGw2V1dvdWdNRUpZQTlFbmQ0M0hWQWJISTdQMWV1WWYzNk5iZ1VXYWlJQXJzTFE?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Kasım konut satış rakamları",
+     "ozet": "TÜİK, kasım ayına dair konut satış verilerini açıkladı. Kasım ayında geçen yılın aynı ayına göre yüzde 11,4 düşüşle 130 bin 167 adet konut satıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/kasim-konut-satis-rakamlari-3935709"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/12/17/konut-satislari-kasimda-yuzde-114-geriledi/"
+      }
+     ]
+    },
+    {
+     "baslik": "TIR lastiği patladı! Şoför yoğun bakımda",
+     "ozet": "Kastamonu'da 18 Eylül'de meydana gelen olayda, patlayan lastiğinin tamir ettirirken patlaması sonucu, ağır yaralanan 51 yaşındaki TIR şoförü Sabri Şenoğlu 3 aydır yoğun bakımda tedavi altında. Olaya…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/kastamonu-da-tir-lastigi-tamir-sirasinda-patladi-sofor-yogun-bakimda-3935696"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/kastamonu-da-tir-lastigi-bomba-gibi-patladi-3-aydir-yogun-bakimda-yasam-mucadelesi-veriyor-2565724"
+      }
+     ]
+    },
+    {
+     "baslik": "TRT \"Uluslararası Çocuk Medyası Zirvesi\" düzenledi",
+     "ozet": "Türkiye Radyo Televizyon Kurumu (TRT) Genel Müdürü Mehmet Zahid Sobacı, \"Dijital çağda yapmamız gereken, çocukların dijital bağışıklığını güçlendirmektir. Bunun yolu da temiz ve güvenilir…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/trt-uluslararasi-cocuk-medyasi-zirvesi-duzenledi/4162545"
+      }
+     ]
+    },
+    {
+     "baslik": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor",
+     "ozet": "Ağrı'da sağlık çalışanları, kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve yolları aşıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/agrida-saglik-calisanlari-evde-bakim-hastalarina-ulasmak-icin-karli-daglari-asiyor/4162611"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+     "ozet": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/environment/article/2026/12/17/scientists-warn-of-pending-global-bleaching-event_6805834_114.html"
+      }
+     ]
+    },
+    {
+     "baslik": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+     "ozet": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass a $1.15tn defense…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+     "ozet": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Taiwan says it reached agreement with China on new airport to ensure flight safety",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORW45YmRBcXhuNElHc1dGMENYdzVTZ1dqWGtqaTU5RTNTRjJFTkU3SmtXSTZfcHJUYzBiSkVIMVN3S1B0UjQ0VnBpZDkyVjYtRGxKNFhqeVVwTUtDUGw2NWw4S2lmR2F6X0dtRFBvUHNhQ05RT0t4cl83Z0FSWUhKNThVZHNiQlZqc0hyTVJRYTlhUGpjclVneWdHRS0yS1hzWTh5MFA4S0hDWjJBY1R3QWx5ZE1CaXQxSmlzNUMwLVdvUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Ex-Marine accused of training Chinese pilots extradited to US from Australia",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzNITC15OV9haEVyNDgxWkNodGo2VG1aRFpEWlhia1JOLUJPbTV2Mi1JY0ktVDRXWFR5dHNVTjN0OEY3MGoyMXpfSkJfUGtEQnVfZXViOGFCdlZuZDhEbEZlSHlWXzQ1NUs2NVFlNEpraXVNTFVFelNPOGNtN2RqdDJKdDFQZXB1WHp2YnBlRTY4Q25CemhlVk14cFBwTmJRRC1pZE9JNnVTWTBkcFIxTWVnR2ZTdlI4OFJraQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
+     "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/hurmuzde-saldirilar-artti-petrol-tankerlerinin-sefer-suresi-yuzde-30-uzadi-haberi-851334"
+      }
+     ]
+    },
+    {
+     "baslik": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü",
+     "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) reeskont ve avans faiz oranlarını düşürdü.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-dusurdu/4162121"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tcmb-reeskont-ve-avans-faiz-oranlarini-dusurdu-3797962"
+      }
+     ]
+    },
+    {
+     "baslik": "Norveç Merkez Bankası faizini sabit tuttu",
+     "ozet": "Norveç Merkez Bankası (Norges Bank), politika faizini piyasa beklentilerine paralel olarak yüzde 4,5 seviyesinde sabit tutarken enflasyon görünümüne bağlı olarak gelecek dönemde yeni faiz…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/norvec-merkez-bankasi-faizini-sabit-tuttu-3798009"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/norvec-merkez-bankasi-faizi-sabit-tuttu-yeni-artirim-sinyali-verdi-haberi-851350"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin ve ABD'den ticaret gerilimini düşürmek için yeni çaba",
+     "ozet": "Çin ve ABD, geçen yıl karşılıklı tarife artışlarıyla tırmanan ticaret geriliminin ardından vardıkları geçici uzlaşmanın süresini daha fazla uzatmak üzere birlikte çalışacaklarını bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/cin-ve-abd-den-ticaret-gerilimini-dusurmek-icin-yeni-caba-3798003"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/gundem/abd-cin-ticaret-ateskesinde-geri-sayim-pekinden-10-ocak-mesaji-haberi-851354"
+      }
+     ]
+    },
+    {
+     "baslik": "AB'de 100 avroluk sepet Türkiye'de 53 avroya doluyor",
+     "ozet": "Türkiye'nin fiili bireysel tüketime ilişkin fiyat düzeyi endeksi 2025'te 53 oldu. AB ülkelerinde 100 avroya alınan mal ve hizmet sepetinin Türkiye'de 53 avro karşılığı Türk lirasıyla satın…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/abde-100-avroluk-sepet-turkiyede-53-avroya-doluyor/4162599"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Microsoft 365'te erişim ve oturum açma sorunu yaşanıyor",
+     "ozet": "Microsoft 365'in birden fazla uygulamasına erişimi veya oturum açmayı engelleyebilecek bir sorunun araştırıldığı bildirildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-365te-erisim-ve-oturum-acma-sorunu-yasaniyor/4162566"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD Dışişleri Bakanlığının, Nvidia çiplerinin Çin'e \"sistematik şekilde kaçırıldığı\" konusunda uyarıldığı iddiası",
+     "ozet": "ABD Dışişleri Bakanlığının, ABD'li çip üreticisi Nvidia'nın ürettiği hassas çiplerin Çin'e \"sistematik ve endüstriyel ölçekte kaçırıldığı\" konusunda Tayvan'daki diplomatik personel tarafından aylar…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakanliginin-nvidia-ciplerinin-cine-sistematik-sekilde-kacirildigi-konusunda-uyarildigi-iddiasi/4162234"
+      }
+     ]
+    },
+    {
+     "baslik": "TSMC, Texas'ta 22,6 milyar dolarlık çip üretim tesisi yatırımı yapacağını duyurdu",
+     "ozet": "Tayvanlı çip şirketi TSMC, Texas'ta ABD hükümeti, eyalet ve yerel paydaşların desteğiyle ileri teknoloji yarı iletken üretim tesisi yatırımı yapacağını, bu proje için yaklaşık 22,6 milyar dolarlık…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tsmc-texasta-22-6-milyar-dolarlik-cip-uretim-tesisi-yatirimi-yapacagini-duyurdu/4162090"
+      }
+     ]
+    },
+    {
+     "baslik": "Algoritmalar aynı ürün için farklı kullanıcılara farklı fiyatlar sunabiliyor",
+     "ozet": "Dijital platformlarda aynı ürün veya hizmetin farklı kullanıcılara farklı fiyatlarla sunulması, kişisel verilerin kullanımı ve tüketiciler arasında fiyat ayrımcılığı yapılması tartışmalarını gündeme…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/algoritmalar-ayni-urun-icin-farkli-kullanicilara-farkli-fiyatlar-sunabiliyor-/4162035"
+      }
+     ]
+    },
+    {
+     "baslik": "Türk-İslam Medeniyetinde Bilim Nasıl Gelişti?",
+     "ozet": "Türk-İslam medeniyetinde bilim, çok kültürlü bir çeviri faaliyeti, vakıf gelirleriyle ayakta duran eğitim ve sağlık kurumları ile siyasi himaye altında yürütülen matematik ve astronomi çalışmaları…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/turkislam-medeniyetinde-bilim-nasil-gelisti-24408"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+     "ozet": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+     "ozet": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "'We're essentially still kids': The young Scots facing homelessness",
+     "ozet": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Australia v New Zealand - second Test scorecard",
+     "ozet": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates"
+      }
+     ]
+    },
+    {
+     "baslik": "Guardiola, Filistin spor kulübü Lajee Celtic'in formasını giyerek tanıtımına destek verdi",
+     "ozet": "İspanyol teknik direktör Pep Guardiola, işgal altındaki Batı Şeria'da bulunan Aida mülteci kampındaki Filistin spor kulübü Lajee Celtic'in formasını giyerek tanıtımına destek verdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/guardiola-filistin-spor-kulubu-lajee-celticin-formasini-giyerek-tanitimina-destek-verdi/4162513"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak",
+     "ozet": "2024 Paris Paralimpik Oyunları'nda uzun atlamada bronz madalya kazanan milli para atlet Fatma Damla Aydın, 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanarak hayalini gerçekleştirmek…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/-milli-para-atlet-fatma-damla-aydinin-hayali-los-angelesta-altin-madalya-kazanmak/4162347"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "The United Song projesinde Türkiye'den Egemen Sekmen yer aldı",
+     "ozet": "Müzisyen, besteci, ses eğitimcisi ve koro şefi Egemen Sekmen, dünyanın farklı coğrafyalarından sanatçıları barış teması etrafında buluşturan uluslararası müzik projesi The United Song'da Türkiye'yi…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/the-united-song-projesinde-turkiyeden-egemen-sekmen-yer-aldi/4162576"
+      }
+     ]
+    },
+    {
+     "baslik": "\"Dune: Çöl Gezegeni Bölüm Üç\" yarın vizyona giriyor",
+     "ozet": "Denis Villeneuve'ün yönettiği, Timothee Chalamet, Zendaya ve Jason Momoa'nın başrollerini paylaştığı \"Dune: Çöl Gezegeni Bölüm Üç\" filmi yarın sinemaseverlerle buluşuyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/dune-col-gezegeni-bolum-uc-yarin-vizyona-giriyor/4162538"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43198043",
+   "baslik_en": "Polyendocrine Metabolic Ovarian Syndrome.",
+   "baslik_tr": "Polyendocrine Metabolic Ovarian Syndrome.",
+   "dergi": "The New England journal of medicine",
+   "yazarlar": [
+    "Teede HJ"
+   ],
+   "tur": "Review",
+   "ozet_en": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ovary syndrome (PCOS), is an endocrine and metabolic-driven disorder with heterogeneous clinical features spanning reproductive, cardiometabolic, psychological, and dermatologic manifestations. It affects 10 to 15% of women worldwide. International guideline-based diagnostic criteria rely on endocrine measures and manifestations including hyperandrogenism, ovulatory dysfunction, and follicular arrest or anti-Müllerian hormone levels. When the condition is diagnosed, further screening for metabolic risk factors, sleep apnea, depression, anxiety, and eating disorders is recommended.",
+   "ozet_tr": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ovary syndrome (PCOS), is an endocrine and metabolic-driven disorder with heterogeneous clinical features spanning reproductive, cardiometabolic, psychological, and dermatologic manifestations. It affects 10 to 15% of women worldwide. International guideline-based diagnostic criteria rely on endocrine measures and manifestations including hyperandrogenism, ovulatory dysfunction, and follicular arrest or anti-Müllerian hormone levels. When the condition is diagnosed, further screening for metabolic risk factors, sleep apnea, depression, anxiety, and eating disorders is recommended.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198043/",
+   "doi": "https://doi.org/10.1056/NEJMcp2609888"
+  },
+  {
+   "pmid": "43192597",
+   "baslik_en": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+   "baslik_tr": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+   "dergi": "Lancet (London, England)",
+   "yazarlar": [
+    "Morschhauser F",
+    "Scholz CW",
+    "Bishton MJ",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "BACKGROUND: Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. We aimed to evaluate the efficacy and safety of mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide in patients with relapsed or refractory follicular lymphoma.",
+   "ozet_tr": "BACKGROUND: Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. We aimed to evaluate the efficacy and safety of mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide in patients with relapsed or refractory follicular lymphoma.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+   "doi": "https://doi.org/10.1016/S0140-6736(26)02364-0"
+  },
+  {
+   "pmid": "43197442",
+   "baslik_en": "Palbociclib and Aromatase Inhibitor Combination Therapy and OS in HR+/ERBB2- Metastatic Breast Cancer.",
+   "baslik_tr": "Palbociclib and Aromatase Inhibitor Combination Therapy and OS in HR+/ERBB2- Metastatic Breast Cancer.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Brufsky A",
+    "Wisinski KB",
+    "Liu X",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: After approval in 2015, palbociclib plus endocrine therapy became a standard of care for first-line (1L) treatment of hormone receptor-positive (HR+) and human epidermal growth factor receptor 2-negative (ERBB2- [formerly, HER2-) advanced or metastatic breast cancer (MBC). Despite evidence-based guidelines and increasing clinical evidence, some patients are still treated with endocrine therapy alone. OBJECTIVE: To evaluate the long-term effectiveness of 1L palbociclib plus aromatase inhibitor (AI) vs AI alone. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study used data from US routine clinical practice.",
+   "ozet_tr": "IMPORTANCE: After approval in 2015, palbociclib plus endocrine therapy became a standard of care for first-line (1L) treatment of hormone receptor-positive (HR+) and human epidermal growth factor receptor 2-negative (ERBB2- [formerly, HER2-) advanced or metastatic breast cancer (MBC). Despite evidence-based guidelines and increasing clinical evidence, some patients are still treated with endocrine therapy alone. OBJECTIVE: To evaluate the long-term effectiveness of 1L palbociclib plus aromatase inhibitor (AI) vs AI alone. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study used data from US routine clinical practice.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43197442/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49492"
+  }
+ ]
+}
