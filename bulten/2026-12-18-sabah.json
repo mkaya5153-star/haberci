@@ -1,0 +1,635 @@
+{
+ "tarih": "2026-12-18",
+ "donem": "sabah",
+ "giris": "ABD Kongresi, Başkan Trump'ın vetosunu aşarak Epstein belgelerinin açıklanmasını öngören yasayı kabul etti; aynı gün Lutnick'in Nvidia çipleri konusundaki Senato ifadesi Washington'da yeni tartışmalar doğurdu. Türkiye'de BDDK ve Merkez Bankası kredi kartı ve ihtiyaç kredisi borçlarının yapılandırılmasına ilişkin düzenlemeleri duyurdu. Avrupa Merkez Bankası faizi bu yıl üçüncü kez artırırken Japonya Merkez Bankası da faizi 31 yılın en yüksek seviyesine çıkardı.",
+ "one_cikanlar": [
+  {
+   "baslik": "ABD Kongresi Trump'ın Epstein vetosunu aştı",
+   "ozet": "Temsilciler Meclisi'nin ardından Senato da Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını öngören yasa tasarısında Trump'ın vetosunu ezici çoğunlukla geçersiz kıldı ve tasarı yasalaştı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786590/d%C3%BCnya/trump%C4%B1n-veto-etti%C4%9Fi-epstein-yasa-tasar%C4%B1s%C4%B1-senatoda-da-vetoyu-a%C5%9Fan-%C3%A7o%C4%9Funlukla-kabul"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/epstein-dosyasi-trump-a-ragmen-yasalasti-43418147"
+    }
+   ],
+   "neden_onemli": "Kongre'nin başkanın vetosunu aşması, yürütme ile yasama arasındaki dengeyi ve Epstein dosyasının kamuoyuna açılma sürecini etkiliyor."
+  },
+  {
+   "baslik": "BDDK ve TCMB'den kredi kartı ve ihtiyaç kredisi borçları için yapılandırma",
+   "ozet": "BDDK'nın düzenlemesine göre dönem borcu kısmen veya tamamen ödenmemiş bireysel kredi kartları ile ödemesi 30 günden fazla gecikmiş ihtiyaç kredileri 48 aya kadar yeniden yapılandırılabilecek. TCMB ise kredi kartı borçlarının yapılandırılması halinde uygulanacak aylık akdi faiz oranını yüzde 2,94'lük aylık referans oranıyla sınırladı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-karti-ve-ihtiyac-kredisi-borclarinin-yapilandirilmasina-yonelik-duzenleme/4163260"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-3798162"
+    },
+    {
+     "ad": "Dünya Gazetesi",
+     "link": "https://www.dunya.com/ekonomi/bddkden-borclulara-yapilandirma-imkani-kredi-karti-ve-ihtiyac-kredilerine-48-ay-vade-haberi-851420"
+    }
+   ],
+   "neden_onemli": "Çok sayıda hane halkının borç yükünü ve bankaların uygulayacağı faiz oranlarını doğrudan ilgilendiriyor."
+  },
+  {
+   "baslik": "Lutnick, Nvidia çiplerine ilişkin Senato ifadesinde sorumluluğu başkalarına yöneltti",
+   "ozet": "ABD Ticaret Bakanı Howard Lutnick, Senato'daki ifadesinde Çin'e yönelik ticaret politikasından Hazine Bakanı Bessent ile Ticaret Temsilcisi Greer'in ekibinin sorumlu olduğunu söyledi. AP, oturumu gergin olarak nitelendirdi; Financial Times'a göre Adalet Bakanı, Lutnick'in şüpheli bir casus hakkında yakında iddianame çıkacağı yönündeki sözlerine kuşkuyla yaklaştı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/17/defiant-us-commerce-secretary-lutnick-defends-actions-in-senate-testimony-on-nvidia-scandal_6806494_4.html"
+    }
+   ],
+   "neden_onemli": "Gelişmiş çiplerin Çin'e yönlendirilmesi ihracat kontrolleri ve ABD-Çin ilişkileri açısından önem taşıyor."
+  },
+  {
+   "baslik": "ECB faizi bu yıl üçüncü kez artırdı",
+   "ozet": "Avrupa Merkez Bankası, İran savaşıyla yoğunlaşan enflasyonu kontrol altına almak için faizi çeyrek puan yükseltti. Başkan Lagarde, mart ayında başlayan enerji şokunun daha kalıcı hale geldiğini belirterek belirsizliğe dikkat çekti; Euronews'e göre bu, Lagarde'ın başkan olarak son toplantısı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/17/christine-lagarde-ecb-faiz-artisini-savundu-belirsizlik-bulutu-konusunda-uyardi"
+    }
+   ],
+   "neden_onemli": "Avro bölgesindeki borçlanma maliyetlerini ve enerji kaynaklı enflasyon beklentilerini etkiliyor."
+  },
+  {
+   "baslik": "Başbakan Burnham Lordlar Kamarası'nı 2030'dan önce kaldıracağını açıkladı",
+   "ozet": "İngiltere Başbakanı Andy Burnham, on yıllık planında seçilmemiş üyelerden oluşan Lordlar Kamarası'nın 2030'dan önce kaldırılacağını duyurdu. Plan ayrıca ulusal bakım hizmeti, indirimli toplu taşıma ve daha fazla belediye konutu içeriyor; Guardian'a göre öneri Buckingham Sarayı'nda kaygı yarattı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+    },
+    {
+     "ad": "Politico Europe",
+     "link": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "neden_onemli": "Britanya'nın anayasal yapısında köklü bir değişiklik öngörüyor."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya indirildi",
+     "ozet": "İBB Meclisi'nde oy birliğiyle kabul edilen teklifle aylık öğrenci abonman ücreti 200 liraya indirildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/17/istanbulda-aylik-ogrenci-abonman-ucretinde-indirime-gidildi"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXR3cWhoblFSZ1BVbGNJV0Q4NGxqa19OanZOOEhrLVdtZDZYVmVRNkNJeGt4NmVvSVVueWhNc2pGTnU3QWRRYjR2SXluaXo0b0h1Q04zeUxLeEVpRjdrOXNseUFzNGxJZ09KSHkxUmR1M1UxVlZNYkxTLXRyUUdSQlNhel9ZQW8xeDBUY21lUXI2YjRFUEtBeHU5Z3NaT284ckVjd2tpWUh2M1E?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İBB'den kentsel dönüşüm desteği",
+     "ozet": "İstanbul Büyükşehir Belediyesi, deprem riski taşıyan binalarını artan inşaat maliyetleri nedeniyle yenileyemeyen mülk sahiplerine mali destek verecek. Haberlere göre konutlar için 1,3 milyon, iş yerleri için 650 bin lira destek öngörülüyor; program ilk etapta 8 ilçede uygulanacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786585/haber/i%CC%87bb%E2%80%99den-kentsel-d%C3%B6n%C3%BC%C5%9F%C3%BCm-deste%C4%9Fi-konutlara-13-milyon-i%C5%9F-yerlerine-650-bin-tl"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/ekonomi/ibbden-kentsel-donusum-destegi-istanbul-da-8-ilce-icin-karar-cikti-1-3-milyon-tl-ye-kadar-destek-verilecek-3935886"
+      }
+     ]
+    },
+    {
+     "baslik": "Kerem Akarsu İtalya'dan Türkiye'ye iade ediliyor",
+     "ozet": "İçişleri Bakanlığı'nın açıklamasına göre organize suç örgütü üyesi Kerem Akarsu, 'kasten öldürme' ve ruhsatsız ateşli silahlarla mermi satın alma, taşıma veya bulundurma suçlarından kırmızı bültenle aranıyordu ve İtalya'dan Türkiye'ye iade ediliyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786584/haber/k%C4%B1rm%C4%B1z%C4%B1-b%C3%BCltenle-aranan-organize-su%C3%A7-%C3%B6rg%C3%BCt%C3%BC-%C3%BCyesi-kerem-akarsu-i%CC%87talyadan"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlJiVlA5T1FJMDhwYWlJcllXNjRtWFpoSFlmLW9hMDR1UklVbFVfYk5rb3YwSGpBR3FSMWNndXdfWHV2d3VYeWFTdUc4ZVFKcUJ2blJJZVJMbHBjc2FNT3M4eklUX0VvVkM1eGNBY1prd1lGZjRCMXJuUC05ZGkzN3BMZWlkNGctQjdyMVUxcDg3NDcxQkRmU25pYVM3b3lFdjRaUUN6eURkd1M5VGJlMtIBtgFBVV95cUxNdEt2YTZ0dFJUcVRtS2FIdU1GUVAtRjZ6NWVHRk85bWtJZHl1Nmo2RWJnYTYxM1Y4cnVLenRTWFdsYl9sYnZmUFVNZUx3TWxRNmcwcjhtOEVVSVdxd2xqUDhiLTlrd0pqOWZFV2ltZ2tTOTRBM3UzN25heHRSRGxTc3gwQmVMMkYwTFBlb2l3WTZtUi1ZQTkzOEE0bFYzU09iNWs0b25VeHlCenI2VTJFemRPYU85dw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Elazığ ve Sivas'ta taşımalı eğitime bir gün ara",
+     "ozet": "Olumsuz hava koşulları nedeniyle Elazığ kent merkezi, Sivrice ve Baskil ilçeleri ile Sivas il merkezinde taşımalı eğitime bir gün ara verildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244"
+      }
+     ]
+    },
+    {
+     "baslik": "AB, Rusya yaptırım paketine iki Türk şirketini de ekledi",
+     "ozet": "BBC Türkçe'ye göre Avrupa Birliği'nin Rusya'ya yönelik 22. yaptırım paketinde akaryakıt dağıtım şirketi Opet de dahil iki Türk şirketi yer alıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Avrupa'da 'Made in Europe' düzenlemesi için müzakereler başlıyor",
+     "ozet": "DW Türkçe'ye göre Avrupa Parlamentosu'nun onayının ardından Türkiye'yi dışlayan 'Made in Europe' düzenlemesiyle ilgili müzakereler başlıyor; süreç Türkiye'deki otomotiv sektörü için kritik olarak değerlendiriliyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/avrupa-da-otomotiv-müzakereleri-başlıyor-türkiye-için-kritik-süreç/a-80259604?maca=tur-rss-tur-all-1495-rdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Gazze'de yeni polis gücü Mısır'da eğitilecek",
+     "ozet": "BBC'ye göre Barış Kurulu ile Mısır, Gazze'nin yönetiminin Hamas'tan devredilmesi planı kapsamında görev yapacak yeni sivil polis gücünün Mısır'da eğitilmesi için anlaşma imzaladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "UCM, iki Venezuelalı yetkili hakkındaki tutuklama kararlarını açıkladı",
+     "ozet": "Uluslararası Ceza Mahkemesi, işkence, tecavüz ve siyasi zulüm dahil insanlığa karşı suçlarla itham edilen iki Venezuelalı yetkili hakkındaki tutuklama kararlarının gizliliğini kaldırdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Küba, ABD'nin olası askeri operasyonuna karşı savunmasını güçlendiriyor",
+     "ozet": "Küba, ABD'nin adaya yönelik saldırı tehditlerini reddederek olası bir operasyona 'tüm gücüyle karşılık vereceğini' yineledi. Reuters'a göre ABD'nin askeri gözetimi artarken Havana savunma önlemlerini güçlendiriyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/kuba-abdnin-olasi-askeri-operasyonuna-tum-gucuyle-karsilik-verecek/4163291"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/kuba-dan-abd-nin-tehditlerine-yanit-3935877"
+      }
+     ]
+    },
+    {
+     "baslik": "Zelenskiy, Trump'ı 'Rusya'nın tarafını tutmakla' suçladı",
+     "ozet": "France 24'e göre Ukrayna Devlet Başkanı Zelenskiy, AB liderleriyle görüşmesinin ardından Trump'la yaşanan açık tartışmaya değinerek savaşı gelecek yıl bitirmeyi umduğunu söyledi; Avrupalı liderler Kiev'e destek verdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Filipinler Senatosu Başkan Yardımcısı Sara Duterte'yi mahkûm etti",
+     "ozet": "Guardian'a göre Filipinler Senatosu, Başkan Yardımcısı Sara Duterte'yi görevden alma yargılamasında suçlu buldu; karar onun 2028 başkanlık adaylığını sona erdiriyor. Karar günü binlerce çevik kuvvet polisi görevlendirildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İran: ABD ile ciddi bir müzakere süreci yok",
+     "ozet": "Reuters'a göre İran, ABD ile sürdürülen ciddi bir müzakere süreci bulunmadığını açıkladı. İran Dışişleri Bakanı Erakçi de AA'ya göre ABD yaptırımları arttıkça müzakere şartlarının da ağırlaşacağını söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-dusman-abd-yaptirimlari-artirdigi-olcude-muzakere-sartlarimiz-da-agirlasacak/4163227"
+      }
+     ]
+    },
+    {
+     "baslik": "BM kayıp ve zarar fonundan ilk ödeme beş ülkeye",
+     "ozet": "BBC'ye göre BM'nin iklim kaynaklı kayıp ve zarar fonu, 119 ülke arasından Ermenistan, Fildişi Sahili, Jamaika, Somali ve Vanuatu'yu ilk ödemeyi alacak ülkeler olarak seçti. Al Jazeera ilk dilimin 84 milyon dolar olduğunu bildiriyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "İspanya'da AB fonları soruşturması: Vox genel merkezine polis gönderildi",
+     "ozet": "BBC'ye göre polis, AB fonlarına ilişkin dolandırıcılık soruşturması kapsamında aşırı sağcı Vox'un genel merkezinde arama yaptı. Gelişme, partinin olası bir koalisyon hükümetine küçük ortak olma görüşmeleri sürerken yaşandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Sigortaya tabi mevduat tutarı 1 milyon 600 bin liraya çıkarıldı",
+     "ozet": "Sigortaya tabi mevduat ve katılım fonu tutarı 2027'den itibaren 1 milyon 200 bin liradan 1 milyon 600 bin liraya yükseltildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/sigortaya-tabi-mevduat-ve-katilim-fonu-tutari-yukseltildi/4163277"
+      }
+     ]
+    },
+    {
+     "baslik": "Borsa İstanbul günü yükselişle kapattı",
+     "ozet": "BIST 100 endeksi günü yüzde 1,72 değer kazanarak 10.891,46 puandan tamamladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4162972"
+      }
+     ]
+    },
+    {
+     "baslik": "Japonya Merkez Bankası faizi 31 yılın en yüksek seviyesine çıkardı",
+     "ozet": "Japonya Merkez Bankası enflasyonu kontrol altında tutmak için politika faizini çeyrek puan artırdı. Reuters'a göre banka yeni artışların da gelebileceğinin sinyalini verdi; FT, Japonya'da enflasyonun son bir yılın en hızlı artışını gösterdiğini aktarıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "Micron New York'ta 25 milyar dolarlık paketleme tesisi kuracak",
+     "ozet": "ABD'li çip üreticisi Micron, New York eyaletinde yüksek bant genişlikli bellek çipleri için ABD'nin ilk gelişmiş paketleme tesisini kurmak üzere 25 milyar dolarlık yatırım planını açıkladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/cip-sirketi-micron-new-yorkta-25-milyar-dolarlik-gelismis-paketleme-tesisi-kuracak/4163198"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/micron-dan-new-york-ta-25-milyar-dolarlik-cip-yatirimi-3798128"
+      }
+     ]
+    },
+    {
+     "baslik": "Bundeswehr'den Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
+     "ozet": "Alman Silahlı Kuvvetleri, Rheinmetall'e 1 milyar avroyu aşan tutarda topçu mühimmatı siparişi verdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/alman-silahli-kuvvetlerinden-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/4163010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "TSMC, Texas'taki yeni fabrikasında 2 nanometre çip üretecek",
+     "ozet": "Tayvanlı TSMC, ABD'nin Texas eyaletinde kuracağı fabrikada 2 nanometre çipler üretmeyi planlıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/4163296"
+      }
+     ]
+    },
+    {
+     "baslik": "Anthropic, yapay zekânın önerdiği biyoloji hipotezlerini test edecek bilim insanlarına 100 milyon dolara kadar hibe verecek",
+     "ozet": "Scientific American'a göre şirket, Claude modelinin genetik verilerden çıkardığı olası keşifleri doğrulayacak ya da çürütecek araştırmaları desteklemek için 100 milyon dolara kadar harcayacak. Reuters da hibe programını bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/"
+      }
+     ]
+    },
+    {
+     "baslik": "Japonya'nın SLIM aracı Ay mantosundan ilk kez bir kaya buldu",
+     "ozet": "New Scientist'e göre Japonya'nın Ay iniş aracı SLIM, Ay'ın derinlerinden kaynaklanan bir kaya buldu; bu tür kayalar onlarca yıldır bulunamıyordu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      }
+     ]
+    },
+    {
+     "baslik": "Umman'daki taş aletler Afrika'dan erken göçün iklim kuruyunca durmuş olabileceğini düşündürüyor",
+     "ozet": "New Scientist'e göre Umman'da bulunan taş aletler, yaklaşık 100 bin yıl önce Afrika'dan yayılan ancak torun bırakmayan Homo sapiens gruplarına ait görünüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      }
+     ]
+    },
+    {
+     "baslik": "Apple ve Micron'dan 8,5 milyar dolarlık ABD yapımı bellek anlaşması",
+     "ozet": "Ars Technica'ya göre Apple'ın kendi geliştirdiği modemler için bellek üretiminin 2028'de başlaması bekleniyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Ars Technica",
+       "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "FDA, Novo Nordisk'in yeni nesil obezite ilacını onayladı",
+     "ozet": "STAT'a göre onay, amilin hormonunu hedefleyen ilk obezite ilacı olma özelliği taşıyor; Reuters, onayı Lilly ile yarışta önemli bir adım olarak aktardı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Yeni Covid-19 varyantı PJ.2.1 DSÖ'nün izleme listesinde",
+     "ozet": "Euronews Türkçe'ye göre DSÖ, sivri uçlu proteininde 24 amino asit değişikliği saptanan PJ.2.1 varyantını izleme listesine aldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/17/yeni-covid-19-varyanti-perijove-yayiliyor-tek-bir-evrimsel-sicramada-cok-sayida-degisiklik"
+      }
+     ]
+    },
+    {
+     "baslik": "İngiltere'de kan stokları kritik seviyeye düştü",
+     "ozet": "Euronews Türkçe'ye göre artan kan ihtiyacı ve mevsimsel hastalıklar nedeniyle bağışların azalması planlı ameliyatların iptaline yol açabilir.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/17/ingilterede-kan-stoklari-kritik-seviyeye-dustu-ameliyatlar-iptal-edilebilir"
+      }
+     ]
+    },
+    {
+     "baslik": "Merck ve Moderna: mRNA kanser aşısı mesane kanserinde ön etkinlik gösterdi",
+     "ozet": "STAT'ın aktardığına göre iki şirket, mRNA kanser aşısının bir mesane kanseri türünde ön düzeyde etkinlik gösterdiğini açıkladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Trabzonspor Konferans Ligi'nde son 16 turuna yükseldi",
+     "ozet": "Trabzonspor, ligin son haftasında Kızılyıldız'a 2-1 yenilmesine rağmen doğrudan son 16 turuna yükseldi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274"
+      },
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/spor/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi-967002.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İngiltere Lig Kupası'nda yarı final eşleşmeleri belli oldu",
+     "ozet": "BBC Sport'a göre kupa sahibi Manchester City Everton ile, Liverpool ise Crystal Palace ile eşleşti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBCt",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Netflix, 2030 ve 2034 Dünya Kupaları'nın ABD yayın haklarını aldı",
+     "ozet": "BBC Sport'a göre Netflix, erkekler Dünya Kupası'nın 2030 ve 2034 turnuvalarının ABD'deki yayın haklarını kazandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBCt",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "2026 Attila İlhan Edebiyat Ödülleri sahiplerini buldu",
+     "ozet": "Attila İlhan Bilim, Sanat ve Kültür Vakfı'nın İş Bankası Kültür Yayınları desteğiyle bu yıl 11. kez düzenlediği ödüller sahiplerini buldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/kultur/11-attila-ilhan-edebiyat-odulleri-sahiplerini-buldu/4163201"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye 2025'te 62 milyon turist ağırlayarak dünya dördüncüsü oldu",
+     "ozet": "AA'ya göre Türkiye, 2025'te 62 milyon uluslararası turist ağırlayarak en çok turist çeken dördüncü ülke oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/kultur/turkiye-2025te-62-milyon-uluslararasi-turist-agirlayarak-dunya-dorduncusu-oldu/4163058"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43204603",
+   "baslik_en": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication.",
+   "baslik_tr": "Bel çevresi ve bel/boy oranı ile beden kitle indeksinin 78 hastalık ve çoklu kronik hastalık riski açısından karşılaştırılması: Doğrulamalı kohort çalışması",
+   "dergi": "PLoS medicine",
+   "yazarlar": [
+    "Ho F",
+    "Pentti J",
+    "Kivimäki M",
+    "et al."
+   ],
+   "tur": "Kohort çalışması",
+   "ozet_en": "Researchers followed 495,911 UK Biobank adults for an average of 13.7 years and compared obesity defined by BMI, waist circumference and waist-to-height ratio against 78 diseases, multimorbidity and mortality. Waist-to-height obesity generally showed the strongest associations, but waist-based measures added only about 0.2 percentage points of explained mortality compared with BMI. A meaningful gain appeared only among people with BMI 25 to 29.9, and the result was replicated in 7,973 Whitehall participants. The study is observational and the cohorts were mostly white, so causation and generalisability are limited.",
+   "ozet_tr": "Araştırmacılar, UK Biobank'taki 495.911 yetişkini ortalama 13,7 yıl izleyerek BKİ, bel çevresi ve bel/boy oranıyla tanımlanan obezitenin 78 hastalık, çoklu kronik hastalık ve ölümle ilişkisini karşılaştırdı. Bel/boy oranı genel olarak en güçlü ilişkileri gösterdi; ancak bel temelli ölçümler ölüm riskinde BKİ'ye göre yalnızca yaklaşık 0,2 puanlık ek açıklama sağladı. Anlamlı kazanç yalnızca BKİ'si 25-29,9 olanlarda görüldü ve sonuç 7.973 katılımcılı Whitehall çalışmasında doğrulandı. Çalışma gözlemsel olduğundan nedensellik gösteremiyor ve katılımcılar ağırlıklı olarak beyaz olduğu için sonuçlar her topluma genellenemeyebilir.",
+   "neden_onemli": "Bel ölçüsünün BKİ'nin yerini alıp almayacağı sorusuna yanıt arayan çalışma, fazla kilolu kişilerde bel ölçümünün ek bilgi verebileceğini gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43204603/",
+   "doi": "https://doi.org/10.1371/journal.pmed.1005322"
+  },
+  {
+   "pmid": "43203477",
+   "baslik_en": "Food-Is-Medicine Intervention for DASH Adherence and Blood Pressure: The THRIVE Pilot Randomized Clinical Trial.",
+   "baslik_tr": "Hipertansiyonda DASH uyumu ve kan basıncı için 'gıda ilaçtır' müdahalesi: THRIVE pilot randomize klinik çalışması",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Ogungbe O",
+    "Olusola-Bello M",
+    "Kyeremeh D",
+    "et al."
+   ],
+   "tur": "Randomize kontrollü pilot çalışma",
+   "ozet_en": "This pilot randomized trial enrolled 80 Black or Hispanic adults with hypertension in Maryland and compared a culturally tailored produce prescription programme with enhanced usual care for 24 weeks. The programme was feasible and acceptable, with retention around 78 to 80 percent in both groups. However, DASH diet adherence did not differ significantly between groups, and the blood pressure difference of about 6.5 mm Hg was not statistically significant. The small sample gave imprecise estimates, so a larger trial is needed.",
+   "ozet_tr": "Bu pilot randomize çalışmada Maryland'de hipertansiyonu olan 80 Siyah veya Hispanik yetişkin, 24 hafta boyunca kültürel olarak uyarlanmış bir sebze-meyve reçetesi programı ya da geliştirilmiş olağan bakım grubuna atandı. Program uygulanabilir ve kabul edilebilir bulundu; iki grupta da katılımın sürdürülme oranı yaklaşık yüzde 78-80'di. Ancak DASH diyetine uyum gruplar arasında anlamlı farklı değildi ve yaklaşık 6,5 mm Hg'lik kan basıncı farkı istatistiksel olarak anlamlı değildi. Örneklem küçük olduğu için tahminler belirsiz; daha büyük bir çalışma gerekiyor.",
+   "neden_onemli": "Sağlıklı gıdaya erişimi kolaylaştıran programların tansiyonu düşürüp düşürmediği henüz kesin değil; bu çalışma yalnızca uygulanabilirliği gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203477/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49504"
+  },
+  {
+   "pmid": "43203478",
+   "baslik_en": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial.",
+   "baslik_tr": "Birinci basamakta uykusuzluk, depresif ve anksiyete belirtileri için geleneksel Çin tıbbı: Randomize klinik çalışma",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Yu DJ",
+    "Tang HT",
+    "Fang H",
+    "et al."
+   ],
+   "tur": "Kümelenmiş randomize klinik çalışma",
+   "ozet_en": "This stepped-wedge cluster randomized trial in 18 Hong Kong districts enrolled 788 adults with mild to moderate insomnia, depression or anxiety symptoms. A stepped-care programme of herbal medicine, escalating to personalised herbal medicine plus psychotherapy, was compared with a waiting-list period. The intervention reduced insomnia, depression and anxiety scores by small but statistically significant amounts, with no serious adverse events and adherence of about 86 percent. Because the control was a waiting list rather than an active treatment, the study cannot show how much of the effect is specific to herbal medicine.",
+   "ozet_tr": "Hong Kong'un 18 bölgesinde yürütülen bu kademeli kümelenmiş randomize çalışmaya hafif-orta şiddette uykusuzluk, depresyon veya anksiyete belirtileri olan 788 yetişkin katıldı. Bitkisel ilaçtan kişiselleştirilmiş bitkisel ilaç ve psikoterapiye uzanan kademeli bakım, bekleme listesi dönemiyle karşılaştırıldı. Müdahale uykusuzluk, depresyon ve anksiyete skorlarını küçük ama istatistiksel olarak anlamlı düzeyde azalttı; ciddi yan etki görülmedi ve uyum yaklaşık yüzde 86 idi. Kontrol grubu etkin bir tedavi değil bekleme listesi olduğundan, etkinin bitkisel tedaviye özgü ne kadarının olduğu bu çalışmadan anlaşılamıyor.",
+   "neden_onemli": "Uyku ve ruh sağlığı şikâyetleri yaygın; çalışma, birinci basamakta uygulanan bu kademeli yaklaşımın kısa vadede küçük bir yarar sağladığını bildiriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203478/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49482"
+  }
+ ]
+}
