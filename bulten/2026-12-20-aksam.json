@@ -1,0 +1,630 @@
+{
+ "tarih": "2026-12-20",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 61/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Tel Aviv protestoları yeniden şiddete dönüşürken Netanyahu, Eisenkot hükümetinin devrilmesi çağrısında bulundu",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Avustralya İçişleri Bakanlığı çevrimiçi hizmetlere yönelik siber saldırıya uğradı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    },
+    {
+     "ad": "Anadolu Ajansı Bilim-Teknoloji",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldiri-nedeniyle-bazi-cevrim-ici-hizmetlerini-devre-disi-birakti/4164950"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu",
+   "ozet": "Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Türkiye'de bugüne…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-205-artci-sarsinti-oldu-967213.html"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2NudVBFRHhacFVnQUxsV0ZmMWRJNWhNUjZzN29FSUFjN3hyVEZtMloxWHVGSlhLODdYVGtxQngxSnVDVTd3T191UjVHbmFjMnM3V1EwaGwwNTJ4MUROVFVLbzYwMTR6RHJRazhKQ3VBc1l2bVo4SlRoQndVQ3JGc2Z2VEpCcks3ek5xUEdUQjBXWWhLNUxuczdoNXhxYVotMTNtdFJnaw?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İsrail'deki hükümet karşıtı protestolarda 45 gösterici gözaltına alındı, 43 polis yaralandı",
+   "ozet": "İsrail'de eski Başbakan Binyamin Netanyahu'nun çağrısıyla dün gece düzenlenen hükümet karşıtı protestolarda 45 aşırı sağcı gösterici gözaltına alındı, 43 polis yaralandı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/israildeki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi/4165034"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c51kk33klgrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/20/tel-avivde-hukumet-karsiti-protestolar-siddetlendi-en-az-29-polis-yaralandi"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İran \"GTA 6\" oyununun satışına yasak getirdi",
+   "ozet": "İran'da, şiddet, cinsel içerik ve uyuşturucu kullanımı gibi unsurlar barındırdığı gerekçesiyle Grand Theft Auto VI (GTA 6) adlı video oyununun internet siteleri ve mağazalar üzerinden satış ve…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/iran-gta-6-oyununun-satisina-yasak-getirdi/4164985"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/iran-gta-6-oyununun-satisina-yasak-getirdi-3936397"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXZuaC1fYzAwN2FhbkJLVm82aE1YWUVOak1pM1RHTFVYekhZbk5UTEptUWdnQVoydnRadEQ1dnBlVGJYcm91SWtOOHhqeDVJRng4aTdINlNhcy1XQ3RlcEdfTHVvUkd4VzM2UTJkWmxoY1hWVndUUVloRkl0SXU3cE1fM2LSAYoBQVVfeXFMT3BhLWxjQnJIdGhTOXNCZ2VOVGZMeGJvdFljMXJjUzdYclJ0RVNwZzdEX3lnVVpJaEpuVGlpMDB5TGdmQ2FHeVctcDh5blB2c3Y4c2w4UEI0MzJVdjhDSDNyVmFIczI5cjB1OGY3Q0o0dmpkT24zaElYUnMxc1ZrdWoxd0hGX1JVVlpR?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı, hayatını kaybetti",
+     "ozet": "Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı, Gaziosmanpaşa’da geçirdiği trafik kazasında ağır yaralanmıştı. Karcı, yapılan tüm müdahalelere rağmen hayatını kaybetti. Cenazesi Adli Tıp Kurumu'ndan…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/ahmet-davutoglunun-danismani-ufuk-karci-hayatini-kaybetti-43420682"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/12/20/gelecek-partisi-sozcusu-ufuk-karci-hayatini-kaybetti/"
+      }
+     ]
+    },
+    {
+     "baslik": "Burdur'da annesi için kayıp ihbarı yapan kadının arandığı ortaya çıktı",
+     "ozet": "Burdur'da 3 gündür haber alamadığı 91 yaşındaki annesi için ekipleri seferber eden kadın, annesi evde sağ salim bulunurken yapılan GBT sorgulamasında aranması olduğu belirlenince gözaltına alındı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/burdurda-annesi-icin-kayip-ihbari-yapan-kadinin-arandigi-ortaya-cikti-43420477"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFBWTExFbkFoUS0yLXlhMjZaY2RFZXNSYmRnd2ZLdjBWNGVjUFgyRGJfOWF4UHdmY3ZMb0Y3ak9rbk84NFRxR3JjQjdUVWl4NmZCRVdoYmRvdjFONTduSkxaNGwyZWZMckpsSkZ3TlVHTi1UakZTLTZxbUFRekU4MU5lLVdwaHhvMEtQc1N5bDJoY3R6VmFHYnY4VlRqaEhENlJRWks5bUZ3ZWl1b1hEVkxfNA?oc=5"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/kan-donduran-cinayette-goruntuler-ortaya-cikti-bahar-i-vurup-aracla-uzerinden-gecti-3936396"
+      }
+     ]
+    },
+    {
+     "baslik": "Manisa’da akrabalar arasında kanlı hesaplaşma: Yeğenini öldüren amca ve yakınları yakalandı",
+     "ozet": "Saruhanlı ilçesinde borç tartışması silahlı kavgaya dönüştü; yeğenini öldürüp bir kişiyi yaralayan amca ile olayla bağlantılı olduğu belirlenen damadı ve torunu güvenlik güçlerince gözaltına alındı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/manisada-akrabalar-arasinda-kanli-hesaplasma-yegenini-olduren-amca-ve-yakinlari-yakalandi-43420426"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/borc-kavgasi-kanli-bitti-amca-yegenini-oldurdu-p392074"
+      }
+     ]
+    },
+    {
+     "baslik": "Küba'dan Trump'a işgal uyarısı: Size yeryüzünde cehennemi yaşatırız",
+     "ozet": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin olası bir askeri müdahalesine karşı ülkenin savunma hazırlıklarının güçlendirildiğini bildirdi. Washington'ın Guantanamo Körfezi'ndeki askeri üsse…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/kubadan-trumpa-isgal-uyarisi-size-yeryuzunde-cehennemi-yasatiriz-43420506"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDZpSXphbDQtSXdVSGJrcGlQQ1RSNm5wVVdJMmlkcVVVRnJnYnY0SDE5V0RCRkNKOFR6U3FYM0RGTndZd0xXOFBfbHJLc2ZJMmNJU2dMeXZKNG9URGs5YnJMaGdoWVVyWnRSR3VxZXhGcGoya0hfNFB0Z29LVTR2VlgzaG1wQVgzT0NnNDRnVlhWWW5OUnQ0TFAybjJNRGl3S0lOVTZxcjJ6Ym8?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Fidan'dan açıklamalar",
+     "ozet": "Dışişleri Bakanı Fidan, \"17. Büyükelçiler Konferansı\"nda yaptığı konuşmada, \"Dünyada çatışmalar İkinci Dünya Savaşı'ndan bu yana en yüksek seviyede. Kurulu düzen iyice zayıfladı.\" dedi. \"Yurtta sulh…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-dan-aciklamalar-3936407"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/20/disisleri-bakani-hakan-fidan-17-buyukelciler-konferansinda-konusuyor"
+      }
+     ]
+    },
+    {
+     "baslik": "Deportivo - Real Madrid maçı ne zaman, saat kaçta, hangi kanalda? Şifresiz mi?",
+     "ozet": "Real Madrid, İspanya LaLiga'nın 17. haftasında deplasmanda Deportivo'ya konuk olacak. Mücadele TSİ 23.00'te başlayacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/deportivo-real-madrid-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2566529"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1hSNGZnZ3VJV1FyM09Md29EaXhKbHQzeHVWc0hZRi1ycEVad0NGR1l1T1Exck04ZHZDTTR0UGJyR2M0RTlZdXdudnBTbGRiRlVKZW5Kc2JOR2hNRzhRbWdOQ3lvNjFONFFuUUdPbms3RGVVdlNCS2FzX29UbEtFUWJVQldvd3NjTHc3dXNkQ2lDRElFMDEtSF9tYVBiZ1c0ZWVjRmo2c0RmWGZJRklOR2REanR6RFpuYlE?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye'de en düşük hava sıcaklığı son 10 günün 8'inde Ardahan Göle'de ölçüldü",
+     "ozet": "Türkiye'de son 10 günün 8'inde en düşük hava sıcaklığı Ardahan'ın Göle ilçesinde ölçüldü.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/turkiyede-en-dusuk-hava-sicakligi-son-10-gunun-8inde-ardahan-golede-olculdu/4165032"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Şili, çevresel zarar nedeniyle Anglo American'ın Los Bronces bakır madeninin askıya alınmasını emretti",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Raphinha, 10 kişilik Barça'nın Sociedad'ı yenmesine ve 11 sayı farkla öne geçmesine yardımcı oldu",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTFFrYWhPU2ZWSGNnRUhRNkhBX1poaWpQdWFQYVZhalh4a0J6M3gzQkNIWHVueUl2LXdYM2tPX09wN1pjbnpzcFdOQk1DNlJnUlBLYjQyTjdva2dMd21PTGlYaGFpMEdUTW9XX2ZtVDJMSjZQRkF5NTF0NFRPalJTSDdwcktSSGVpaVAzZC0zTXU2b3E5XzF0RnpsbTg4V3U4ZVVMYUNWRWJ1aENpYzlpNmlaVmJCc0FM?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "PODCAST: Luigi Mangione, Rubio Somalili mültecileri sınır dışı etmek için harekete geçti ve yapay zeka genç işçileri sıkıştırıyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5"
+      },
+      {
+       "ad": "NPR",
+       "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+      }
+     ]
+    },
+    {
+     "baslik": "Romanya cumhurbaşkanı Karadeniz'de 3 gemiye düzenlenen insansız hava aracı saldırılarından Rusya'yı sorumlu tuttu",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+      }
+     ]
+    },
+    {
+     "baslik": "Rus insansız hava araçları bu Ukrayna şehrini kalan az sayıdaki sakin için bir ölüm bölgesine dönüştürdü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone"
+      }
+     ]
+    },
+    {
+     "baslik": "Brezilya Yüksek Mahkemesi Bolsonaro yanlısı 2023 isyanına ilişkin mahkumiyetlerdeki cezaları azalttı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVdlVGwwMGU3LVZ6REJsY1kyVUpiaGJCaEpwMHJVZFlXdWsxRUpaRzJzQVM2RUxSbFBhYlNhaEE4YmNVT1R2Y01zUG5FNGxsd3Nnb2VPUEs4Sm15X0NZYlhiTE5hM05yNlpUeXlQSnk2MkZBbDZXMlA0UlBKN05jQmlaaUhuS0ZCYTJZSVZJZzNXZTBEMk9rS2VrQkIzbkthMHpxelpGbTVrUUthZUZyNQ?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Devlet televizyonu, Ürdün'de ölümcül kilise saldırısının faillerinin idam edildiğini bildirdi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
+     "ozet": "Otomotiv Endüstrisi İhracatçıları Birliği (OİB), Otomotiv Sanayii Derneği (OSD) ve Taşıt Araçları Tedarik Sanayicileri Derneği'nin (TAYSAD) ortak açıklamasında, kamu ve özel sektör arasındaki güçlü…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/sektorler/otomotiv/otomotiv-sektorunden-made-in-eu-hamlesi-uc-kurulustan-ortak-mesaj-haberi-851618"
+      }
+     ]
+    },
+    {
+     "baslik": "Pezeşkiyan'dan petrol için alternatif rota çıkışı",
+     "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan \"Petrol ihracatı engellenirse alternatif güzergahlardan ihracatı sürdüreceğiz\" ifadelerini kullandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/pezeskiyan-dan-petrol-icin-alternatif-rota-cikisi-3798324"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/pezeskiyandan-abluka-mesaji-petrol-ihracatini-surdurecegiz-haberi-851616"
+      }
+     ]
+    },
+    {
+     "baslik": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
+     "ozet": "Güneydoğu Anadolu Bölgesi'nin hububat, bakliyat, yağlı tohumlar ve mamulleri ihracatı, yılın 11 ayında geçen yılın aynı dönemine göre yüzde 3,9 artarak 3,3 milyar dolara ulaştı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033"
+      }
+     ]
+    },
+    {
+     "baslik": "Zeytinyağı sektörü tarihi rekolte öncesi ihracat ve depolamaya odaklandı",
+     "ozet": "Bu sezon tarihi rekoltelerinden birine ulaşmaya hazırlanan Türk zeytinyağı sektörü, yüksek hasılatın sağlıklı yönetilebilmesi için ihracat pazarlarının genişletilmesi ve modern depolama altyapısının…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/zeytinyagi-sektoru-tarihi-rekolte-oncesi-ihracat-ve-depolamaya-odaklandi/4165018"
+      }
+     ]
+    },
+    {
+     "baslik": "Avrasya Tüneli'nden ülke ekonomisine 10 yılda 3,1 milyar dolarlık katkı",
+     "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Çocukların güvenliği için ayakkabıyı teknolojiyle buluşturdular",
+     "ozet": "Türkiye'de çocuk ayakkabıları üreten ve ürünlerinde teknolojik çözümlere yer veren bir firma, ayakkabıya entegre ettiği QR kod sistemi ve takip cihazı için özel bölme tasarladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cocuklarin-guvenligi-icin-ayakkabiyi-teknolojiyle-bulusturdular/4165013"
+      }
+     ]
+    },
+    {
+     "baslik": "Huawei Türkiye pazarını bölgesel teknoloji ve inovasyon üssü olarak konumlandırıyor",
+     "ozet": "Huawei Türkiye Tüketici Elektroniği Grubu Marka ve Pazarlama Direktörü Akbaş, \"Türkiye'de yeni teknolojiye ilgi her zaman yüksek. Bunu, getirdiğimiz yenilikçi ürünlerle kanıtladık ve önümüzdeki sene…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/huawei-turkiye-pazarini-bolgesel-teknoloji-ve-inovasyon-ussu-olarak-konumlandiriyor/4165015"
+      }
+     ]
+    },
+    {
+     "baslik": "Kanada'nın Alberta eyaletindeki siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
+     "ozet": "Kanada'nın Alberta eyaletinin hükümet sistemlerine yönelik siber saldırıdan yaklaşık 350 bin kişinin etkilenmiş olabileceği belirtildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912"
+      }
+     ]
+    },
+    {
+     "baslik": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+     "ozet": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855"
+      }
+     ]
+    },
+    {
+     "baslik": "Temel ve Türetilmiş Nicelikler Nelerdir? SI Birim Sistemi Nasıl İşler?",
+     "ozet": "Temel ve türetilmiş nicelikler, doğadaki fiziksel özellikleri ölçülebilir ve karşılaştırılabilir hale getiren kavramlardır. SI'da yedi bağımsız temel nicelik seçilmektedir. Hızdan basınca, kuvvetten…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/temel-ve-turetilmis-nicelikler-nelerdir-si-birim-sistemi-nasil-isler-24414"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Doktorlar kocamın hayatını kurtarabilirdi ama ölmesine izin verdiler",
+     "ozet": "Eski asker Raymond Morris'in acil bağırsak ameliyatına ihtiyacı vardı, ancak doktorlar ameliyat etmemeye karar verdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Bucks, Trent Jr'ın maaş sınırı ihlali nedeniyle 15 milyon dolar para cezasına çarptırıldı",
+     "ozet": "Milwaukee Bucks, geçen yıl Gary Trent Jr.'ı transfer ederken maaş sınırı kurallarını ihlal ettiği için NBA tarafından 15 milyon dolar (11,7 milyon £) para cezasına çarptırıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+      }
+     ]
+    },
+    {
+     "baslik": "McClaren, Bruce'un görevden alınmasının ardından Rotherham'ın geçici sorumluluğunu üstlendi",
+     "ozet": "İkinci Lig'in mücadelecileri Rotherham United, beş aydan kısa bir süre görev yaptıktan sonra patron Alex Bruce'u görevden aldı ve yerine futbol başkanı Steve McClaren'ı getirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli basketbolcu Ömer Faruk Yurtseven, NBA G League'de 31 sayıyla oynadı",
+     "ozet": "Amerikan Basketbol Ligi'nin alt organizasyonu G Lig'de (NBA G League) forma giyen milli oyuncu Ömer Faruk Yurtseven, takımı Rio Grande Valley Vipers'ın Motor City Cruise'a 124-119 yenildiği maçta 31…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-faruk-yurtseven-nba-g-leaguede-31-sayiyla-oynadi/4165012"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Polonya halk dansları topluluğu \"Mazowsze\"nin direktörü, kültürel miraslarını tanıtmak istediklerini söyledi",
+     "ozet": "Türkiye'de ilk konser turnesini düzenleyen Polonya Devlet Halk Dansları ve Şarkıları Topluluğu \"Mazowsze\"nin Direktörü ve Baş Şefi Jacek Boniecki, Türk izleyicisinin Polonya'nın olağanüstü kültürel…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/polonya-halk-danslari-toplulugu-mazowszenin-direktoru-kulturel-miraslarini-tanitmak-istediklerini-soyledi/4164963"
+      }
+     ]
+    },
+    {
+     "baslik": "Fatih'in yaptırdığı Cihannüma Kasrı yaklaşık 1,5 asır sonra yeniden Edirne silüetinde",
+     "ozet": "Osmanlı Devletinin ikinci başkenti Edirne'de Fatih Sultan Mehmet'in yaptırdığı Edirne Sarayı'nın simge yapılarından Cihannüma Kasrı, yaklaşık 150 yıl sonra yeniden kent silüetindeki yerini aldı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/fatihin-yaptirdigi-cihannuma-kasri-yaklasik-1-5-asir-sonra-yeniden-edirne-siluetinde/4164978"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43211662",
+   "baslik_en": "National-level regulation of e-cigarettes, heated tobacco products, nicotine pouches, and combustible tobacco in high-income countries: a comparative policy review.",
+   "baslik_tr": "Yüksek gelirli ülkelerde e-sigara, ısıtılmış tütün ürünleri, nikotin torbaları ve yanıcı tütüne ilişkin ulusal düzeyde düzenleme: karşılaştırmalı bir politika incelemesi.",
+   "dergi": "The Lancet. Public health",
+   "yazarlar": [
+    "Li CX",
+    "Brose LS",
+    "Feliu A",
+    "et al."
+   ],
+   "tur": "Review",
+   "ozet_en": "The use of emerging tobacco and nicotine products has expanded rapidly in high-income countries (HICs), yet regulation of these products remains fragmented. We systematically mapped national-level, legally binding regulations for heated tobacco products (HTPs), e-cigarettes, and nicotine pouches across 51 HICs as of February, 2026, using combustible tobacco as comparator. We assessed eight regulatory domains: five adapted from WHO MPOWER plus product classification, minimum age of sale, and flavour restrictions. HTPs and e-cigarettes were prohibited or not authorised in five countries each, compared with 14 countries in case of nicotine pouches.",
+   "ozet_tr": "Yeni ortaya çıkan tütün ve nikotin ürünlerinin kullanımı yüksek gelirli ülkelerde (HIC'ler) hızla yaygınlaşmıştır, ancak bu ürünlere ilişkin düzenlemeler halen parçalı durumdadır. Karşılaştırma aracı olarak yanıcı tütünü kullanarak Şubat 2026 itibarıyla 51 HIC'de ısıtmalı tütün ürünleri (HTP'ler), e-sigaralar ve nikotin torbalarına ilişkin ulusal düzeyde, yasal olarak bağlayıcı düzenlemeleri sistematik olarak haritalandırdık. Sekiz düzenleyici alanı değerlendirdik: beşi WHO MPOWER'dan uyarlandı, ayrıca ürün sınıflandırması, minimum satış yaşı ve lezzet kısıtlamaları. Nikotin keseleri söz konusu olduğunda 14 ülkeye kıyasla, HTP'ler ve e-sigaralar beş ülkede yasaklanmış veya izin verilmemiştir.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211662/",
+   "doi": "https://doi.org/10.1016/S2468-2667(26)00252-5"
+  },
+  {
+   "pmid": "43210543",
+   "baslik_en": "Hepatitis B Virus Reactivation After Switch to Tenofovir-Free Antiretroviral Therapy for HIV.",
+   "baslik_tr": "HIV için Tenofovirsiz Antiretroviral Tedaviye Geçiş Sonrası Hepatit B Virüsü Reaktivasyonu.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Begré L",
+    "Akotia MK",
+    "Boyd A",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: One in 3 persons with HIV has anti-hepatitis B core antibodies (HBcAb). With increasing use of tenofovir-sparing antiretroviral therapy (ART), identifying those at risk for hepatitis B virus (HBV) reactivation after discontinuation of HBV active agents has become crucial. OBJECTIVE: To assess the proportion of persons with HIV who are negative for hepatitis B surface antigen (HBsAg) and positive for HBcAb developing detectable HBV DNA after discontinuation of tenofovir therapy.",
+   "ozet_tr": "ÖNEMİ: HIV'li her 3 kişiden birinde anti-hepatit B çekirdek antikorları (HBcAb) bulunur. Tenofovir koruyucu antiretroviral tedavinin (ART) kullanımının artmasıyla birlikte, HBV aktif ajanlarının kesilmesinden sonra hepatit B virüsü (HBV) reaktivasyonu riski altında olanların belirlenmesi hayati hale geldi. AMAÇ: Hepatit B yüzey antijeni (HBsAg) negatif olan ve tenofovir tedavisinin kesilmesinden sonra saptanabilir HBV DNA gelişen HBcAb pozitif olan HIV'li kişilerin oranını değerlendirmek.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210543/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49800"
+  },
+  {
+   "pmid": "43199645",
+   "baslik_en": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors.",
+   "baslik_tr": "Seri olarak üretilebilen 448 Gbps sınıfı monolitik germanyum fotodetektörler.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Bian Y",
+    "Chandran S",
+    "Liu Q",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "The explosive growth of artificial intelligence and high-performance computing workloads is placing increasingly stringent demands on optical interconnects for fast, reliable and mass-manufacturable photonic receivers1-3. Ge-on-Si photodetectors have demonstrated impressive bandwidth and responsivity, yet large-signal operation beyond 400 Gbps per wavelength has remained largely inaccessible in foundry-compatible platforms4-6. Here we demonstrate a co-optimized O-band Ge-on-Si photodetector and silicon photonics platform that simultaneously balances optical absorption, carrier transit time, capacitance, resistance, defect control, power handling and manufacturability.",
+   "ozet_tr": "Yapay zekanın ve yüksek performanslı bilgi işlem iş yüklerinin patlayıcı büyümesi, hızlı, güvenilir ve seri üretilebilir fotonik alıcılara yönelik optik ara bağlantılara yönelik talepleri giderek daha sıkı hale getiriyor1-3. Ge-on-Si fotodetektörler etkileyici bant genişliği ve duyarlılık sergilemiştir, ancak dalga boyu başına 400 Gbps'nin üzerindeki büyük sinyal işlemleri, dökümhane uyumlu platformlarda büyük ölçüde erişilemez kalmıştır4-6. Burada, optik absorpsiyonu, taşıyıcı geçiş süresini, kapasitansı, direnci, kusur kontrolünü, güç kullanımını ve üretilebilirliği aynı anda dengeleyen, birlikte optimize edilmiş bir O-bant Ge-on-Si fotodetektör ve silikon fotonik platformunu gösteriyoruz.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199645/",
+   "doi": "https://doi.org/10.1038/s41586-026-11314-9"
+  }
+ ]
+}
