@@ -1,0 +1,577 @@
+{
+ "tarih": "2026-12-20",
+ "donem": "sabah",
+ "giris": "Van'daki 5,7 büyüklüğündeki deprem ve Karadeniz'de Romanya açıklarında üç gemiye düzenlenen İHA saldırıları gündemin başında. İsrail'de hükümet karşıtı protestolar şiddetlenirken Fransa'da hayat pahalılığı gösterileri sürüyor; ABD istihbaratı Sırbistan'daki patlamadan Rusya'yı sorumlu tutuyor.",
+ "one_cikanlar": [
+  {
+   "baslik": "Van'da 5,7 büyüklüğünde deprem",
+   "ozet": "Van'ın Muradiye ilçesinde gece saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. Sarsıntı sonrası uzmanların artçı sarsıntılara ilişkin uyarıları da haberlere yansıdı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/son-dakika-van-da-57-buyuklugunde-deprem-3936351"
+    }
+   ],
+   "neden_onemli": "Deprem kuşağındaki büyük bir sarsıntı, bölgedeki can ve mal güvenliği açısından yakından izleniyor."
+  },
+  {
+   "baslik": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı",
+   "ozet": "Romanya Devlet Başkanı, Romanya açıklarında üç kargo gemisine düzenlenen insansız hava aracı saldırılarından Rusya'yı sorumlu tuttu. BBC Türkçe'ye göre gemilerden birinin kaptanı Türk ve kayıp.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+    }
+   ],
+   "neden_onemli": "Karadeniz'de ticari gemilerin hedef alınması deniz ticaretini ve bölgesel gerilimi doğrudan etkiliyor."
+  },
+  {
+   "baslik": "İsrail'de hükümet karşıtı protestolar şiddetlendi",
+   "ozet": "Reuters ve AP'nin haberlerine göre Tel Aviv'de hükümet karşıtı gösteriler yeniden şiddete dönüştü; polis memurlarının yaralandığı bildirildi. Haberlere göre Netanyahu, Başbakan Eisenkot hükümetinin devrilmesi çağrısı yaptı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": "İsrail'deki iç siyasi kriz, bölgedeki diplomasi ve güvenlik dengelerini etkileyebilir."
+  },
+  {
+   "baslik": "ABD istihbaratı Sırbistan'daki fabrika patlamasından Rusya'yı sorumlu tutuyor",
+   "ozet": "TRT Haber ve Reuters'a göre, ABD istihbarat kurumları Belgrad yakınlarındaki mühimmat fabrikasındaki 16 kişinin ölümüne yol açan patlamadan Rus istihbaratını sorumlu görüyor; Reuters bunu NYT haberine dayandırıyor. AP'ye göre Sırbistan soruşturma için uluslararası yardım istedi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": "Avrupa'daki askeri tesislere yönelik olası sabotaj iddiaları güvenlik tartışmasını büyütüyor."
+  },
+  {
+   "baslik": "Fransa'da hayat pahalılığı protestoları: yüzlerce gözaltı",
+   "ozet": "Reuters'a göre Noel alışverişi yoğunluğu sırasında Fransa genelinde hükümet karşıtı protestolar çıktı ve yüzlerce kişi gözaltına alındı. AP, yasaklara rağmen küçük kalabalıkların toplandığını ve 70 bin polisin görevlendirildiğini bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5"
+    }
+   ],
+   "neden_onemli": "Avrupa'nın büyük ekonomilerinden birinde geçim maliyeti kaynaklı sokak hareketi sürüyor."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Arjantin'de yakalanan suç örgütü elebaşı Lider Camgöz Türkiye'ye getirildi",
+     "ozet": "Kırmızı bültenle aranan ve ulusal düzeyde 16 yakalama emri bulunan organize suç örgütü yöneticisi Lider Camgöz, Arjantin'den iade edilerek İstanbul Havalimanı'na getirildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/arjantinden-turkiyeye-iadesi-saglanan-suc-orgutu-elebasi-camgozu-tasiyan-ucak-istanbul-havalimanina-indi-/4164878"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/turkiyeye-getirildi-13-bin-kmden-camgoz-operasyonu-43420386"
+      },
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getirildi-967197.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Kılıçdaroğlu: Komisyon karar alırsa İmralı'ya gideriz",
+     "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Kürt sorununun çözümüne yönelik süreçte partisinin izleyeceği yol haritasına dair gazetecilerle konuştu. Independent Türkçe'ye göre Kılıçdaroğlu, komisyon karar alırsa İmralı'ya gidileceğini ve ikircikli davranılmayacağını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786668/siyaset/k%C4%B1l%C4%B1%C3%A7daro%C4%9Flundan-i%CC%87mral%C4%B1-mesaj%C4%B1-komisyon-karar-al%C4%B1rsa-i%CC%87mral%C4%B1ya-gideriz"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Güler'den gençlere \"Terörsüz Türkiye\" sürecinde dezenformasyon uyarısı",
+     "ozet": "Milli Savunma Bakanı Yaşar Güler, TÜGVA'nın Bayburt Üniversitesi'nde düzenlediği söyleşide süreçle ilgili dezenformasyona karşı gençleri uyardı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786667/haber/bakan-g%C3%BClerden-gen%C3%A7lere-ter%C3%B6rs%C3%BCz-t%C3%BCrkiye-s%C3%BCrecinde-dezenformasyon-uyar%C4%B1s%C4%B1"
+      }
+     ]
+    },
+    {
+     "baslik": "Özgür Özel: Yeni cumhurbaşkanı adayı belirlenirse nasıl bir yol izleneceği",
+     "ozet": "Yeni Parti Genel Başkanı Özgür Özel, DW Türkçe'ye verdiği röportajda, yeni bir cumhurbaşkanı adayı belirlemek zorunda kalmaları hâlinde izleyecekleri yolu anlattı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Özgür Özel'den Erdoğan'a İBB çağrısı",
+     "ozet": "Independent Türkçe'ye göre Özel, belediyecilikte liyakatin ve milletin iradesinin önemine vurgu yaparak Erdoğan'a İBB konusunda çağrıda bulundu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786661/siyaset/%C3%B6zg%C3%BCr-%C3%B6zelden-erdo%C4%9Fana-i%CC%87bb-%C3%A7a%C4%9Fr%C4%B1s%C4%B1-milletin-iradesini-bir-kez-daha"
+      }
+     ]
+    },
+    {
+     "baslik": "Gülistan Doku soruşturmasında yeni gelişmeler",
+     "ozet": "Hürriyet'e göre 57 kişiye ilişkin hazırlanan 210 sayfalık MASAK raporunda şüphelilerin hesaplarında milyonlarca liralık hareket ve ifadelerle örtüşmeyen mali kayıtlar yer alıyor. Aile avukatı Ali Çimen ise Erzurum Cumhuriyet Başsavcılığı'na başvurarak soruşturmanın genişletilmesini istedi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/gulistan-dosyasinda-milyonluk-trafik-43420408"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786663/haber/g%C3%BClistan-doku-soru%C5%9Fturmas%C4%B1nda-yeni-talep-%C5%9F%C3%BCphelilerin-mal-varl%C4%B1klar%C4%B1na-el-konulsun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama",
+     "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan iki tankerde patlama meydana geldiğini duyurdu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi/4164715"
+      }
+     ]
+    },
+    {
+     "baslik": "Bangladeş'te Hasina destekçileri ile güvenlik güçleri çatıştı: altı ölü",
+     "ozet": "Reuters'a göre eski Başbakan Hasina'nın destekçileri ile güvenlik güçleri arasındaki çatışmalarda altı kişi öldü; Al Jazeera ise yedi ölüden söz ediyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Kiev'de askeri komutanı öldüren bomba saldırısında şüpheli suçlandı",
+     "ozet": "AP'ye göre Ukrayna, Kiev'de bir askeri komutanın ölümüne yol açan araba bombası saldırısıyla ilgili bir şüpheliye suçlama yöneltti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+      }
+     ]
+    },
+    {
+     "baslik": "Suriye ve Nepal, BM barış gücü askerlerini öldüren İsrail ateşi için bağımsız soruşturma istiyor",
+     "ozet": "Reuters'a göre Suriye ve Nepal, dört barış gücü askerinin ölümüne yol açan İsrail ateşinin bağımsız bir BM soruşturmasıyla incelenmesini istedi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışına hazırlanıyor",
+     "ozet": "Reuters'ın yetkililere dayandırdığı habere göre Trump yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah gönderilmesi için harekete geçti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump, Güney Kore'deki ABD askerlerini çekmekle tehdit etti",
+     "ozet": "Euronews Türkçe'ye göre Trump'ın ticaret ve savunma harcamaları nedeniyle askerleri çekme tehdidinin ardından Seul, güvenlik iş birliğinin süreceği mesajını verdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/19/trump-ticaret-ve-savunma-harcamalari-nedeniyle-guney-koredeki-abd-askerlerini-cekmekle-teh"
+      }
+     ]
+    },
+    {
+     "baslik": "Lampedusa açıklarında göçmen faciası: ölü sayısı 19'a yükseldi",
+     "ozet": "Göçmenleri taşıyan botun kayalıklara çarpması sonucu ölenlerin sayısı 19'a çıktı; AP'ye göre ölenler arasında 9 çocuk var. Üç kişiyi arama çalışmaları sürüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/19/lampedusa-aciklarinda-gocmen-faciasi-olenlerin-sayisi-19a-yukseldi"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Husiler ve Arap Koalisyonu: Ras İsa Limanı'nda gerilim",
+     "ozet": "Arap Koalisyonu, Hudeyde'deki Ras İsa Limanı'nda Husilere ait \"hayati kaynakları\" hedef aldığını açıkladı. Reuters'a göre Husiler Suudi limanlarını tehdit etti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-hudeydedeki-ras-isa-limaninda-husilere-ait-hayati-kaynaklari-hedef-aldik/4164789"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Şili, Anglo American'ın Los Bronces bakır madenini durdurdu",
+     "ozet": "Reuters'a göre Şili, çevresel hasar gerekçesiyle Anglo American'ın Los Bronces bakır madeninin faaliyetinin askıya alınmasını emretti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Irak, ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
+     "ozet": "Bloomberg HT'ye göre Irak, ABD'li şirketleri geniş ham petrol sahalarına çekmek için kârlı sözleşmeler teklif ediyor; yetkililer hamlenin gelirleri artırmasını ve Hürmüz Boğazı'nı baypas etmeye katkı yapmasını bekliyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/irak-abdli-petrol-sirketlerine-yeni-sozlesmeler-sunuyor-3798321"
+      }
+     ]
+    },
+    {
+     "baslik": "Güçlenen dolar gelişen piyasalardan sermaye çıkışına yol açtı",
+     "ozet": "Hürriyet'e göre Fed'in şahin faiz politikası ve güvenli liman talebiyle güçlenen dolar altın, gümüş ve kripto paralar üzerinde baskı kurdu; gelişmekte olan ülke borsalarından 165 milyar dolarlık sermaye çıkışı yaşandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/yazarlar/zeynel-balci/degerli-dolar-piyasalari-geriyor-43420367"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump'ın Fed üyesini görevden alma çabası sürüyor",
+     "ozet": "Dünya Gazetesi'ne göre Trump, bir Fed üyesinin görevden alınması konusunda ısrarını sürdürüyor ve bu konuda hazırlanacak rapor bekleniyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya/trump-fed-uyesinin-pesini-birakmiyor-gorevden-alma-icin-rapor-bekleniyor-haberi-851578"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Anthropic, Claude'un LLM ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+     "ozet": "AA'ya göre Anthropic kurucu ortaklarından Sam McCandlish, Claude'un büyük dil modellerinin ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını açıkladı. TechCrunch, şirketin \"bu yaklaşımın popüler olmayacağını\" öngördüğünü, adımın güvenlik mi rekabet mi kaynaklı olduğu tartışmasını aktarıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855"
+      },
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI araştırmacıları yapay zeka ajanlarının kararlarını anlamakta zorlanıyor",
+     "ozet": "Şirket içi bir araştırmaya göre OpenAI araştırmacıları, kendi çalışmalarında kullandıkları yapay zeka ajanlarının aldığı kararları anlamakta zorlanıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-arastirmacilari-yapay-zeka-ajanlarinin-aldigi-kararlari-anlamakta-zorlaniyor/4164723"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322"
+      }
+     ]
+    },
+    {
+     "baslik": "Kahramanmaraş depreminin yüzey kırığı termal kameralı dronlarla izlendi",
+     "ozet": "Drones dergisinde yayımlanan hakemli çalışma, 6 Şubat 2023 depreminin Doğu Anadolu Fay Zonu boyunca oluşturduğu yaklaşık 300 km'lik yüzey kırığını termal kameralı dronlarla inceledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/termal-kamerali-dronlar-kahramanmaras-depreminin-surulmus-tarlalardaki-yuzey-kirigini-izledi-24442"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'de hava trafik kontrolünde yapay zekâ aracına tepki",
+     "ozet": "TechCrunch'a göre bir FAA hava trafik kontrolörü, SMART adlı yapay zekâ aracının aceleyle devreye alınmasının meslektaşlarını \"kafası karışık ve hayal kırıklığına uğramış\" bıraktığını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": []
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Süper Lig: Galatasaray evinde Alanyaspor'la 1-1 berabere kaldı",
+     "ozet": "Galatasaray, 16. haftada Corendon Alanyaspor'u konuk etti ve son dakikalarda yediği golle 1-1'lik beraberliği kurtaramadı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728"
+      }
+     ]
+    },
+    {
+     "baslik": "Premier Lig: Liverpool Tottenham'ı, Manchester City Hull'u yendi",
+     "ozet": "Gakpo'nun attığı iki golle Liverpool Tottenham'ı geçti; Haaland'ın iki golüyle Manchester City Hull'u yenerek Arsenal'e baskısını sürdürdü.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/liverpool-tottenham-mac-sonucu-iste-liverpool-tottenham-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3936345"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "\"Dune: Part Three\"nin Çin'deki galası iptal edildi",
+     "ozet": "Reuters ve BBC'ye göre Çin, filmin galasını ve erken gösterimlerini Dalai Lama bağlantısı iddiaları nedeniyle iptal etti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5"
+      },
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Samsun Devlet Opera ve Balesi \"Fındıkkıran\" balesini sahneledi",
+     "ozet": "Samsun Devlet Opera ve Balesi sanatçıları \"Fındıkkıran\" balesini seyirciyle buluşturdu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/samsun-devlet-opera-ve-balesi-findikkiran-balesini-sahneledi/4164825"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43203479",
+   "baslik_en": "Kidney-Protective Agents in Patients With Chronic Kidney Disease.",
+   "baslik_tr": "Kronik böbrek hastalığı olan hastalarda böbreği koruyucu ilaçlar",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Ku E",
+    "Wang Y",
+    "McCulloch CE",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "This retrospective cohort study used claims and health-record data on 4.65 million US adults with stage 3-5 chronic kidney disease. New use of renin-angiotensin system inhibitors fell between 2020 and 2025, while new use of SGLT2 inhibitors and GLP-1 receptor agonists rose steeply. The authors note that guidelines recommend combining the older and newer drug classes, so the decline in RAS inhibitor use may be concerning; the study is observational and describes prescribing trends rather than outcomes.",
+   "ozet_tr": "Bu geriye dönük kohort çalışması, ABD'de evre 3-5 kronik böbrek hastalığı olan 4,65 milyon yetişkinin sağlık kayıtlarını inceledi. 2020-2025 arasında renin-anjiyotensin sistemi inhibitörlerinin yeni kullanımı azalırken SGLT2 inhibitörleri ve GLP-1 reseptör agonistlerinin yeni kullanımı hızla arttı. Yazarlar, kılavuzlar eski ve yeni ilaç sınıflarının birlikte kullanımını önerdiği için RAS inhibitörlerindeki düşüşü endişe verici bulabilir; çalışma gözleme dayalıdır ve sonuçları değil reçeteleme eğilimlerini anlatır.",
+   "neden_onemli": "Böbrek hastalığında ilaç tercihlerinin son yıllarda nasıl değiştiğini gösteriyor; tedavi kararları için hekim görüşü gerekir.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203479/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.48395"
+  },
+  {
+   "pmid": "43204620",
+   "baslik_en": "Community burden of diphtheria during the 2023-24 epidemic in Kano State, Nigeria: A population-based household survey.",
+   "baslik_tr": "Nijerya'nın Kano Eyaleti'nde 2023-24 difteri salgınının toplumdaki yükü: nüfus temelli hane halkı araştırması",
+   "dergi": "PLoS medicine",
+   "yazarlar": [
+    "Hudu S",
+    "Uthman K",
+    "Katuala Y",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "Researchers surveyed 7,998 people in 1,068 households in four local government areas of Kano State, Nigeria, to estimate the true burden of the 2023-24 diphtheria epidemic. The community attack rate was 1.1%, about 3.1 times higher than what was notified at the supported health facilities, and the case fatality ratio was 8.7%. Most all-cause deaths occurred at home, and delays of four days or more in seeking care were linked to higher mortality; 43.5% of eligible children had never been vaccinated. Diphtheria, cause of death and vaccination status were reported by respondents without laboratory confirmation.",
+   "ozet_tr": "Araştırmacılar, 2023-24 difteri salgınının gerçek yükünü ölçmek için Nijerya'nın Kano Eyaleti'nde dört yerel yönetim bölgesinde 1.068 haneden 7.998 kişiyle görüştü. Toplumdaki saldırı oranı %1,1 çıktı; bu oran destekli sağlık tesislerine bildirilen vakaların yaklaşık 3,1 katıydı ve vaka ölüm oranı %8,7'ydi. Ölümlerin çoğu evde gerçekleşti, bakım aramada dört gün veya daha uzun gecikme daha yüksek ölümle ilişkiliydi ve uygun çocukların %43,5'i hiç aşılanmamıştı. Difteri, ölüm nedeni ve aşı durumu laboratuvarla doğrulanmadan, katılımcı beyanına dayanıyor.",
+   "neden_onemli": "Aşı kapsamının düşük olduğu yerlerde difteri gibi önlenebilir hastalıkların resmi rakamlardan çok daha yaygın olabileceğini gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43204620/",
+   "doi": "https://doi.org/10.1371/journal.pmed.1005098"
+  },
+  {
+   "pmid": "43210542",
+   "baslik_en": "Emergency Department Boarding and Inpatient Outcomes Across Boarding Time Intervals.",
+   "baslik_tr": "Acil serviste yatış bekleme süresi ve yatan hasta sonuçları",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Fessehaie N",
+    "Olson RM",
+    "Malagar Nandakumar T",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "ozet_en": "This retrospective cohort study followed 19,257 adults admitted to internal medicine through the emergency department of a large Boston hospital between 2018 and 2024. Waiting in the emergency department for 24 hours or longer before getting an inpatient bed was associated with higher in-hospital mortality (adjusted odds ratio 1.58), longer hospital stays and more 30-day readmissions, while waits of 4 to 24 hours were not clearly linked to higher mortality. The study comes from a single center and shows association, not causation.",
+   "ozet_tr": "Bu geriye dönük kohort çalışması, 2018-2024 arasında Boston'daki büyük bir hastanede acil servis yoluyla dahiliye servisine yatırılan 19.257 yetişkini izledi. Yatak beklerken acilde 24 saat veya daha uzun kalmak, hastane içi ölümde artışla (düzeltilmiş olasılık oranı 1,58), daha uzun yatışla ve 30 günlük yeniden yatışlarla ilişkiliydi; 4-24 saatlik beklemeler için belirgin bir ölüm artışı görülmedi. Çalışma tek merkezlidir ve nedensellik değil ilişki gösterir.",
+   "neden_onemli": "Acillerde uzun bekleme sürelerinin hasta sonuçlarıyla bağlantılı olabileceğini gösteriyor; sağlık sistemlerinin yatak planlamasına dikkat çekiyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210542/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49823"
+  }
+ ]
+}
