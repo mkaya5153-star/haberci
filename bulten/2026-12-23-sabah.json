@@ -1,11 +1,11 @@
 {
  "tarih": "2026-12-23",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 60/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "Bugünün gündeminde 2027 asgari ücretinin net 36 bin 521 lira olarak açıklanması, Trump–Eisenkot görüşmesi ve İran'a uygulanan deniz ablukası çevresindeki gerilim öne çıkıyor. Ukrayna'da Noel ateşkesi öncesi saldırılar sürerken SpaceX, Starship'in iki aşamasını da geri yakaladı. Kültür ve spor tarafında Clint Eastwood'un ölümü ve Maradona davasının kararı gündemde.",
  "one_cikanlar": [
   {
-   "baslik": "Yeni asgari ücret belli oldu",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Testpit Komisyonu'nun 3'üncü toplantısının ardından milyonlarca çalışanın beklediği kararı duyurdu. Buna göre, yeni yılda geçerli olacak…",
+   "baslik": "2027 asgari ücreti net 36 bin 521 lira olarak belirlendi",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından yeni yılın asgari ücretini açıkladı. Net tutar 36 bin 521 lira 10 kuruş oldu. Bloomberg HT'nin hesabına göre işverene aylık maliyet, imalat sektöründe 51 bin 22 lira 13 kuruş.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -23,113 +23,101 @@
     {
      "ad": "Independent Türkçe",
      "link": "https://www.indyturk.com/node/786776/ekonomi%CC%87/yeni-asgari-%C3%BCcret-belirlendi-36-bin-521-lira"
-    },
-    {
-     "ad": "Bloomberg HT",
-     "link": "https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Milyonlarca çalışanın gelirini ve işverenlerin maliyetini doğrudan etkileyen karar."
   },
   {
-   "baslik": "Ukrayna ilk başarılı FP-7 balistik füze saldırısını gerçekleştirdi",
-   "ozet": "",
+   "baslik": "Trump, İsrail'in yeni Başbakanı Eisenkot ile Miami'de görüştü",
+   "ozet": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile Miami'deki malikanesinde ilk kez bir araya geldi. AP ve France 24'ün aktardığına göre Trump, İran'a yönelik yeni bir askeri harekât için 'acil bir plan' bulunmadığını söyledi. Petrol fiyatları bu açıklamanın ardından Reuters'a göre hafif geriledi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5"
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot"
+    }
+   ],
+   "neden_onemli": "İran ve Gazze gündemi, bölgesel gerilimin ve enerji fiyatlarının yönünü belirliyor."
+  },
+  {
+   "baslik": "ABD, İran'a uygulanan deniz ablukasını ihlal eden ticari gemiyi etkisiz hale getirdi",
+   "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), İran'a yönelik deniz ablukasını delmeye çalışan Panama bayraklı bir ticari kargo gemisini Umman Körfezi'nde etkisiz hale getirdiğini duyurdu. Ayrı bir açıklamada İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye giren iki petrol tankerinin deniz mayınlarına çarparak alev aldığını bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/centcom-iran-a-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi-3937093"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/korfezde-gerilim-tirmandi-abd-ticari-gemiyi-vurdu-p392846"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940"
+    }
+   ],
+   "neden_onemli": "Körfez'deki deniz trafiği ve küresel enerji arzı açısından risk taşıyor."
+  },
+  {
+   "baslik": "Rusya ve Ukrayna, Noel ateşkesi öncesi köprülere saldırıları artırdı",
+   "ozet": "BBC'ye göre iki taraf, ilk Noel ateşkesi öncesinde köprü saldırılarını yoğunlaştırdı. Al Jazeera ve DW'nin aktardığına göre Rusya, ateşkes öncesinde Kiev ve Zaporijya'yı vurdu. Ukrayna ise ilk kez kendi ürettiği balistik füzeyle başarılı bir saldırı yaptığını öne sürdü.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
     },
     {
      "ad": "Associated Press",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5"
-    },
-    {
-     "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "DW English",
-     "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Ateşkesin kalıcı barışa dönüşüp dönüşmeyeceği tartışılıyor."
   },
   {
-   "baslik": "Trump, kütüphane vakfının Beyaz Saray'ı genişletme projesi için Kızıl Haç genel merkezini satın aldığını söyledi",
-   "ozet": "",
+   "baslik": "SpaceX, Starship'in hem roketini hem uzay aracını fırlatma noktasına geri yakaladı",
+   "ozet": "SpaceX, Starship'in 16. uçuşunda ilk kez hem itici roketi hem de uzay aracını yakalama kulesiyle geri aldı. Scientific American'a göre asıl sınav, bu araçların yeniden uçurulması olacak.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5"
     },
     {
      "ad": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
-    },
-    {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/trump-beyaz-saray-iletisim-direktorlugune-jarrod-ageni-atadi/4167812"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Diego Maradona'nın doktorları ve bakıcıları, futbol ikonunun ölümü nedeniyle 3 ila 10 yıl hapis cezasına çarptırıldı",
-   "ozet": "",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "Associated Press",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5"
-    },
-    {
-     "ad": "DW English",
-     "link": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf"
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
     },
     {
      "ad": "France 24",
-     "link": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+     "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
     },
     {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753"
+     "ad": "Scientific American",
+     "link": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
     }
    ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Asgari ücrette 3. toplantı başladı",
-   "ozet": "Asgari Ücret Tespit Komisyonu'nun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki üçüncü toplantısı başladı. Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılan toplantıda 28…",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html"
-    },
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/ekonomi/son-dakika-2027-yili-asgari-ucreti-aciklandi-3936992"
-    },
-    {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU21qeW55QXR4UFNRRlVDS0Rsc194WXRhc216eVFudXVEZzVUY3ZrcWtGV1hGaU5rUzhTVF92dEY4R3RCYkg3YklmV19EM0FQVElobG01Y2dWdno1WnA1LV9IR3lrOG5pR01fSnRkUU13NkRIT2tmQXJBUlRid1VwRDlsVGZUOHZWdmVwVU1yOHZkbmhUd284?oc=5"
-    }
-   ],
-   "neden_onemli": ""
+   "neden_onemli": "Tam yeniden kullanılabilir roket hedefi uzay erişim maliyetini düşürmeyi amaçlıyor."
   }
  ],
  "bolumler": [
@@ -138,246 +126,68 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Sendikalar ve muhalefetten asgari ücrete tepki",
-     "ozet": "Asgari Ücret Tespit Komisyonu, yeni yılda geçerli olacak asgari ücreti belirlemek üzere 3'üncü toplantısını Çalışma ve Sosyal Güvenlik Bakanlığı'nın ev sahipliğinde yaptı. Toplantıya, Çalışma Genel…",
+     "baslik": "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
+     "ozet": "BBC Türkçe'ye göre Yeni Parti Genel Başkanı Özgür Özel, Veli Ağbaba, Umut Akdoğan ve bağımsız milletvekili Mustafa Sarıgül'ün dokunulmazlıklarının kaldırılmasına ilişkin fezlekeler Meclis'e ulaştı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/786778/ekonomi%CC%87/sendikalar-ve-muhalefetten-asgari-%C3%BCcrete-tepki"
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/son-dakika-4-dokunulmazlik-dosyasi-tbmm-de-aralarinda-ozgur-ozel-ve-mustafa-sarigul-de-var-p392772"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/12/22/sarigul-sorusturmasi-ozgur-ozel-ve-3-kisinin-fezlekeleri-mecliste/"
+      }
+     ]
+    },
+    {
+     "baslik": "CHP ile Yeni Parti arasında imza çuvalları tartışması",
+     "ozet": "BBC Türkçe'nin haberine göre Yeni Parti, İmamoğlu'nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları almaya karar verdi. İki parti arasında bu konuda temaslar sürüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cwn77ye1mk7lo?at_medium=RSS&at_campaign=rss"
       },
       {
        "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/siyaset/kucuk-ortak-destici-den-asgari-ucrete-tepki-hakkaniyetli-olmamis-ve-vicdanlarda-kabul-gormemistir-2567311"
+       "link": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/izleme-komisyonu-chp-ve-yeni-parti-2567314"
       }
      ]
     },
     {
-     "baslik": "Fenerbahçe'de sakatlık: Hastaneye kaldırıldı! Oosterwolde geri döndü",
-     "ozet": "Ziraat Türkiye Kupası 5. tur maçında Erzincanspor'u evinde ağırlayan Fenerbahçe'de Kojo Peprah Oppong oyuna devam edemedi. Ganalı futbolcunun yerine uzun süreli sakatlığını atlatan Jayden Oosterwolde…",
+     "baslik": "İmamoğlu'nun 'casusluk' davasında dördüncü duruşma görülüyor",
+     "ozet": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun 'siyasal casusluk' suçlamasıyla yargılandığı davanın dördüncü duruşması bugün yapılıyor. DW Türkçe'ye göre MİT'in mahkemeye verdiği yanıtlarda Hüseyin Gün suçlanıyor; İmamoğlu, Necati Özkan ve Merdan Yanardağ için ise bir ifade yer almıyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-sakatlik-hastaneye-kaldirildi-oosterwolde-geri-dondu-43423449"
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1RvdnJiRmR2RXhmQXp5aDlCMW5GQ2I3STJUTFBmUFRRdGpJQl9mMUNzdUkwVy1jUkVTWGNoLXFqSEpHWDdKYlFEX1hlQmpfZDgwVDJZa24tZ3Q2WjNUVDZDTGNTajZVaVJGWS1pdnV5REpNZGpCeWJPZE5DUVZ6UjZ1LXVrc2JJNDBoWWh0STYxVEtTRjFISnZzUVN2X3lEbUxSaS1zSUlteFhKd3YweENR?oc=5"
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/i̇mamoğlu-davasında-casusluk-bilmecesi-mi̇t-ne-dedi/a-80275617?maca=tur-rss-tur-all-1495-rdf"
       }
      ]
     },
     {
-     "baslik": "Emre Belözoğlu'ndan şampiyonluk sinyali: '11 puanlık farkın kapanacağına inanıyorum!'",
-     "ozet": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, Ziraat Türkiye Kupası'nda Erzicanspor'u eledikleri maçın ardından değerlendirmelerde bulundu.",
-     "etiket": "teyitli",
+     "baslik": "Bazı ilaçların fiyatı 5 ülkenin ortalamasına göre belirlenecek",
+     "ozet": "Sağlık Bakanlığının düzenlemesiyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanan ülkeler arasında en düşük fabrika çıkış fiyatına sahip 5 ülkenin verisinin aritmetik ortalaması esas alınacak.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/emre-belozoglundan-sampiyonluk-sinyali-11-puanlik-farkin-kapanacagina-inaniyorum-43423547"
-      },
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/spor/emre-belozoglu-ndan-asensio-aciklamasi-3937083"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868"
       }
      ]
     },
     {
-     "baslik": "Gaziantep'te fizyoterapi merkezinde yangın faciası! 1'i çocuk 3 kişi hayatını kaybetti",
-     "ozet": "Gaziantep'te bir fizyoterapi merkezinde çıkan yangında dumandan etkilenen 1 yaşındaki, Miran Asaf Baran, 23 yaşındaki Güzide Nur Kurt ve 30 yaşındaki Zeynep Çakma hayatını kaybetti.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/gaziantepte-fizyoterapi-merkezinde-yangin-faciasi-1i-cocuk-3-kisi-hayatini-kaybetti-43423080"
-      },
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/yasam/gaziantepteki-yangin-faciasinda-3-kisinin-hayatini-kaybetmisti-isletme-ile-ilgili-sok-iddialar-7727345"
-      }
-     ]
-    },
-    {
-     "baslik": "AK Parti Sözcüsü Çelik'ten Sudan'a taziye mesajı",
-     "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Sudan'ın Kassala eyaletinde meydana gelen maden kazası sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-sudana-taziye-mesaji-43423550"
-      },
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/gundem/2026/12/22/ak-parti-sozcusu-celikten-ozgur-ozele-sert-tepki"
-      }
-     ]
-    },
-    {
-     "baslik": "Erdoğan'dan vatandaşlarla kafe sohbeti",
-     "ozet": "Cumhurbaşkanı Erdoğan, bir kafede vatandaşlarla sohbet edip hatıra fotoğrafı çektirdi, çocuklara harçlık verdi",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-vatandaslarla-kafe-sohbeti-3937074"
-      },
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/gundem/2026/12/22/baskan-erdogandan-surpriz-kafe-ziyareti-vatandaslardan-sevgi-seli"
-      }
-     ]
-    },
-    {
-     "baslik": "Van'a acil yardım ödeneği",
-     "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'daki depremin ardından vatandaşların acil ihtiyaçlarının karşılanması için 10 milyon TL ödenek aktarıldığını, Muradiye ve Erciş ilçelerinde eğitime ara verildiğini…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/son-dakika-van-a-acil-yardim-odenegi-3937034"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95TkdTc000ODc2aEVISUNocS1Td0J0bHgwZWtvZW40eTczanloOFlhbTlNQTlCSTYwaGVCOGxJZDFLYXZuQzZCNWpFSnZwWUZnTFBKVzYwVmRTWnAzdEZYMTRtM3VpVE8yU2d3Zkl3ekpsaTZucGctR3dNYXRuUQ?oc=5"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "dunya",
-   "ad": "Dünya",
-   "haberler": [
-    {
-     "baslik": "Beyaz Saray Yapay Zeka Görev Gücü, ABD'nin zaten Amerikalıları koruyacak yasalara sahip olduğunu söylüyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5"
-      },
-      {
-       "ad": "NPR",
-       "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-      },
-      {
-       "ad": "DW English",
-       "link": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ceosu-huang-abdnin-yapay-zekada-dunyada-yuzde-90-paya-ulasmasini-istiyor/4167482"
-      }
-     ]
-    },
-    {
-     "baslik": "Sana'daki saldırıda 17 kişi öldü, Husiler ve Suudi destekli Yemen hükümeti ticaretle suçlandı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Trump ve İsrailli Eisenkot ilk yüz yüze görüşmelerinde İran, Gazze ve Suriye'yi görüşecek",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "CDC kızamığa karşı bir müdahale planı yayınladı ancak ayrıntılar konusunda yetersiz",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0ZKUGtWTTJ2YWxXOUhhLWpBRTJDOEx2RzNWeVZaZWwzTWs1dUlRcDNEdUF4UzJlMmx3MDFQQlFxaUdyVHJ0MVlJUUpqTXBEYnI0dzJIRzg3dXY0OThXQ0QtTnhNUGxOQWFWS3hld3IxYmhDRVBKMU9WWVE4aG4yb1BMOUJicldoS3dhMGpHMkJsUQ?oc=5"
-      },
-      {
-       "ad": "NPR",
-       "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
-      },
-      {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "ABD ordusu Küba yakınlarında Karayip Denizi'nde tatbikat yapıyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5"
-      },
-      {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/international/article/2026/12/22/us-holds-military-drills-near-cuba_6810763_4.html"
-      }
-     ]
-    },
-    {
-     "baslik": "SpaceX, Elon Musk'un tam roket yeniden kullanılabilirliği çabasında Starship'i ilk çifte yakalamayı başardı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
-      }
-     ]
-    },
-    {
-     "baslik": "İran, Irak'ta 3 İranlı ve bir Iraklının ölümüne yol açan nadir drone saldırısından ABD'yi sorumlu tutuyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ekonomi",
-   "ad": "Ekonomi & Piyasalar",
-   "haberler": [
-    {
-     "baslik": "Ticaret Bakanı Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecektir",
-     "ozet": "Ticaret Bakanı Ömer Bolat, vatandaşların gelirlerindeki artışı fırsata çevirmeye kalkışan, fahiş fiyat artışlarına yeltenenlere fırsat verilmeyeceğini belirterek, \"Bu doğrultuda gerekli tüm…",
+     "baslik": "Ticaret Bakanı Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı",
+     "ozet": "Ticaret Bakanı Ömer Bolat, gelir artışını fırsata çevirmeye kalkışanlara ve fahiş fiyat artışına yeltenenlere fırsat verilmeyeceğini söyledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -389,64 +199,184 @@
        "link": "https://www.dunya.com/ekonomi/bakan-bolattan-asgari-ucret-sonrasi-uyari-fahis-fiyat-artislarina-izin-verilmeyecek-haberi-851898"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Beyrut limanı patlaması iddianamesi: eski Başbakan Diab ve 50'den fazla kişi sanık",
+     "ozet": "Reuters ve Al Jazeera'ya göre iddianame, eski Başbakan Hassan Diab'ın da aralarında bulunduğu 50'den fazla yetkiliyi cinayetle suçluyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJNRzdIOWpJTUNBZHg4ZlVVazNEaTI0MU5POFNIUjN1S3ZnNzZ5Wl9nbHdMOVM0N1FMSUdDMEFwbGNDckRXYnJHRkUzdlZfMmZRVTZSbWdSMVNXUTJWQXRZcUY3UFg5XzR1N1RjZDA0MFN5UDViV0VBVEpIbWdzMFR3Z3NRS2RXNUI1ajFxR0pVdmxJdUZsMU1nbEctbDNRSy1Lbm9CV2ZBNnlfMDFB?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+      }
+     ]
     },
     {
-     "baslik": "Borsa günü düşüşle tamamladı",
-     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
+     "baslik": "Lübnan'da Hizbullah destekçileri ile güvenlik güçleri Hükümet Sarayı çevresinde karşı karşıya geldi",
+     "ozet": "Hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyi'ne sevk etme kararına karşı başlayan gösterilerin 22. gününde Beyrut'taki Hükümet Sarayı çevresinde yeniden olaylar çıktı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870"
+      }
+     ]
+    },
+    {
+     "baslik": "IMF, 1,6 milyar dolarlık dilimin ardından Ukrayna borcu konusunda uyardı",
+     "ozet": "Reuters ve DW'ye göre IMF, Ukrayna'ya 1,6 milyar dolar kaynak aktarırken savaş sürdükçe ülkenin borcunun sürdürülebilir olmadığı uyarısında bulundu.",
      "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Nijerya, Nijer'den sınır dışı edilen Arapların akını sonrası sınır kapılarını kapattı",
+     "ozet": "BBC'ye göre Nijerya, yaklaşık 13 bin Arap göçmenin olası yeniden yerleştirilmesi için Çad ile görüşüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD, Karayipler'de Küba yakınlarında askeri tatbikat yürütüyor",
+     "ozet": "AP'ye göre ABD ordusu Karayip Denizi'nde Küba yakınlarında tatbikat gerçekleştiriyor. Anadolu Ajansı ayrıca ABD'nin Küba'ya yönelik olası operasyon planlarını hızlandırdığının iddia edildiğini aktardı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/22/us-holds-military-drills-near-cuba_6810763_4.html"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi/4167816"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD İç Güvenlik Bakanlığı Somalili mültecilere ayrılmaları için iki ay verdi",
+     "ozet": "Reuters'ın haberine göre ABD İç Güvenlik Bakanlığı, Somalili mültecilere ülkeden ayrılmaları için iki ay süre tanıdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+      }
+     ]
+    },
+    {
+     "baslik": "Sırbistan'daki patlayıcı fabrikası faciası: neden araştırılıyor",
+     "ozet": "BBC Türkçe'ye göre en az 16 kişinin öldüğü patlamanın nedeni araştırılırken Batı'da bazı çevreler olayın arkasında Rusya olabileceğini düşünüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cwj0041gm7g3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "S&P, Nvidia'nın kredi notunu AA'dan AA-'ye düşürdü",
+     "ozet": "S&P Global Ratings, çip üreticisi Nvidia'nın uzun vadeli kredi notunu bir kademe indirdi. Reuters, kararın yönetişim endişeleri ve ihracat denetimi baskısı arasında geldiğini yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/s-p-nvidia-nin-kredi-notunu-dusurdu-3798539"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Borsa İstanbul günü yüzde 1,52 düşüşle kapattı",
+     "ozet": "BIST 100 endeksi günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
        "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-gunu-yukselisle-tamamladi-haberi-851893"
       }
      ]
     },
     {
-     "baslik": "Bitmine, Ethereum'un geleceği için kuantum sonrası ittifakın kurulduğunu duyurdu",
-     "ozet": "Blokzincir teknolojisi altyapı şirketi Bitmine Immersion Technologies, Ethereum ağının kuantum sonrası güvenlik altyapısına geçişini desteklemek amacıyla 8 kuruluşla birlikte kurumsal bir ittifak…",
-     "etiket": "teyitli",
+     "baslik": "ABD'de tüketici güveni beklentilerin altında kaldı",
+     "ozet": "Conference Board Tüketici Güven Endeksi Aralık'ta 10,2 puan düşerek 92,2'ye geriledi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526"
-      },
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/ethereum-icin-kuantum-sonrasi-guvenlik-ittifaki-kuruldu-3798526"
+       "link": "https://www.bloomberght.com/abd-de-tuketici-guveni-beklentilerin-altinda-kaldi-3798525"
       }
      ]
     },
     {
-     "baslik": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
-     "ozet": "Küresel ham çelik üretimi kasımda geçen yılın aynı ayına göre yüzde 2,4 azalarak 137,6 milyon ton oldu.",
-     "etiket": "teyitli",
+     "baslik": "Petrol fiyatları, Trump'ın İran'a saldırı planı olmadığını söylemesiyle hafif düştü",
+     "ozet": "Reuters'a göre Trump'ın 'yakın bir saldırı planı yok' açıklaması petrol fiyatlarında hafif gerileme yarattı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/kuresel-ham-celik-uretiminde-dusus-3798500"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
       }
      ]
     },
     {
-     "baslik": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
-     "ozet": "Sanayi ve Teknoloji Bakanı Kacır, Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatamayacağını belirterek, \"Made in Türkiye'yi kapsamayan Made in Europe…",
-     "etiket": "teyitli",
+     "baslik": "ECB'den evde acil nakit bulundurma uyarısı",
+     "ozet": "DW Türkçe'ye göre Avrupa Merkez Bankası, bankalara yönelik siber saldırıların artması nedeniyle internet bankacılığı ve kartlı ödemelerin aksayabileceği uyarısında bulunarak evde acil durumlar için nakit para bulundurulmasını önerdi.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/ekonomi/bakan-kacir-made-in-turkiyesiz-made-in-europe-eksik-kalir-haberi-851865"
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/avrupa-merkez-bankası-evde-nakit-para-bulundurun/a-80280305?maca=tur-rss-tur-all-1495-rdf"
       }
      ]
     }
@@ -457,73 +387,62 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "Canlı aksiyon Legend of Zelda'nın ilk fragmanı yayınlandı",
-     "ozet": "\"Bildiğimiz dünya değişiyor. Derinlerden büyük bir kötülük yükseliyor. Yakında bildiğimiz her şey kaybolacak.\"",
+     "baslik": "Financial Times: Anthropic 2027'de kendi kendini geliştiren yapay zekâ bekliyor",
+     "ozet": "Financial Times'a göre Anthropic, yapay zekânın 2027 ortalarına kadar sınırlı insan müdahalesiyle kendini geliştirebilecek düzeye ulaşmasını bekliyor. FT ayrıca, bağımsız değerlendirici METR'e dayanarak şirketin iç denetimlerinin 'başıboş' yapay zekâ ajanlarını saptamakta yetersiz kalabileceğini yazdı.",
      "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Ars Technica",
-       "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
-      },
-      {
-       "ad": "The Verge",
-       "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-      },
-      {
-       "ad": "BBC Culture & Arts",
-       "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Culture",
-       "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released"
-      }
-     ]
-    },
-    {
-     "baslik": "FTC, ebeveynleri çocuk güvenliği konusunda yanılttığı iddiasıyla Roblox'a dava açtı",
-     "ozet": "FTC, aldatıcı ticaret uygulamalarına giriştiği, ebeveynleri güvenliği konusunda aldattığı iddiasıyla Pazartesi günü Roblox ve CEO'su David Baszucki'ye karşı Pennsylvania ve Utah'a dava açtı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "The Verge",
-       "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-      },
-      {
-       "ad": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-      }
-     ]
-    },
-    {
-     "baslik": "Nobel ödüllü bilim insanı Hinton'dan yapay zekaya vergi uyarısı",
-     "ozet": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın, kitlesel işsizliğe yol açabileceğine ve bu nedenle hükümetin vergi tabanını kaybedebileceğine işaret ederek, \"Hükümet, yapay zekayı…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
-      }
-     ]
-    },
-    {
-     "baslik": "Financial Times: Anthropic, 2027'de kendi kendini geliştiren bir yapay zekanın ortaya çıkmasını bekliyor",
-     "ozet": "ABD'li yapay zeka şirketi Anthropic'in 2027 ortalarına kadar kısıtlı insan müdahalesiyle yapay zekanın kendi kendini geliştirebileceği bir seviyeye geleceğini beklediği öne sürüldü.",
-     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Bilim-Teknoloji",
        "link": "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/ft-anthropic-2027-de-kendi-kendini-gelistiren-yapay-zeka-bekliyor-3798549"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün'den KIZILELMA paylaşımı",
-     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, 2 KIZILELMA insansız savaş uçağının daha teslim edilmesiyle envanterdeki KIZILELMA sayısının 5'e ulaştığını bildirdi.",
+     "baslik": "Yapay zekâ 'Binyıl Ödülü Problemleri'nden üçüncüsünü çözdüğünü öne sürdü",
+     "ozet": "New Scientist'e göre OpenAI ekibi, yaklaşık 900 sayfalık bir ispatla Birch ve Swinnerton-Dyer varsayımını doğruladığını açıkladı. The Verge'e göre matematikçiler OpenAI'dan kanıtlarını göstermesini istiyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "New Scientist",
+       "link": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      },
+      {
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      }
+     ]
+    },
+    {
+     "baslik": "NASA, uzay istasyonundaki termal sorun için acil uzay yürüyüşleri planladı",
+     "ozet": "Ars Technica'ya göre NASA, uzay istasyonundaki soğutma sistemiyle ilgili termal sorun nedeniyle acil uzay yürüyüşleri takvime aldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Ars Technica",
+       "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+      },
+      {
+       "ad": "NASA",
+       "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+      }
+     ]
+    },
+    {
+     "baslik": "Geoffrey Hinton: Yapay zekâ nedeniyle devletler vergi tabanını kaybedebilir",
+     "ozet": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekânın kitlesel işsizliğe yol açabileceğini ve bu nedenle hükümetlerin vergi tabanını kaybedebileceğini söyledi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
       }
      ]
     }
@@ -534,8 +453,8 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Çin'deki Mers virüsü vakalarının kaynağı açıklanamıyor",
-     "ozet": "Enfekte olan kişiler arasında herhangi bir bağlantı tespit edilemedi ve önde gelen bilim insanları, salgının dikkatli bir şekilde yönetilmesi gerektiğini söylüyor.",
+     "baslik": "Çin'deki MERS vakalarının kaynağı hâlâ belirsiz",
+     "ozet": "BBC'ye göre enfekte kişiler arasında bir bağlantı saptanamadı; bilim insanları salgının dikkatle yönetilmesi gerektiğini belirtiyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
@@ -545,24 +464,24 @@
      ]
     },
     {
-     "baslik": "Noel eczane rotalarında 'önemli sayıda boşluk'",
-     "ozet": "Kuzey İrlanda'da çok sayıda eczane Noel döneminde hâlâ sigortasız durumda.",
+     "baslik": "CDC kızamıkta eliminasyonu yeniden kazanmak için plan açıkladı",
+     "ozet": "STAT News'e göre plan yıllar sürecek. Halk sağlığı yetkilileri, bütçe kesintilerinin ve aşılar konusundaki çelişkili mesajların planı zorlayabileceği uyarısında bulunuyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss"
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Yoğun bayram dönemi öncesinde A&E bekleme süresi hedefi kaçırıldı",
-     "ozet": "13 Aralık'ta sona eren haftanın rakamları, hastaların yalnızca %57,6'sıyla dört saat içinde ilgilenildiğini gösterdi.",
+     "baslik": "Bulaşıcı hastalık ölümleri son 30 yılda azaldı",
+     "ozet": "STAT News'in aktardığı çalışmaya göre bulaşıcı hastalıklardan ölümler 1990'da 20,5 milyondan 2023'te 18,3 milyona geriledi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/ckg556dypyyro?at_medium=RSS&at_campaign=rss"
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss"
       }
      ]
     }
@@ -573,43 +492,81 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Ipswich, İngiltere'ye Barry'yi asistan olarak atamaya yakın",
-     "ozet": "Ipswich Town, İngiltere'nin teknik direktör yardımcısı Anthony Barry'yi baş antrenör olarak atamaya yaklaşıyor.",
+     "baslik": "Lazio, Inter'i 2-1 yenerek İtalya Süper Kupası'nı kazandı",
+     "ozet": "İtalya Süper Kupası finalinde Lazio, Inter'i 2-1 yendi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/interi-2-1-yenen-lazio-italya-super-kupasinin-sahibi-oldu/4167913"
       },
       {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/inter-1-lazio-2-mac-sonucu-italya-super-kupa-finali-3937090"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/interi-2-1-yenen-lazio-italya-super-kupasinin-sahibi-oldu/4167913"
       }
      ]
     },
     {
-     "baslik": "Real Madrid'li Bellingham'a Dudley'in özgürlüğü verildi",
-     "ozet": "İngiltere yıldızı, Black Country Yaşam Müzesi'nde Dudley'nin özgürlüğünü alıyor.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
-      }
-     ]
-    },
-    {
-     "baslik": "Fenerbahçe kupada farka gitti",
-     "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Nesine 2. Lig Kırmızı Grup ekiplerinden Erzincan Futbol Yatırımları'nı konuk eden Fenerbahçe, rakibini 6-1 mağlup ederek üst tura yükseldi.",
+     "baslik": "Fenerbahçe, Türkiye Kupası'nda Erzincan'ı 6-1 yendi",
+     "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe, Nesine 2. Lig'den Erzincan Futbol Yatırımları'nı 6-1 yenerek üst tura çıktı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
        "link": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800"
+      }
+     ]
+    },
+    {
+     "baslik": "EuroLeague'de Fenerbahçe Tarfin, Beşiktaş Fuzul'ü 90-71 yendi",
+     "ozet": "Basketbol Avrupa Ligi'nin 19. haftasındaki Türk derbisinde Fenerbahçe Tarfin deplasmanda Beşiktaş Fuzul'ü 90-71 mağlup etti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784"
+      }
+     ]
+    },
+    {
+     "baslik": "Maradona'nın ölümüyle ilgili davada karar: tıbbi ekibin altı üyesi suçlu bulundu",
+     "ozet": "BBC'ye göre mahkeme Maradona'nın tıbbi ekibinden altı kişiyi ölümüne katkıdan suçlu buldu. AP'ye göre ceza 3 ile 10 yıl arasında; DW, kişisel doktoruna 10 yıl hapis verildiğini yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison"
+      }
+     ]
+    },
+    {
+     "baslik": "İspanya Yüksek Mahkemesi, Rubiales'in mahkûmiyetini onadı",
+     "ozet": "BBC'ye göre İspanya Yüksek Mahkemesi, Dünya Kupası'nda Jenni Hermoso'yu öptüğü için Luis Rubiales'e verilen mahkûmiyeti onadı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction"
       }
      ]
     }
@@ -620,24 +577,47 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
-     "ozet": "TRT ve ISF Studios ortak yapımı \"Rafadan Tayfa: Gordion\" animasyon filmi, 25 Aralık'ta sinemaseverlerle buluşacak.",
-     "etiket": "tek kaynak",
+     "baslik": "Clint Eastwood 96 yaşında hayatını kaybetti",
+     "ozet": "Oscar ödüllü yönetmen ve oyuncu Clint Eastwood 96 yaşında öldü. Reuters ve FT, western filmleriyle ve aksiyon filmleriyle ün kazanan Eastwood'un sonraki yıllarda yönetmen olarak da öne çıktığını yazdı.",
+     "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cr3wwplgvz11o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/23/clint-eastwood-hollywoodun-efsane-oyuncu-yonetmeni-96-yasinda-hayatini-kaybetti"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVGtOVXJrb1cyY1JUcUp6bDNqNWlMQmJ1aU1ydXozY2pFd0dVSTEwQVVjVTZ4NDdzZzVOUUZnc0hxSkFGMVgwZU1zUDc4cFp3U3F4WXd4SGxreUh1ZGI5TnRkbjB0cW9XaEdCMjdOV1dvUWNsSDRZaldNeDYyMEh0ZEVlVWVVVXhQMWhkNzhGRkRYMXJkVU5SaVpMNDRwUm8xTzZjYXA3NlpqS2VBZEtDUHVtWGxZM0VVcTR6NFc4cjNXVHZkWWJF?oc=5"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5"
       }
      ]
     },
     {
      "baslik": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
-     "ozet": "Geleneksel Türk tiyatrosunun köklü anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak.",
+     "ozet": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek 'Sahne Senin - Bir Meddahın İzinde' programıyla yaşatılacak.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Kültür-Sanat",
        "link": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
+      }
+     ]
+    },
+    {
+     "baslik": "TRT ortak yapımı 'Rafadan Tayfa: Gordion' filminin galası yapıldı",
+     "ozet": "TRT ve ISF Studios ortak yapımı animasyon film 25 Aralık'ta vizyona girecek.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
       }
      ]
     }
@@ -647,58 +627,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43222218",
-   "baslik_en": "Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.",
-   "baslik_tr": "Opioid Reçetelemede Kişiselleştirilmiş Risk İletişimi, Ön Taahhütler ve Sorumluluk: Bir Küme Rastgele Klinik Araştırma.",
-   "dergi": "JAMA internal medicine",
-   "yazarlar": [
-    "Doctor JN",
-    "Sullivan MD",
-    "Meeker D",
-    "et al."
-   ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Opioid-related harms arise from initial, ongoing, and prolonged high-dose opioid prescribing. OBJECTIVE: To assess whether a system-level behavioral intervention changes opioid prescriptions for patients whose risk of dependence or harm could increase. DESIGN, SETTING, AND PARTICIPANTS: This cluster randomized clinical trial of primary care clinics in California and Illinois included opioid-naive, recently exposed, or long-term high-dose opioid encounters with patients 18 years or older. Clinics were randomized to either intervention or control for 18 months, with a 6-month follow-up, between June 2020 and August 2023. Data were analyzed from July 2024 to September 2026.",
-   "ozet_tr": "ÖNEMİ: Opioidle ilgili zararlar, başlangıçtaki, devam eden ve uzun süreli yüksek dozda opioid reçetelemesinden kaynaklanır. AMAÇ: Sistem düzeyinde davranışsal bir müdahalenin, bağımlılık veya zarar riski artabilecek hastalar için opioid reçetelerini değiştirip değiştirmediğini değerlendirmek. TASARIM, YER VE KATILIMCILAR: Kaliforniya ve Illinois'deki birinci basamak kliniklerinde yapılan bu küme randomize klinik deneyi, 18 yaş ve üzeri hastalarla daha önce opioid kullanmamış, yakın zamanda maruz kalmış veya uzun süreli yüksek dozda opioid karşılaşmalarını içermektedir. Klinikler, Haziran 2020 ile Ağustos 2023 arasında 6 aylık takip ile 18 ay boyunca müdahale veya kontrole randomize edildi. Veriler Temmuz 2024 ile Eylül 2026 arasında analiz edildi.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43222218/",
-   "doi": "https://doi.org/10.1001/jamainternmed.2026.6587"
-  },
-  {
-   "pmid": "43222217",
-   "baslik_en": "Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.",
-   "baslik_tr": "Yeni Teşhis Edilen İmmün Trombositopeni Olan Yetişkinler İçin Desitabin Artı Deksametazon: Randomize Bir Klinik Çalışma.",
-   "dergi": "JAMA internal medicine",
-   "yazarlar": [
-    "Li Y",
-    "Mao J",
-    "Zhou H",
-    "et al."
-   ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Relapse is common after glucocorticoid therapy for newly diagnosed immune thrombocytopenia (ITP). Low-dose decitabine may restore immune tolerance and promote megakaryocyte maturation, but its efficacy in combination with dexamethasone as first-line treatment for newly diagnosed ITP is unknown. OBJECTIVE: To determine whether decitabine plus dexamethasone improves sustained platelet response compared with dexamethasone alone in adult patients. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, open-label, phase 3 randomized clinical trial enrolled adults 18 years and older with newly diagnosed ITP and platelet counts less than 30 × 103/µL across 19 tertiary medical centers.",
-   "ozet_tr": "ÖNEMİ: Yeni teşhis edilen immün trombositopeni (ITP) için glukokortikoid tedavisinden sonra nüksetme yaygındır. Düşük doz desitabin, bağışıklık toleransını yeniden sağlayabilir ve megakaryosit olgunlaşmasını destekleyebilir, ancak yeni teşhis edilen ITP'nin birinci basamak tedavisinde deksametazon ile kombinasyon halindeki etkinliği bilinmemektedir. AMAÇ: Yetişkin hastalarda desitabin artı deksametazonun, tek başına deksametazona kıyasla kalıcı trombosit yanıtını iyileştirip iyileştirmediğini belirlemek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu çok merkezli, açık etiketli, faz 3 randomize klinik çalışmaya, 19 üçüncü basamak tıp merkezinde yeni teşhis edilen ITP ve trombosit sayısı 30 × 103/μL'nin altında olan 18 yaş ve üzeri yetişkinler dahil edildi.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43222217/",
-   "doi": "https://doi.org/10.1001/jamainternmed.2026.6666"
-  },
-  {
-   "pmid": "43222199",
-   "baslik_en": "Outcome Definitions in Clinical Trial Registrations.",
-   "baslik_tr": "Klinik Araştırma Kayıtlarında Sonuç Tanımları.",
+   "pmid": "43226991",
+   "baslik_en": "Present-Centered Therapy vs Trauma-Focused Therapy for Co-Occurring PTSD and Substance Use Disorders: A Randomized Clinical Trial.",
    "dergi": "JAMA network open",
    "yazarlar": [
-    "Ninan K",
-    "Oberste JP",
-    "Ying X",
+    "Kehle-Forbes SM",
+    "Nelson D",
+    "Norman SB",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Defining outcomes completely in trial registrations limits opportunities for reporting bias. That is, an incomplete outcome definition might be compatible with multiple results, so investigators could conduct many analyses and calculate different effects, all of which would appear to be consistent with 1 planned outcome. OBJECTIVE: To determine whether outcome definitions were complete in registrations of randomized clinical trials (RCTs).",
-   "ozet_tr": "ÖNEMİ: Araştırma kayıtlarında sonuçların tamamen tanımlanması, önyargı raporlama fırsatlarını sınırlandırır. Yani, eksik bir sonuç tanımı birden fazla sonuçla uyumlu olabilir, dolayısıyla araştırmacılar birçok analiz yürütebilir ve farklı etkileri hesaplayabilir; bunların tümü planlanan 1 sonuçla tutarlı görünebilir. AMAÇ: Randomize klinik çalışmaların (RKÇ'ler) kayıtlarında sonuç tanımlarının eksiksiz olup olmadığını belirlemek.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43222199/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.49995"
+   "tur": "Journal Article, Randomized Controlled Trial",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226991/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50183",
+   "baslik_tr": "Eşlik Eden TSSB ve Madde Kullanım Bozukluğunda Şimdiye Odaklı Terapi ile Travma Odaklı Terapi: Randomize Klinik Çalışma",
+   "ozet_en": "This randomized clinical trial at 14 US Veterans Affairs medical centers enrolled 426 veterans with both PTSD and a substance use disorder. Participants received trauma-focused or present-centered therapy alongside usual substance use treatment. PTSD symptoms fell in both groups with no difference between them, and both groups reduced heavy drinking and drug use. Treatment completion was higher with present-centered therapy (57.4% vs 37.3%), and whether completion affects outcomes needs further study.",
+   "ozet_tr": "ABD'deki 14 Gaziler İdaresi tıp merkezinde yürütülen bu randomize klinik çalışmaya hem TSSB hem madde kullanım bozukluğu olan 426 gazi alındı. Katılımcılar olağan madde bağımlılığı tedavisinin yanında travma odaklı ya da şimdiye odaklı terapi aldı. TSSB belirtileri iki grupta da azaldı ve gruplar arasında fark çıkmadı; iki grupta da yoğun alkol ve uyuşturucu kullanımı düştü. Tedaviyi tamamlama oranı şimdiye odaklı terapide daha yüksekti (%57,4'e karşı %37,3); tamamlamanın sonuçları etkileyip etkilemediği ayrıca incelenmeli.",
+   "neden_onemli": "Travma sonrası stres ve bağımlılık birlikte görüldüğünde, tedaviyi sürdürebilmenin terapi türü kadar önemli olabileceğini gösteriyor."
+  },
+  {
+   "pmid": "43227955",
+   "baslik_en": "Assessing population ageing through age-related disease burden for 204 countries and territories and 509 subnational locations from 1990 to 2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+   "dergi": "The Lancet. Public health",
+   "yazarlar": [
+    "Patel NK",
+    "Chang AY",
+    "Haakenstad A",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227955/",
+   "doi": "https://doi.org/10.1016/S2468-2667(26)00253-7",
+   "baslik_tr": "204 ülke ve 509 alt bölgede 1990-2023 arasında yaşa bağlı hastalık yükü üzerinden nüfus yaşlanmasının değerlendirilmesi: sistematik analiz",
+   "ozet_en": "This Lancet Public Health analysis estimated an 'equivalent age' based on age-related disease burden for 204 countries and 509 subnational locations from 1990 to 2023. Equivalent age improved by about 6.5 years globally, and ischaemic heart disease, intracerebral haemorrhage and diarrhoeal diseases explained 41.5% of that gain. The gap between the oldest and youngest national equivalent ages widened from 25.4 to 35.4 years, while variation within countries changed little. Equivalent age was higher for females than males in 196 of 204 countries.",
+   "ozet_tr": "Lancet Public Health'te yayımlanan bu analiz, 1990-2023 arasında 204 ülke ve 509 alt bölge için yaşa bağlı hastalık yüküne dayanan bir 'eşdeğer yaş' hesapladı. Eşdeğer yaş dünya genelinde yaklaşık 6,5 yıl iyileşti; bu kazancın %41,5'i iskemik kalp hastalığı, beyin içi kanama ve ishalli hastalıklardaki düşüşten geldi. En yüksek ve en düşük ülke eşdeğer yaşları arasındaki fark 25,4 yıldan 35,4 yıla çıktı; ülke içi farklar ise az değişti. 204 ülkenin 196'sında eşdeğer yaş kadınlarda erkeklerden yüksekti.",
+   "neden_onemli": "Ülkeler arasında sağlıklı yaşlanma farkının büyüdüğünü ve her ülkede farklı hastalıkların belirleyici olduğunu gösteriyor."
+  },
+  {
+   "pmid": "43226990",
+   "baslik_en": "Stress Resilience, Adult Bereavement, and Psychiatric Disorder Risk.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Chen Y",
+    "Bjørndal LD",
+    "Lu D",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226990/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50201",
+   "baslik_tr": "Stres direnci, yetişkinlikte yas ve psikiyatrik bozukluk riski",
+   "ozet_en": "This population-based cohort study followed men conscripted at around age 18 and examined psychiatric disorders after the loss of a child or spouse. Both types of bereavement were associated with all psychiatric outcomes studied, with hazard ratios from 1.15 to 1.93. Low stress resilience in late adolescence was itself linked to higher risk. Stress resilience and bereavement combined additively, with excess risk beyond the sum of the separate effects for several disorders.",
+   "ozet_tr": "Bu nüfus temelli kohort çalışması, 18 yaş civarında askere alınan erkekleri izleyerek çocuk ya da eş kaybından sonra görülen psikiyatrik bozuklukları inceledi. Her iki yas türü de incelenen tüm psikiyatrik sonuçlarla ilişkiliydi (risk oranları 1,15 ile 1,93 arasında). Geç ergenlikteki düşük stres direnci de tek başına daha yüksek riskle bağlantılıydı. Stres direnci ve yas etkileri toplamsal biçimde birleşti; birkaç bozuklukta ayrı etkilerin toplamından fazla ek risk görüldü.",
+   "neden_onemli": "Yakın kaybı yaşayan kişilerde ruh sağlığı desteğinin önemini ve stres direncinin rolünü vurguluyor."
   }
  ]
 }
