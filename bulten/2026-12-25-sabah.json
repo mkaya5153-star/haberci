@@ -1,0 +1,700 @@
+{
+ "tarih": "2026-12-25",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 60/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Polis, Pakistan'ın kuzeybatısındaki cenaze törenine düzenlenen bombalı saldırıda en az 19 kişinin öldüğünü söyledi",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-en-guclu-bicimde-kinadi/4170330"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Noel ateşkesi başlarken Ukrayna ve Rusya ihlallerden dolayı suçlanıyor",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/rusya-ve-ukrayna-arasında-noel-ateşkesi-barışa-ilk-adım-mı/a-80291598?maca=tur-rss-tur-all-1495-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Meta'ya Hollanda'da akıllı gözlük satışını durdurma emri verildi",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "The Verge",
+     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-43426104"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/ekonomi/bddk-kredi-karti-limitlerinin-gelirle-uyumlu-hale-getirilmesi-icin-bankalara-sure-verdi-3937649"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/bddk-dan-kredi-karti-limitlerinde-yeni-duzenleme-24-aralik-2026-p393446"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-limitleri-dusecek-mi-bddk-yeni-kararini-acikladi-2567888"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Trabzonspor, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
+   "ozet": "Trabzonspor, Ziraat Türkiye Kupası 5. eleme turunda Sebatspor'u 4-1 yenerek son 16 turuna yükseldi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/spor/turkiye-kupasi-nda-son-16-ya-kalan-takimlar-belli-oldu-3937670"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/spor/turkiye-kupasi-nda-son-16-ya-kalan-takimlar-belli-oldu-gozler-kura-cekimine-cevrildi-2567899"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3J0bmVZY1dQWTBOaU5jaWkzQnF5NE9nc3otVF9JMVhfbWd6ZGo1NkhBVnRDUUxEY0NMVkhxTDFnaEt1UEk2ZnljQWotNTNkTnhTa085SGxMLXhPNHQ0WXdxR291a04yejA1NTljRmVoMVBiU2ZYRlJZNnZxSC1HWExyZXVtTGNCdE5HeEF6Y0hkNTRPOVVzVnhrVFRFVGxnT3ZvaVRR?oc=5"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/spor/futbol/2026/12/24/mac-ozeti-izle-besiktas-kupada-son-16-turunda-eskisehirspor-veda-etti"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Şam'da takside meydana gelen patlamada 3 kişi öldü, 7 kişi yaralandı",
+     "ozet": "Suriye'nin başkenti Şam'daki Mezze bölgesinde, bir güvenlik kontrol noktasının yakınında takside meydana gelen patlamaya ilişkin soruşturma başlatıldı. Saldırıyı henüz üstlenen olmadı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/24/samda-takside-meydana-gelen-patlamada-3-kisi-oldu-7-kisi-yaralandi"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/sam-da-arac-patlamasi-2-olu-6-yarali-3937616"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "AK Parti Sözcüsü Ömer Çelik: Kılıçdaroğlu’nun iftira atması kabul edilemez",
+     "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, sosyal medya hesabından yaptığı açıklamada, CHP Genel Başkanı Kemal Kılıçdaroğlu'nun AK Parti'nin il ve ilçe başkanlarına yönelik…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786867/haber/ak-parti-s%C3%B6zc%C3%BCs%C3%BC-%C3%B6mer-%C3%A7elik-k%C4%B1l%C4%B1%C3%A7daro%C4%9Flu%E2%80%99nun-iftira-atmas%C4%B1-kabul-edilemez"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/24/ak-parti-sozcusu-omer-celik-kilicdaroglunun-il-ve-ilce-baskanlarimiza-iftira-atmasi-kabul-edilemez"
+      }
+     ]
+    },
+    {
+     "baslik": "Yunanistan'da bir haftada Covid-19 ve grip nedeniyle 33 kişi hayatını kaybetti",
+     "ozet": "Yunanistan Ulusal Kamu Sağlığı Kurumunun (EODY) bugün açıklanan verilerine göre, 14-20 Aralık haftasında 23 kişi ovid-19, 10 kişi ise grip nedeniyle yaşamını yitirdi. Bu hafta içinde yapılan 27 bin…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786865/d%C3%BCnya/yunanistanda-bir-haftada-covid-19-ve-grip-nedeniyle-33-ki%C5%9Fi-hayat%C4%B1n%C4%B1-kaybetti"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/komsuda-son-yillarin-en-buyuk-salgini-bir-haftada-33-kisi-hayatini-kaybetti-43425785"
+      }
+     ]
+    },
+    {
+     "baslik": "Vincenzo Italiano'dan maç sonu transfer itirafı: 'El atmalıyız'",
+     "ozet": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Eskişehirspor'u 5-0 mağlup ettikleri maçın ardından konuştu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/vincenzo-italianodan-mac-sonu-transfer-itirafi-el-atmaliyiz-43426101"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/vincenzo-italiano-dan-mac-sonu-transfer-itirafi-hemen-bir-el-atmamiz-gerekiyor-3937668"
+      }
+     ]
+    },
+    {
+     "baslik": "Kamyon ile otomobil kafa kafaya çarpıştı: 1 ölü",
+     "ozet": "Tekirdağ’ın Saray ilçesinde kamyonla kafa kafaya çarpışan otomobilin sürücüsü Ahmet Durmuş (60), yaşamını yitirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/kamyon-ile-otomobil-kafa-kafaya-carpisti-1-olu-43425456"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/tarim-araci-ile-otomobil-carpisti-1-olu-1-yarali-2567889"
+      }
+     ]
+    },
+    {
+     "baslik": "Son dakika... Hazine ve Maliye Bakanı Şimşek'ten CNN Türk'te önemli açıklamalar",
+     "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, CNN Türk'te Tarafsız Bölge programında Hürriyet Gazetesi Genel Yayın Yönetmeni Ahmet Hakan'ın sorularını yanıtlıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/son-dakika-hazine-ve-maliye-bakani-simsekten-cnn-turkte-onemli-aciklamalar-43425966"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/ekonomi/son-dakika-i-hazine-maliye-bakani-simsekten-emekli-zammi-aciklamasi-en-onemli-kriter-prim-gun-sayisi-7728917"
+      }
+     ]
+    },
+    {
+     "baslik": "Gök Vatan'da gurur: KAAN P1 ilk uçuşunu başarıyla gerçekleştirdi",
+     "ozet": "Milli Muharip Uçak KAAN’ın P1 Prototipi, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Güney Afrika'da futbol maçında yıldırım düşmesi sonucu 6 kişi öldü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD ve Çin ticaret ateşkesini uzattı ancak Trump bilgisayar çipi ihracatı üzerindeki kontrollerin yasalaşmasına izin vereceğini söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "SpaceX, Ukrayna'daki uydu hızı kısıtlamalarının drone savaş kullanımına bağlı olduğunu söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Binlerce kişi Noel için Beytüllahim'de temkinli bir umutla toplandı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+      }
+     ]
+    },
+    {
+     "baslik": "Şeyh Hasina'nın geri dönme sözü neden Bangladeş'i bölüyor?",
+     "ozet": "Şeyh Hasina'nın idam cezasıyla karşı karşıya kalacağı Bangladeş'e dönme sözü hakkında bilinmesi gerekenler.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransa pankreas kanseri tedavisine hızlandırılmış erişim sağlayacak Rasonque",
+     "ozet": "Başkan Emmanuel Macron Perşembe günü yaptığı açıklamada, ABD'li startup Revolution Medicines'in Fransa'da pankreas kanseri tedavisi Rasonque'e erişimi hızlandırmayı kabul ettiğini söyledi. İlklere damgasını vuran ilaç…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu"
+      }
+     ]
+    },
+    {
+     "baslik": "Macron, İran cumhurbaşkanı ile yaptığı görüşmede Tahran'ın Fransa'ya karşı 'düşmanca eylemlerini' kınadı",
+     "ozet": "Fransa Cumhurbaşkanı Emmanuel Macron Perşembe günü yaptığı açıklamada, İranlı mevkidaşı Masoud Pezeshkian ile Tahran'ın Fransa'ya karşı \"düşmanca eylemlerine\" son vermesi yönünde çağrıda bulunduğunu söyledi. Paris, İran'ı suçladı...",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
+     "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanları büyük oranda emekliler için seferber edeceklerini belirterek, \"İlkesel karar var, kapsayıcı olacak. Kimseyi dışlamayacağız, bütün emeklilere…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/bakan-simsekten-emeklilere-destek-mesaji-2027den-sonra-imkanlari-seferber-edecegiz-haberi-852141"
+      }
+     ]
+    },
+    {
+     "baslik": "Borsa günü yükselişle tamamladı",
+     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,32 değer kazanarak 11.094,44 puandan tamamladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/finans/haberler/borsa-gunu-yukselisle-tamamladi-haberi-852124"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Bolat: Kimya sektörümüzün ihracatı, 2026'nın ocak-kasım döneminde 31,7 milyar dolara ulaştı",
+     "ozet": "Ticaret Bakanı Ömer Bolat, kimya sektörünün ihracatının bu yılın ocak-kasım döneminde 31,7 milyar dolara ulaştığını, sektörün ihracatının yıl sonunda 34 milyar dolara ulaşmasını beklediklerini…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-kimya-sektorumuzun-ihracati-2026nin-ocak-kasim-doneminde-31-7-milyar-dolara-ulasti/4170180"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/kimya-ihracatinda-yil-sonu-beklentisi-34-milyar-dolar-3798786"
+      }
+     ]
+    },
+    {
+     "baslik": "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi",
+     "ozet": "Yunanistan'da bankalar arası ödeme sistemini işleten DIAS şirketine, yapay zeka araçları kullanılarak düzenlenen siber saldırıda kişisel veriler çalındı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/yunanistan-da-bankalar-arasi-odeme-sirketine-siber-saldiri-3798756"
+      }
+     ]
+    },
+    {
+     "baslik": "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek",
+     "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Akkuyu Nükleer Güç Santrali'nin (NGS) ilk ünitesinde birkaç gün içinde fiziksel başlatma aşamasına geçileceğini bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/rosatom-akkuyu-da-fiziksel-baslatma-asamasina-gecilecek-3798743"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Türkiye'nin ilk bilgisayarı \"IBM 650\" Samsun'da sergileniyor",
+     "ozet": "Samsun Büyükşehir Belediyesi ve TÜBİTAK işbirliğiyle hayata geçirilen Samsun Bilim Merkezi ve Planetaryum'da Türkiye'nin ilk bilgisayarı \"IBM 650\" sergileniyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027"
+      }
+     ]
+    },
+    {
+     "baslik": "Yapay zeka devleri güvenlik ihlallerini kamuya bildirerek güven kazanmaya çalışıyor olabilir",
+     "ozet": "Yapay zeka devlerinin, ajanların faaliyetleri sırasında perde arkasında tespit ettikleri teknik hataları kamuoyuyla paylaşması olası güven ve itibar kaybını önleme çabası olarak değerlendiriliyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-devleri-guvenlik-ihlallerini-kamuya-bildirerek-guven-kazanmaya-calisiyor-olabilir/4170002"
+      },
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Araştırmaya göre, bilimsel yayınlarda yapay zeka kaynaklı hayali atıflar hızla artıyor",
+     "ozet": "Yapay zeka araçlarının yaygınlaşmasıyla bilimsel makalelerde gerçekte var olmayan araştırmalara atıfların arttığı, 2025'te dört büyük akademik veri tabanında 128 bini aşkın hayali kaynak gösteriminin…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/arastirmaya-gore-bilimsel-yayinlarda-yapay-zeka-kaynakli-hayali-atiflar-hizla-artiyor/4169811"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli gemiler milli teknolojilerle donatılıyor",
+     "ozet": "Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıfı fırkateynlerin inşa ve test süreçleri, HAVELSAN sistemleriyle 3 farklı tersanede eş zamanlı olarak başarıyla sürdürülüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-gemiler-milli-teknolojilerle-donatiliyor/4169634"
+      }
+     ]
+    },
+    {
+     "baslik": "Tedavi direncini erken saptamak için nanoteknoloji ve yapay zekadan yararlanılacak",
+     "ozet": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun (TÜBİTAK) da katıldığı uluslararası çağrıyla hastalığın ilerlemesini, tedavi direncini ve yan etkileri daha erken saptayacak nanoteknoloji tabanlı…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tedavi-direncini-erken-saptamak-icin-nanoteknoloji-ve-yapay-zekadan-yararlanilacak/4169509"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Hastanedeki grip vakaları Noel öncesinde azalıyor ancak rakamlar hâlâ yüksek",
+     "ozet": "Geçen hafta 5.300'den biraz fazla kişi grip nedeniyle hastaneye kaldırıldı ve İngiltere'de 2.000 kişi de Kovid ile hastaneye başvurdu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "'Onların gülümsediğini görmek çok güzel' - personel Noel'i hastanedeki çocuklar için özel kılıyor",
+     "ozet": "Rugby oyuncuları, hastane personeli ve aileler, hastanedeki çocuklara Noel neşesi yaşatmak için çok çalışıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Halktan hastaneye kendi yolunu bulmasını istemek 'hafife aldığımız bir şey değil'",
+     "ozet": "Kuzey İrlanda Ambulans servisi, son günlerde \"talepte önemli bir artış\" yaşandığını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Ipswich ayrılırken Barry İngiltere'de kalacak",
+     "ozet": "Anthony Barry, Ipswich Town'ın yeni başantrenörü olması yönündeki görüşmelerin sona ermesinin ardından İngiltere'de teknik direktör yardımcısı olarak kalacak.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
+      }
+     ]
+    },
+    {
+     "baslik": "İngiltere hastalıktan sonra 'tecrit edilmiş' Kabile ile nasıl yer değiştirebilir?",
+     "ozet": "Asa Tribe, Perşembe günkü İngiltere antrenmanını kaçıracak ve Noel'in ertesi gününden itibaren Güney Afrika'ya karşı yapılacak ikinci Testte oynaması şüpheli.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket"
+      }
+     ]
+    },
+    {
+     "baslik": "Draper Avustralya'da sakatlıktan geri dönmeyecek",
+     "ozet": "Jack Draper, Avustralya Açık'ta sakatlığının ardından Ocak ayına geri dönüş yapmamaya karar verdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası Ankara'da yapıldı",
+     "ozet": "TRT ve ISF Studios ortak yapımı \"Rafadan Tayfa: Gordion\" animasyon filmi, Başkentli minik sinemaseverlerin beğenisine sunuldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373"
+      }
+     ]
+    },
+    {
+     "baslik": "Türk yapımı filmler 56. Uluslararası Rotterdam Film Festivali'ne seçildi",
+     "ozet": "\"Festivaller İstanbul'da\" projesinde yer alan Türkiye yapımı \"Veha\" ve \"Zero\" filmleri, 56. Uluslararası Rotterdam Film Festivali'ne seçildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43234971",
+   "baslik_en": "T cell responses distinguish oral dysplasia cases that progressed to cancer.",
+   "baslik_tr": "T hücresi yanıtları, kansere ilerleyen oral displazi vakalarını ayırt eder.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Qiu J",
+    "Stensland ZC",
+    "Lee JJH",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "The factors that determine which oral premalignant lesions progress to cancer remain unclear. Immune responses to early lesions result in cancer immunoediting1, so variability in their nature and strength may influence risk of cancer progression. Here we show in a human retrospective cohort that T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguish lesions that progress from those that do not.",
+   "ozet_tr": "Hangi oral premalign lezyonların kansere dönüştüğünü belirleyen faktörler belirsizliğini koruyor. Erken lezyonlara verilen bağışıklık tepkileri, kanserin bağışıklık düzenlenmesiyle sonuçlanır1, dolayısıyla bunların doğasındaki ve gücündeki değişkenlik, kanserin ilerleme riskini etkileyebilir. Burada, retrospektif bir insan kohortunda, oral premalign displazide, invazif kanser gelişmeden yıllar önce T hücresi aracılı bağışıklık tepkilerinin ortaya çıktığını ve ilerleyen lezyonları ilerlemeyenlerden ayırt ettiğini gösterdik.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234971/",
+   "doi": "https://doi.org/10.1038/s41586-026-11460-0"
+  },
+  {
+   "pmid": "43234970",
+   "baslik_en": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
+   "baslik_tr": "ZIP-3, endozomal geri dönüşümü ATFS-1 kaynaklı hücre dışı proteostazise bağlar.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Mallick A",
+    "Ramalho T",
+    "Ali L",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Mitochondrial dysfunction and extracellular protein aggregation occur in neurodegenerative diseases such as Alzheimer's disease1. However, it remains unclear whether these processes are functionally linked. Here we identify a signalling pathway that is activated by perturbation of endosomal trafficking, a pathology associated with Alzheimer's disease. We find that the transcription factor ATFS-1, which regulates the mitochondrial unfolded protein response, also regulates genes required for endosomal recycling, plasma membrane-localized signalling receptors, and secreted proteins that bind aggregation-prone proteins in the extracellular space and promote their degradation.",
+   "ozet_tr": "Alzheimer hastalığı gibi nörodejeneratif hastalıklarda mitokondriyal fonksiyon bozukluğu ve hücre dışı protein toplanması meydana gelir1. Ancak bu süreçlerin işlevsel olarak birbiriyle bağlantılı olup olmadığı belirsizliğini koruyor. Burada, Alzheimer hastalığıyla ilişkili bir patoloji olan endozomal trafiğin bozulmasıyla etkinleştirilen bir sinyal yolunu tanımlıyoruz. Mitokondriyal katlanmamış protein tepkisini düzenleyen transkripsiyon faktörü ATFS-1'in aynı zamanda endozomal geri dönüşüm için gerekli genleri, plazma membranında lokalize sinyal reseptörlerini ve hücre dışı alanda toplanmaya eğilimli proteinleri bağlayan ve bunların bozulmasını teşvik eden salgılanan proteinleri de düzenlediğini bulduk.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234970/",
+   "doi": "https://doi.org/10.1038/s41586-026-11451-1"
+  },
+  {
+   "pmid": "43222198",
+   "baslik_en": "Neonatal Metabolic Signatures of Small-for-Gestational-Age Birth and Preeclampsia.",
+   "baslik_tr": "Gestasyonel Yaşa Göre Küçük Doğum ve Preeklampsinin Yenidoğan Metabolik İmzaları.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Diatlov D",
+    "Shaw GM",
+    "Mayo J",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: Small-for-gestational-age (SGA) birth, often resulting from placental insufficiency, is associated with considerable neonatal and later-life morbidity. Preeclampsia is a major risk factor for impaired fetal growth. The metabolic consequences of both conditions on the newborn remain incompletely understood, and current diagnostic criteria based on birth weight alone fail to identify neonates with intrauterine growth restriction who are appropriately sized at birth. OBJECTIVE: To identify and validate newborn metabolic signatures associated with SGA birth and preeclampsia using newborn screening data.",
+   "ozet_tr": "ÖNEMİ: Genellikle plasental yetmezlikten kaynaklanan gebelik yaşına göre küçük (SGA) doğum, önemli miktarda neonatal ve sonraki yaşam morbiditesi ile ilişkilidir. Preeklampsi, fetal büyümenin bozulması için önemli bir risk faktörüdür. Her iki durumun da yenidoğan üzerindeki metabolik sonuçları tam olarak anlaşılmamıştır ve yalnızca doğum ağırlığına dayanan mevcut tanı kriterleri, doğumda uygun büyüklükte olan intrauterin büyüme kısıtlılığı olan yenidoğanları tanımlamada başarısız olmaktadır. AMAÇ: Yenidoğan tarama verilerini kullanarak SGA doğum ve preeklampsi ile ilişkili yenidoğan metabolik belirtilerini tanımlamak ve doğrulamak.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222198/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50031"
+  }
+ ]
+}
