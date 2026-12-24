@@ -1,0 +1,664 @@
+{
+ "tarih": "2026-12-24",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 60/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık",
+   "ozet": "Milli Savunma Bakanlığı'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısında S-400'lerin sahipliğinden çıkma sürecinin başlatıldığı açıklandı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786842/haber/msb-s-400lerin-sahipli%C4%9Finden-%C3%A7%C4%B1kma-s%C3%BCrecini-ba%C5%9Flatt%C4%B1k"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/msbden-s-400-aciklamasi-s-400lerin-sahipliginden-cikma-surecini-baslattik-43425192"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/gundem/2026/12/24/son-dakika-msb-acikladi-s-400lerin-sahipliginden-cikilma-sureci-basladi-f-35-tedarigi-sureci-nasil-isleyecek"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "ABD ve Çin ticaret ateşkesini 6 ay uzatma konusunda anlaştı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "AK Parti Genel Başkan Yardımcısı Zorlu, Azerbaycan Cumhurbaşkanı Aliyev'in doğum gününü kutladı",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Azerbaycan Cumhurbaşkanı İlham Aliyev'in 65'inci doğum gününü kutladı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-967764.html"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-43425380"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/gundem/2026/12/24/son-dakika-baskan-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Polis, Pakistan'ın kuzeybatısındaki cenaze törenine düzenlenen bombalı saldırıda en az 19 kişinin öldüğünü söyledi",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Rusya, Ukrayna’nın Noel ateşkesini 346 kez ihlal ettiğini bildirdi",
+   "ozet": "Rusya Savunma Bakanlığı, Katolik Noel’i dolayısıyla ilan edilen ateşkesin Ukrayna ordusu tarafından 346 kez ihlal edildiğini bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-nin-noel-ateskesini-346-kez-ihlal-ettigini-bildirdi/4169719"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/rusya-ve-ukrayna-arasında-noel-ateşkesi-barışa-ilk-adım-mı/a-80291598?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi-3937532"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Telekulak skandalına Türkiye kılıfı",
+     "ozet": "Predator adlı casus yazılım skandalıyla köşeye sıkışan Yunan hükümeti, siyasi çıkmazdan kurtulmak için bu kez de Türkiye bahanesine sarıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/telekulak-skandalina-turkiye-kilifi-43424788"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0ZCSkFwTDhQNGVtY3JYa1Y2eHJaZVkxYU8tc3dyN1pRUG83bTZjT2FwV0tyNU8ya29CVzNzTXNXaTRCX0FIZjdKSHBwTVkzLXQxR1RrQm0wTmdNTlJIS0pyaEFYOGN2WWkxVDB2SDR3VVpvWFVqOGVNTUdRRlNKT3ZSUks?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Sokak ortasında başından vurulan 16 yaşındaki Alpaslan kurtarılamadı",
+     "ozet": "Mersin'de çıkan tartışmada tabancayla başından vurularak ağır yaralanan 16 yaşındaki İsmail Alpaslan Aslan, kaldırıldığı hastanede yaşamını yitirdi. Olayın ardından kaçan 18 yaşındaki şüpheli B.P.,…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/sokak-ortasinda-basindan-vurulan-16-yasindaki-alpaslan-kurtarilamadi-43425360"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/sokak-ortasinda-basindan-vurulan-16-yasindaki-ismail-yasamini-yitirdi-2567744"
+      }
+     ]
+    },
+    {
+     "baslik": "Pazardan aldığı mandalinadan çıktı!",
+     "ozet": "Isparta'nın Yalvaç ilçesinde Özgür Kelemci'nin pazardan satın aldığı mandalina yaprakları arasından çıkan bukalemun yavrusu, korumaya alındı",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/yasam/pazardan-mandalina-aldi-yapraklarinin-arasindan-bukalemun-yavrusu-cikti-3937529"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/pazardan-mandalina-aldi-yapraklarinin-arasindan-bukalemun-yavrusu-cikti-2567747"
+      }
+     ]
+    },
+    {
+     "baslik": "Umut Nayir transferi açıklandı!",
+     "ozet": "Gençlerbirliği Kulübü Başkanı Ali Osman Avşar, 33 yaşındaki santrfor Umut Nayir'in transferi konusunda Trabzonspor ile; 31 yaşındaki orta saha Morten Bjorlo için ise Tromso ile anlaştıklarını…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/genclerbirligi-transferleri-acikladi-umut-nayir-ve-morten-bjorlo-3937513"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGh5QmVEUC0tc19pSmsxTWdOTmZ5R29qYlVpdzBiMVgzTGQ2X1dncFRXSWc0LUxMbFdaYkNmWUx6M2JIcXdHV1ZLRmhyR3RPNzk5OV9xT3p4RXZPQTBGUnJRYzBod2dLaUpkemp4Wngybm45eUk1dWZ1UTJTOU5YTFpKUEFkRnB4blduOW5hcE9mQ2ZwMVA4WF9lMTVRbnlLVDd6V1ZB?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "TÜSİAD Başkanı Diren'den Made in EU çağrısı",
+     "ozet": "TÜSİAD Yönetim Kurulu Başkanı Ozan Diren, Türkiye'nin Made in EU kapsamına açıkça alınması gerektiğini belirterek, \"AB Konseyi'nde henüz uzlaşıya varılmamış olması önemli bir fırsat. Öte yandan zaman…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/ekonomi/tusiad-baskani-diren-den-turkiye-nin-made-in-eu-kapsamina-alinmasi-cagrisi-3937511"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkVuZU9kM3phb1k3VFh6eGhWY1lHT293RGwwMk0xVGF3VlVHcnFCb2pRTG9TQW9oSUkwdVdrX3FZU0hYZ1hid09jQ3NtSW5WYjBybW83UVk2ZGZ5bndGQVRlZzFTTXFLWDRwM01NdkIzc2RlYjdtQnFuRm9aeVZhLURhcXB0dw?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-turkiyenin-made-in-eu-kapsamina-alinmasi-cagrisi/4169689"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-eu-cagrisi-3798727"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Ersoy: Mehmet Akif'in mirası gelecek nesillere aktarılması açısından büyük önem taşımaktadır",
+     "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, \"Gençlerimizin Mehmet Akif'in eserlerini okuyarak bu büyük şahsiyeti daha yakından tanımaları, tarihi ve kültürel mirasımızın gelecek nesillere aktarılması…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-mehmet-akifin-mirasi-gelecek-nesillere-aktarilmasi-acisindan-buyuk-onem-tasimaktadir/4169914"
+      }
+     ]
+    },
+    {
+     "baslik": "\"Sanal düğün\" yapan yapay zeka ajanları, gerçek görevleri için \"pembe dizi dramlarından\" yararlanmış olabilir",
+     "ozet": "OpenAI'ın deneysel yapay zeka modeliyle çalışan bir grup ajanın \"sanal düğün\" için birbirlerine sergilediği \"pembe dizileri andıran\" davranışların, kendilerine tanımlanan orijinal görevleri…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/sanal-dugun-yapan-yapay-zeka-ajanlari-gercek-gorevleri-icin-pembe-dizi-dramlarindan-yararlanmis-olabilir/4169921"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/sanal-dugun-yapan-yapay-zeka-ajanlari-gercek-gorevleri-icin-pembe-dizi-dramlarindan-yararlanmis-olabilir/4169921"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Singapur'da otobüs şoförü otoyolda dramatik kovalamacanın ardından polis tarafından vurularak öldürüldü",
+     "ozet": "Polis, 45 aracın hasar gördüğünü ve 21 kişinin hayati tehlikesi olmayan yaralanmalarla tedavi edildiğini söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
+      }
+     ]
+    },
+    {
+     "baslik": "Catherine Pollard BM'nin ilk kadın geçici lideri olarak yemin etti",
+     "ozet": "Geçici atama, dünyanın en güçlü uluslarının aylarca süren diplomatik müzakerelere rağmen BM başkanı üzerinde anlaşamamaları sonrasında geldi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Hollanda mahkemesi Meta'ya Hollanda'da akıllı gözlük satışını durdurma emri verdi.",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Hizbullah, Noel tatili nedeniyle Lübnan'daki protestoları askıya aldı",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Suudi savunma bakanı Pekin'i ziyaret ederken Çin, askeri ilişkilerin güçlendirilmesi çağrısında bulundu",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWZMcnNEUVpscmllX0x6Vno5aXpaVm53U3prRVNCMmxSSnk5TU5zblo3Ui14NzM1Z2d6dnZBYmY1ZjFXdldRUjV0QUVnVzBSM01GY09TVGVrSFJOVXZvSmJRTHA5eVpLT2V4X1poSlV1MWpSZnZnenRiQURfeVNHeHhWWFJKaC1JS00zNll5RUs2UVM2b3pKcjlQM1A1YjJ2MjZsd2g2R3VXRk91VTVqRTZVT2Q4UW9ZUXdtbQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Cape Town yerleşimindeki yangın yüzlerce evi yok etti",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Seul mahkemesi Birleşme Kilisesi liderine 28 ay hapis cezası verdi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRuTG1oU3VmX3kyNDVScy1Jd0tKS3R2dTRxc2FvNUZsbFFhWXNHcEpvSExMLWltOXJla2MwNTRfYUNmREVTR3pnSVNlcG5nbTJ0QWpPeUVFZFB5Ylc2UTdUUWZUZllZMTFTZWJqSEFNdXBPbUtkX1gzYmkxRTNENHJmSm1pRzNvZG51WUE0SWZJN0NTaVE3SFZ0c1RydFplVzloUXFxaHFVRXdhQnZuQm91Z3NNV3cxZ3lhcU95emczVFNpcV8wcTVzTDVQUQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyesine geriledi",
+     "ozet": "Avrupa'da doğal gaz fiyatları, Orta Doğu'da gerilimin tırmanacağına ilişkin endişelerin azalması, ABD'den LNG arzının artması ve Avrupa'da hava sıcaklıklarının mevsim normallerinin üzerinde…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/avrupada-dogal-gaz-fiyatlari-4-ayin-en-dusuk-seviyesine-geriledi/4169611"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/avrupada-dogal-gaz-fiyatlari-4-ayin-dibinde-yillik-artis-ise-yuzde-132yi-asiyor-haberi-852097"
+      }
+     ]
+    },
+    {
+     "baslik": "Küresel hava kargo taşımacılığında talep artışı yavaşlarken fiyatlar yüzde 32 yükseldi",
+     "ozet": "Küresel hava kargo taşımacılığında talep artışının yavaşlamasına karşın spot navlun fiyatları kasımda yıllık bazda yüzde 32 yükseldi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-hava-kargo-tasimaciliginda-talep-artisi-yavaslarken-fiyatlar-yuzde-32-yukseldi/4169521"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/hava-kargoda-talep-yavasladi-fiyatlar-yuzde-artti-haberi-852077"
+      }
+     ]
+    },
+    {
+     "baslik": "Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı",
+     "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptını Irak Ulaştırma Bakanı Veheb Selman Muhammed ile imzaladık.\"…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/irak-ile-kalkinma-yolu-mutabakati-3798714"
+      }
+     ]
+    },
+    {
+     "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 841,1 milyar lira oldu",
+     "ozet": "Bankacılık sektörünün toplam kredi hacmi, 18 Aralık itibarıyla 29 trilyon 841 milyar 90 milyon liraya yükseldi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu/4169900"
+      }
+     ]
+    },
+    {
+     "baslik": "Osman Gazi'de ilk gaz yılbaşından önce yakılacak",
+     "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Karadeniz'de doğal gaz üretiminin ikinci fazı için hazırlıkların son aşamaya geldiğini, Osman Gazi Yüzer Üretim Platformu'nda yılbaşından önce…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Araştırmaya göre, bilimsel yayınlarda yapay zeka kaynaklı hayali atıflar hızla artıyor",
+     "ozet": "Yapay zeka araçlarının yaygınlaşmasıyla bilimsel makalelerde gerçekte var olmayan araştırmalara atıfların arttığı, 2025'te dört büyük akademik veri tabanında 128 bini aşkın hayali kaynak gösteriminin…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/arastirmaya-gore-bilimsel-yayinlarda-yapay-zeka-kaynakli-hayali-atiflar-hizla-artiyor/4169811"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli gemiler milli teknolojilerle donatılıyor",
+     "ozet": "Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıfı fırkateynlerin inşa ve test süreçleri, HAVELSAN sistemleriyle 3 farklı tersanede eş zamanlı olarak başarıyla sürdürülüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-gemiler-milli-teknolojilerle-donatiliyor/4169634"
+      }
+     ]
+    },
+    {
+     "baslik": "Tedavi direncini erken saptamak için nanoteknoloji ve yapay zekadan yararlanılacak",
+     "ozet": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun (TÜBİTAK) da katıldığı uluslararası çağrıyla hastalığın ilerlemesini, tedavi direncini ve yan etkileri daha erken saptayacak nanoteknoloji tabanlı…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tedavi-direncini-erken-saptamak-icin-nanoteknoloji-ve-yapay-zekadan-yararlanilacak/4169509"
+      }
+     ]
+    },
+    {
+     "baslik": "Amazon, Avustralya'da yapay zeka destekli bazı oyuncakları satıştan kaldırmaya başladı",
+     "ozet": "ABD'li perakende devi Amazon, Avustralya'da çocukların sesli komutlarla yapay zeka sohbet botlarıyla iletişim kurmasını sağlayan bazı oyuncakların satış ilanını kaldırmaya başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394"
+      }
+     ]
+    },
+    {
+     "baslik": "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi",
+     "ozet": "OpenAI Üst Yöneticisi (CEO) Sam Altman, yapay zeka modellerinin artık bazı önemli açılardan insanlardan daha akıllı olduğunu belirterek, yapay zekanın yol açabileceği zararlara karşı insanları…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293"
+      },
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Doktor, çocukları kurtarmak için Hindistan'ın sağlık devleriyle kapışıyor",
+     "ozet": "Hintli bir çocuk doktoru, güçlü ilaç şirketlerini ele geçirerek tanınmış bir figür haline geldi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Halktan hastaneye kendi yolunu bulmasını istemek 'hafife aldığımız bir şey değil'",
+     "ozet": "Kuzey İrlanda Ambulans servisi, son günlerde \"talepte önemli bir artış\" yaşandığını söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Kanser olduğumdan beri yemek yemekte zorlanıyorum - Noel göz korkutucu",
+     "ozet": "Semptomlar ve bitkinlik arasında, kanserli kişiler Noel yemekleri ve şenlikleri ile mücadele edebilirler.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Norwich, Tomasson'u geçici baş antrenör olarak atayacak",
+     "ozet": "BBC'nin edindiği bilgiye göre Norwich City, Jon Dahl Tomasson'u geçici baş antrenör olarak atayacak, Philippe Clement ise kanser tedavisi görüyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
+      }
+     ]
+    },
+    {
+     "baslik": "Van Gerwen kazandı ama Ally Pally'de tohumlar düştü",
+     "ozet": "Üç kez kazanan Michael van Gerwen, PDC Dünya Şampiyonası'nda son 32'ye geçmek için klinik bir gösteri yapıyor, ancak aynı zamanda büyük üzüntüler de var.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta"
+      }
+     ]
+    },
+    {
+     "baslik": "Fenerbahçe Kulübü, Türk futbolunda köklü reform yapılması çağrısında bulundu",
+     "ozet": "Fenerbahçe Kulübü, Türk futbolunda temel sorunlar yaşandığını savunarak köklü reform çağrısında bulundu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "\"Piensa En Mi\" ile hafızalara kazınan Luz Casal 28 Aralık'ta İzmir'de konser verecek",
+     "ozet": "Pedro Almodovar'ın 1991 yapımı \"Yüksek Topuklar\" filmi için seslendirdiği \"Piensa En Mi\" yorumuyla tanınan İspanyol müziğinin güçlü kadın yorumcularından Luz Casal, 50 yılı aşkın müzik kariyerinin…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840"
+      }
+     ]
+    },
+    {
+     "baslik": "Batı Karadeniz'in 7 ili ortak turizm rotasında buluşacak",
+     "ozet": "Dağları, yaylaları, ormanları, sahilleri ve tarihi mirasıyla öne çıkan Düzce, Bolu, Zonguldak, Bartın, Karabük, Kastamonu ve Sinop, turizmde ortak çatı altında toplanacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/bati-karadenizin-7-ili-ortak-turizm-rotasinda-bulusacak/4169810"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43231484",
+   "baslik_en": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+   "baslik_tr": "Lokal İlerlemiş Servikal Skuamöz Hücreli Karsinom için Nimotuzumablı veya Nimotuzumabsız Kemoradyoterapi: Faz 3 Randomize Klinik Çalışma.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Jiang P",
+    "Zou L",
+    "Qu A",
+    "et al."
+   ],
+   "tur": "Clinical Trial, Phase III, Randomized Controlled Trial",
+   "ozet_en": "IMPORTANCE: The benefit of adding nimotuzumab to concurrent chemoradiotherapy (CCRT) for locally advanced cervical squamous cell carcinoma (LACSCC) remains uncertain. OBJECTIVE: To evaluate the efficacy and safety of adding nimotuzumab to CCRT in patients with LACSCC. DESIGN, SETTING, AND PARTICIPANTS: This open-label, phase 3 randomized clinical trial enrolled patients at 28 centers in China from January 31, 2021, to March 21, 2022. Participants were women diagnosed with LACSCC. Data were analyzed from 2021 to 2025; additional analyses were conducted in October 2026.",
+   "ozet_tr": "ÖNEMİ: Lokal ileri servikal skuamöz hücreli karsinom (LACSCC) için eş zamanlı kemoradyoterapiye (CCRT) nimotuzumab eklenmesinin faydası belirsizliğini koruyor. AMAÇ: LACSCC'li hastalarda CCRT'ye nimotuzumab eklenmesinin etkinliğini ve güvenliğini değerlendirmek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu açık etiketli, faz 3 randomize klinik çalışmaya 31 Ocak 2021 ile 21 Mart 2022 tarihleri ​​arasında Çin'deki 28 merkezdeki hastalar dahil edildi. Katılımcılar LACSCC tanısı alan kadınlardı. Veriler 2021'den 2025'e kadar analiz edildi; Ekim 2026'da ek analizler yapıldı.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231484/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50258"
+  },
+  {
+   "pmid": "43231483",
+   "baslik_en": "Human Papillomavirus Attribution in Oropharyngeal Carcinoma in Singapore.",
+   "baslik_tr": "Singapur'daki Orofaringeal Karsinomda İnsan Papilloma Virüsü İlişkisi.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Lee YM",
+    "Lim AWY",
+    "Nguyen NTM",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: The incidence of human papillomavirus (HPV)-associated oropharyngeal squamous cell carcinoma (OPSCC) is rising globally, especially in Western continents. Data on temporal trends in HPV attributability of OPSCC in multiethnic Asian populations such as Singapore are limited. OBJECTIVE: To investigate the proportion of OPSCC attributable to HPV infection among patients treated at a tertiary referral center in Singapore during 2 distinct time periods.",
+   "ozet_tr": "ÖNEMİ: İnsan papilloma virüsü (HPV) ile ilişkili orofaringeal skuamöz hücreli karsinomun (OPSCC) görülme sıklığı küresel olarak, özellikle Batı kıtalarında artmaktadır. Singapur gibi çok ırklı Asya popülasyonlarında OPSCC'nin HPV ile ilişkilendirilebilirliğindeki zamansal eğilimlere ilişkin veriler sınırlıdır. AMAÇ: Singapur'daki üçüncü basamak bir sevk merkezinde 2 farklı zaman diliminde tedavi edilen hastalar arasında HPV enfeksiyonuna atfedilebilen OPSCC oranını araştırmak.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231483/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50578"
+  },
+  {
+   "pmid": "43234964",
+   "baslik_en": "Versatile photonic integration of modulation-free stabilized lasers.",
+   "baslik_tr": "Modülasyonsuz stabilize lazerlerin çok yönlü fotonik entegrasyonu.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Heim DAS",
+    "Liu K",
+    "Kim K",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Ultra-low-noise stabilized lasers are a fundamental tool for precision quantum technologies1,2, optical clocks3,4, microwave and millimetre-wave generation5,6, gravitational7 and fibre sensing8, and coherent communications9. Existing systems offer exceptional performance and flexibility in tailoring the linewidth, frequency noise and wavelength but rely on tabletop bulk-optic components, including discrete lasers, reference cavities, isolators, modulators and frequency shifters, limiting their portability, scalability and manufacturability. Fully integrating a stabilized laser on-chip without sacrificing performance or versatility has remained elusive.",
+   "ozet_tr": "Ultra düşük gürültülü stabilize lazerler, hassas kuantum teknolojileri1,2, optik saatler3,4, mikrodalga ve milimetre dalga üretimi5,6, yerçekimsel7 ve fiber algılama8 ve tutarlı iletişim9 için temel bir araçtır. Mevcut sistemler hat genişliğini, frekans gürültüsünü ve dalga boyunu uyarlama konusunda olağanüstü performans ve esneklik sunar, ancak ayrı lazerler, referans boşlukları, izolatörler, modülatörler ve frekans kaydırıcılar dahil olmak üzere masaüstü toplu optik bileşenlere güvenir ve bunların taşınabilirliğini, ölçeklenebilirliğini ve üretilebilirliğini sınırlar. Performanstan veya çok yönlülükten ödün vermeden çip üzerinde stabilize edilmiş bir lazerin tamamen entegre edilmesi hala zor bir iş.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234964/",
+   "doi": "https://doi.org/10.1038/s41586-026-11487-3"
+  }
+ ]
+}
