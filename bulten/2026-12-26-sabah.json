@@ -1,0 +1,641 @@
+{
+ "tarih": "2026-12-26",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı",
+   "ozet": "Irak’taki İran destekli Şii milis gücü Ketaib Hizbullah, ABD’nin Irak’a yönelik son saldırısına misilleme olarak Kuveyt’teki bir Amerikan askeri üssüne saldırı düzenlediklerini açıkladı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri/4171382"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/iraktaki-iran-destekli-ketaib-hizbullahtan-kuveytteki-abd-ussune-saldiri-43427385"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/son-dakika-kuveyt-teki-abd-de-ussune-saldiri-p393738"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/dunya/kuveyt-teki-abd-ussune-saldiri-2568144"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Mersin'de 4 kişilik aile evde ölü bulundu",
+   "ozet": "Mersin'in Çamlıyayla ilçesinde sobadan sızan karbonmonoksit gazından zehirlendikleri değerlendirilen çift ve 2 çocuğu hayatını kaybetti.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786921/haber/mersinde-4-ki%C5%9Filik-aile-evde-%C3%B6l%C3%BC-bulundu"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/camliyayla-da-4-kisilik-aile-sobadan-sizan-gazdan-oldu-3937907"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/yasam/mersinde-komur-sobasi-faciasi-4-kisilik-aile-evlerinde-olu-bulundu-7729608"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Finlandiya: Hava sahamıza giren cisim büyük olasılıkla Rus füzesiydi",
+     "ozet": "Finlandiya'ya ait bir savaş uçağı, çarşamba günü ülkenin doğudaki Rusya sınırından hava sahasına giren bir hava cismini, ülkenin orta kesimlerinde düşürdü.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/25/finlandiya-hava-sahamiza-giren-cisim-buyuk-olasilikla-rus-fuzesiydi"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGlUNzNuaXpCOF9vX0sycjRqaWpmWkdvcUZkdl8wZVdMdm05SEtYUndRT3NiaUxjZVlJd2tfVnNlSTJvdU1FaUtNNTM5aGlxYmRUY211TE9fc3Uzdkh0eDRId0pXOVZFc1phU3NtOGJseVM1MDBycUhDTkZ0dUlKRmEwanVtQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Beykoz Belediyesi davasında Köseler'in Sayıştay denetçisi talebi reddedildi",
+     "ozet": "Beykoz Belediye Başkanı Alaattin Köseler'in de aralarında bulunduğu 4'ü tutuklu 41 sanığın yargılandığı davanın dokuzuncu duruşmasında, bilirkişi heyetine Sayıştay denetçisi dahil edilmesi talebi…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786918/haber/beykoz-belediyesi-davas%C4%B1nda-k%C3%B6selerin-say%C4%B1%C5%9Ftay-denet%C3%A7isi-talebi-reddedildi"
+      },
+      {
+       "ad": "Medyascope",
+       "link": "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/"
+      }
+     ]
+    },
+    {
+     "baslik": "Galatasaray'da Dursun Özbek'ten Victor Osimhen ve transfer açıklaması!",
+     "ozet": "Galatasaray Spor Kulübü Başkanı Dursun Özbek, mali durum, transfer gündemi ve daha birçok konu hakkında önemli açıklamalarda bulundu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/galatasarayda-dursun-ozbekten-victor-osimhen-ve-transfer-aciklamasi-43427301"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZGb3g1OUhCM3pMWkRmVEFFam1vLWF1WVdweFhKU0FMeUVoOV9UNXlzWmZ3SE54YmVzYUtLZUdIcTZCVm82emxWa1cySTVqTkNDVWxDOURVX0dTMldPMWZhOUlydUQxZjJMVGRVa3RGZnFtTTl3Z1ZhZEVhNDZVeldoMmw1MnU5MVVfaFlRU3pPeUFaQzVscUtBTFZ0YWlUU0ZNRTY4U3BOYTQ4Y0dNVXZhekM?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İletişim Başkanı Duran, İstanbul'da medya temsilcileriyle bir araya geldi: S-400 ve F-35 önemli bir aşamada",
+     "ozet": "İletişim Başkanı Burhanettin Duran, İstanbul'da medya temsilcilerine yaptığı açıklamada, \"ABD ile ilişkilerde yoğun bir gündem var. S-400, F-35 ve CAATSA konusunda önemli gelişmeler ortaya çıktı.…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-s-400-f-35-ve-caatsa-konusunda-onemli-gelismeler-ortaya-cikti-43426986"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/25/iletisim-baskani-durandan-f-35-aciklamasi-s-400-f-35-caatsada-onemli-gelisme-var"
+      }
+     ]
+    },
+    {
+     "baslik": "Merih Demiral'dan Fenerbahçe açıklaması!",
+     "ozet": "Suudi Arabistan ekiplerinden Al Ahli'de forma giyen Merih Demiral, Fenerbahçe iddiaları hakkında açıklama yaptı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/merih-demiraldan-fenerbahce-aciklamasi-43427247"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/merih-demiral-dan-ht-spor-a-ozel-aciklamalar-fenerbahce-milli-takim-al-ahli-3937893"
+      }
+     ]
+    },
+    {
+     "baslik": "İmamoğlu'nun 'kişisel veri' davası ertelendi",
+     "ozet": "YÖK denetleme kurulu üyelerinin isimlerini açıkça paylaştığı iddialarıyla yargılanan Ekrem İmamoğlu'nun davası 28 Mayıs 2027'ye ertelendi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/imamoglunun-kisisel-veri-davasi-ertelendi-43426985"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZzFXZE1CSkNpc21ja2VBTUlGVVZXRnFfODJ6LVh0OUlCU3RYZzM3QVFCcE1UcGFySFg4aE1tM2Q3MktqNUhwOGlJcWJJZXdma0t4a1JXMGRUZUh0VFJ1bE1SbWxfQzc3Tl9EcUtJd3FSNXd5M1ZVVl9hVndybHUzekVnUlkzY1BWUjk1T1VNa3NjdndabVpwdWgzMXJwWm83TTFDSXE2RTNrdUY3N05qTC1IY0VqRFcwZlY0SU94cU1hLV9MX1ppcE15bGNuRnlJeEZCZmhnRVlVRnF3MEs4a0xSWFJJRnN6Rnc1cDNqUFA1TXZhLUhqaTZ5bjl6R3B6UHc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "SON DAKİKA | Ziraat Türkiye Kupası'nda dev eşleşmeler! Son 16 turu kuraları çekildi",
+     "ozet": "Turkuvaz Medya ekranlarında yayınlanan Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri belli oldu. Devamı için tıklayınız",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/spor/futbol/2026/12/25/canli-ziraat-turkiye-kupasinda-kura-vakti-son-16-turu-eslesmeleri-netlesiyor"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUlFTblVYSFhMeDE1X0lpRWVfTTlVdHVDbzlZck5zQU5Zd19QdllKSTlKb1NTdkZ3cDZWby04R3M1UVl2eUxXamRDT1lIVGd0TWRQdmFiTzBNSnE2d2NUalgxSk1CZ3dsb0tXR3Y2T05TdGMzUjlhYktZMktnXzMxZEFnMzNXc3Z0R1l2WGJ6OXpXemp4dld0dDgtcDE2cDlVQmlodXZSU19hcXZlVmdkcHdsVjNGSmY5bG56LWJkSFBCdmxz?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Sudan's military and rival RSF battle near Ethiopian border",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "baslik": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+      }
+     ]
+    },
+    {
+     "baslik": "Sydney records coldest Christmas in 14 years",
+     "ozet": "Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+      }
+     ]
+    },
+    {
+     "baslik": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "ozet": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/international/article/2026/12/25/kinshasa-floods-leave-at-least-115-dead-in-dr-congo_6812866_4.html"
+      }
+     ]
+    },
+    {
+     "baslik": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Sanayi ve Teknoloji Bakanı Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır",
+     "ozet": "Bakan Kacır \"Avrupa'nın Türkiye ile arasına mesafe koyarak rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır. AB…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir/4171227"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-abye-net-mesaj-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-852234"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+     "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/sektorler/tarim/bakan-yumakli-duyurdu-ciftcilerin-hesaplarina-yatirilacak-haberi-852230"
+      }
+     ]
+    },
+    {
+     "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+     "ozet": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi/4170879"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-3798887"
+      }
+     ]
+    },
+    {
+     "baslik": "IEA Başkanı Birol, elektrik çağının öne çıkan ham maddesi olarak bakırı gösterdi",
+     "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, elektrik çağının kritik ham maddesinin bakır olduğunu belirterek, bu metalde yetersiz yatırım nedeniyle gelecek yıllarda arz sıkıntısı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrik-caginin-one-cikan-ham-maddesi-olarak-bakiri-gosterdi/4170696"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/uea-baskani-birol-dan-elektrik-caginda-bakir-vurgusu-3798824"
+      }
+     ]
+    },
+    {
+     "baslik": "Toyota Türkiye CEO'su Bozkurt'tan Avrupa'nın üretim ekosisteminde Türkiye'nin konumunun korunması çağrısı",
+     "ozet": "Toyota Türkiye CEO'su Bozkurt, Türkiye'nin \"Made in Europe\" dışında bırakılmasının ihracatın yanı sıra yeni model ve üretim yatırımlarını da etkileyebileceğini, ülkenin Avrupa üretim ekosistemindeki…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/toyota-turkiye-ceosu-bozkurttan-avrupanin-uretim-ekosisteminde-turkiyenin-konumunun-korunmasi-cagrisi/4170692"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/dunya-hashtag/avrupanin-yeni-rotasi-turkiyenin-yol-ayrimi-mi-haberi-852240"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Milli Muharip Uçak KAAN'a TÜBİTAK imzası",
+     "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Milli Muharip Uçağı KAAN'ın geliştirilmesinde Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) enstitülerinin üstlendiği kritik…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-muharip-ucak-kaana-tubitak-imzasi/4171392"
+      }
+     ]
+    },
+    {
+     "baslik": "DENEYAP Kış Okulu'na başvurular 4 Ocak 2027'ye kadar yapılabilecek",
+     "ozet": "Sanayi ve Teknoloji Bakanlığı, DENEYAP Kış Okulu'na başvurular için son tarihin 4 Ocak 2027 olduğunu bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336"
+      }
+     ]
+    },
+    {
+     "baslik": "İngilizlerin yüzde 60'ı akıllı gözlük kullanımından rahatsız oluyor",
+     "ozet": "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız olduğunu belirtti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325"
+      }
+     ]
+    },
+    {
+     "baslik": "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor",
+     "ozet": "Yapay zeka şirketlerinin modellerini eğitmek için milyonlarca kitabı satın alarak dijitalleştirmesi ve ardından fiziksel kopyalarını imha etmesi, kültürel mirasın korunması, telif hakları ve bilginin…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor/4170883"
+      }
+     ]
+    },
+    {
+     "baslik": "Türk savunma sanayisi 2026'da yeni başarılara imza attı",
+     "ozet": "Türk savunma sanayisi 2026 yılını, geliştirme süreçleri tamamlanan sistemlerin seri üretime ve envantere girdiği bir yıl olarak tamamladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-savunma-sanayisi-2026da-yeni-basarilara-imza-atti/4170701"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
+     "ozet": "Peter McKenna, from Preston, says the Christmas films recognise those who \"make Christmas possible\".",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Kulüpler Birliği Vakfı, İstanbul'da toplandı",
+     "ozet": "Kulüpler Birliği Vakfı 2026 yılının son toplantısını yaptı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/kulupler-birligi-vakfi-istanbulda-toplandi/4171123"
+      }
+     ]
+    },
+    {
+     "baslik": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
+     "ozet": "İngiltere Premier Lig ekiplerinden Aston Villa, Arjantinli futbolcu Emiliano Buendia ile sözleşme yeniledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941"
+      }
+     ]
+    },
+    {
+     "baslik": "Usta satranç oyuncuları, İstanbul'daki Dünya Hızlı ve Yıldırım Şampiyonası'nda hamle yapacak",
+     "ozet": "Dünya Hızlı ve Yıldırım Satranç Şampiyonası, 26-30 Aralık tarihlerinde İstanbul'da düzenlenecek.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/usta-satranc-oyunculari-istanbuldaki-dunya-hizli-ve-yildirim-sampiyonasinda-hamle-yapacak/4170920"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Cumhurbaşkanlığı Senfoni Orkestrası CSO Ada Ankara'da \"Yeni Yıl Özel Konseri\" verdi",
+     "ozet": "Cumhurbaşkanlığı Senfoni Orkestrası'nın DenizBank Konserleri kapsamında düzenlenen \"Yeni Yıl Özel Konseri\" CSO Ada Ankara'da sanatseverlerle buluştu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/cumhurbaskanligi-senfoni-orkestrasi-cso-ada-ankarada-yeni-yil-ozel-konseri-verdi/4171346"
+      }
+     ]
+    },
+    {
+     "baslik": "Yazar Ümit Meriç, AA Akademi'de babası Cemil Meriç'in düşünce mirasını anlattı",
+     "ozet": "Anadolu Ajansı (AA) Akademi tarafından düzenlenen Kitap Kulübü etkinliğinde, yazar, mütercim ve düşünür Cemil Meriç'in \"Bu Ülke\" adlı eseri, kızı yazar ve sosyolog Prof. Dr. Ümit Meriç'in katılımıyla…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/yazar-umit-meric-aa-akademide-babasi-cemil-mericin-dusunce-mirasini-anlatti/4171343"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43230678",
+   "baslik_en": "Smad1 Protects the Remodeling Infarcted Heart, Stimulating a Fibrosis-Restraining Myofibroblast Subpopulation.",
+   "baslik_tr": "Smad1 Protects the Remodeling Infarcted Heart, Stimulating a Fibrosis-Restraining Myofibroblast Subpopulation.",
+   "dergi": "Circulation",
+   "yazarlar": [
+    "Hanna A",
+    "Huang S",
+    "Alieva P",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "BACKGROUND: In the infarcted heart, TGF-β (transforming growth factor-β)-mediated activation of reparative fibroblasts involves Smad3 and protects against rupture and adverse remodeling. Although fibroblast Smad1 is also activated by TGF-β superfamily members, its role in cardiac repair, remodeling, and fibrosis is unknown. METHODS: We investigated the role of fibroblast Smad1 in cardiac repair using mice with myofibroblast-specific Smad1 deletion subjected to myocardial infarction, assessing cardiac function and fibrosis through echocardiography and deep learning-based morphometry.",
+   "ozet_tr": "BACKGROUND: In the infarcted heart, TGF-β (transforming growth factor-β)-mediated activation of reparative fibroblasts involves Smad3 and protects against rupture and adverse remodeling. Although fibroblast Smad1 is also activated by TGF-β superfamily members, its role in cardiac repair, remodeling, and fibrosis is unknown. METHODS: We investigated the role of fibroblast Smad1 in cardiac repair using mice with myofibroblast-specific Smad1 deletion subjected to myocardial infarction, assessing cardiac function and fibrosis through echocardiography and deep learning-based morphometry.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43230678/",
+   "doi": "https://doi.org/10.1161/CIRCULATIONAHA.125.078965"
+  },
+  {
+   "pmid": "43234962",
+   "baslik_en": "A neural clock underlying an auditory memory.",
+   "baslik_tr": "A neural clock underlying an auditory memory.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Bahle AH",
+    "Fiete IR",
+    "Fee MS"
+   ],
+   "tur": "",
+   "ozet_en": "Songbirds acquire their songs through a process reminiscent of speech acquisition in humans1-5. Juvenile birds form a memory of an adult tutor song and gradually refine their own vocalizations to produce a song imitation. The mechanisms that underlie the formation of this memory and its recall during vocal practice are unknown. During adult singing, neurons in the premotor nucleus HVC produce sparse sequences of activity6-8, and focal HVC cooling slows the song9. This effect suggests that HVC functions as a motor clock. However, HVC also has a crucial but unknown role in forming the tutor song memory10. Here we propose that HVC also acts as a clock for this auditory memory11-14.",
+   "ozet_tr": "Songbirds acquire their songs through a process reminiscent of speech acquisition in humans1-5. Juvenile birds form a memory of an adult tutor song and gradually refine their own vocalizations to produce a song imitation. The mechanisms that underlie the formation of this memory and its recall during vocal practice are unknown. During adult singing, neurons in the premotor nucleus HVC produce sparse sequences of activity6-8, and focal HVC cooling slows the song9. This effect suggests that HVC functions as a motor clock. However, HVC also has a crucial but unknown role in forming the tutor song memory10. Here we propose that HVC also acts as a clock for this auditory memory11-14.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234962/",
+   "doi": "https://doi.org/10.1038/s41586-026-11469-5"
+  },
+  {
+   "pmid": "43234967",
+   "baslik_en": "Creating spin-squeezed states of molecules trapped in optical tweezers.",
+   "baslik_tr": "Creating spin-squeezed states of molecules trapped in optical tweezers.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Holland CM",
+    "Welsh CL",
+    "Lu Y",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Polar molecules are a promising platform for quantum-enhanced sensing and precision tests of fundamental physics1, owing to their long-range dipolar interactions2-4, broad sensitivity to electromagnetic fields5-7 and sensitivity to physics beyond the Standard Model8-11. However, creating metrologically useful entangled states of molecules has remained elusive. Here we report the observation of a class of these states-spin-squeezed states12,13-in polar CaF molecules trapped in an optical tweezer array14,15. The spin degree of freedom is encoded in rotational levels that are directly coupled by dipolar exchange interactions.",
+   "ozet_tr": "Polar molecules are a promising platform for quantum-enhanced sensing and precision tests of fundamental physics1, owing to their long-range dipolar interactions2-4, broad sensitivity to electromagnetic fields5-7 and sensitivity to physics beyond the Standard Model8-11. However, creating metrologically useful entangled states of molecules has remained elusive. Here we report the observation of a class of these states-spin-squeezed states12,13-in polar CaF molecules trapped in an optical tweezer array14,15. The spin degree of freedom is encoded in rotational levels that are directly coupled by dipolar exchange interactions.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234967/",
+   "doi": "https://doi.org/10.1038/s41586-026-11481-9"
+  }
+ ]
+}
