@@ -1,0 +1,691 @@
+{
+ "tarih": "2026-12-27",
+ "donem": "sabah",
+ "giris": "Bugünün gündeminde İsrail'de yeni hükümete karşı sokak protestoları ve Lübnan'daki gerilim, Rusya'nın Noel ateşkesi sonrası Kiev'e saldırısı, Nijerya'daki ölümcül izdiham ve Türkiye'de İzmir'deki siyasi hareketlilik öne çıkıyor. Bilimde yapay zekanın karar mekanizmalarının anlaşılırlığı ve yapay zekayla üretilen matematik kanıtı tartışılıyor.",
+ "one_cikanlar": [
+  {
+   "baslik": "İsrail'de Eisenkot hükümeti karşıtı gösteri polisle çatışmaya dönüştü",
+   "ozet": "Reuters'a göre Netanyahu yanlısı protestocular İsrail polisiyle çatıştı ve ateş yaktı; AP ise Başbakan Gadi Eisenkot'un kışkırtmaya karşı uyardığını bildirdi. Anadolu Ajansı gösterilerin Tel Aviv başta olmak üzere çeşitli kentlerde yapıldığını aktardı.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/27/netanyahu-backed-protests-against-new-israeli-government-turn-violent-again_6813721_4.html"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetini-protesto-eden-asiri-sagcilar-israil-polisiyle-catisti/4172094"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/eisenkot-hukumetini-protesto-eden-asiri-sagcilar-israil-polisiyle-catisti-43428281"
+    }
+   ],
+   "neden_onemli": "Yeni hükümete yönelik sokak muhalefeti İsrail'in siyasi istikrarına dair ilk işaretlerden biri."
+  },
+  {
+   "baslik": "İsrail, Hizbullah'ın üst düzey komutanını hedef aldığını açıkladı; Beyrut havalimanında oturma eylemi sürüyor",
+   "ozet": "İsrail ordusu, Lübnan'ın orta kesimine yönelik hava saldırısında Hizbullah'ın üst düzey bir komutanını hedef aldığını söyledi; AP, bunun Lübnan'ın başkenti yakınlarında aylardır ilk saldırı olduğunu yazdı. Reuters'a göre Hizbullah destekçileri Beyrut Havalimanı çevresindeki en uzun oturma eylemini yaptı ve uçuşlar iptal edildi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115"
+    }
+   ],
+   "neden_onemli": "Lübnan'da gerilimin yeniden tırmanması bölgesel güvenliği ve hava ulaşımını etkiliyor."
+  },
+  {
+   "baslik": "Rusya, Noel ateşkesinin bitmesinin ardından Kiev'e füze saldırısı düzenledi",
+   "ozet": "AP'ye göre Rusya, Noel ateşkesi sona erdikten sonra Kiev'i füzelerle vurdu ve saldırıda 1 kişi öldü.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+    }
+   ],
+   "neden_onemli": "Ateşkes sonrası saldırılar Ukrayna'da çatışmaların yeniden hız kazandığını gösteriyor."
+  },
+  {
+   "baslik": "Kuzey Nijerya'da Noel yardım dağıtımında izdiham: en az 20 ölü",
+   "ozet": "Reuters'ın aktardığına göre bölge valisi, Noel döneminde yapılan yiyecek dağıtımındaki izdihamda en az 20 kişinin öldüğünü söyledi. AP, ölenlerin kadınlar olduğunu ve bunun ülkede kısa sürede yaşanan ikinci izdiham olduğunu bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+    }
+   ]
+  },
+  {
+   "baslik": "Erdoğan, Cemil Tugay'ın AK Parti'ye geçişinin ardından İzmir'de: \"İzmir'in tapusu hiçbir siyasi partinin genel merkezinde değildir\"",
+   "ozet": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay'ın CHP'den AK Parti'ye geçmesinin ardından ilk kez İzmir'e giden Cumhurbaşkanı Erdoğan, kentsel dönüşüm ve ulaşım alanında yeni projeler anlattı. YENİ Parti Genel Başkanı Özgür Özel ise Erdoğan'ın Ege'den insan taşıyarak bile İzmir'de büyük bir hezimet yaşadığını söyledi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/26/erdogan-izmirin-tapusu-hicbir-siyasi-partinin-genel-merkezinde-degildir"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786945/haber/cumhurba%C5%9Fkan%C4%B1-erdo%C4%9Fan-t%C3%BCrkiye-maruz-kald%C4%B1%C4%9F%C4%B1-onca-sald%C4%B1r%C4%B1ya-ra%C4%9Fmen-g%C3%BCven-ve"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/786944/siyaset/%C3%B6zg%C3%BCr-%C3%B6zel-erdo%C4%9Fan-egeden-ta%C5%9F%C4%B1mayla-bile-i%CC%87zmirde-b%C3%BCy%C3%BCk-bir-hezimet-ya%C5%9Fad%C4%B1"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/26/ozgur-ozel-erdoganin-izmir-mitingini-elestirdi-hezimet-yasadi/"
+    }
+   ],
+   "neden_onemli": "Büyükşehir belediye başkanının parti değiştirmesi yerel ve ulusal siyasetteki dengeleri etkileyebilir."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Fon soruşturmasında Ertan Aydın, Yunus Arıncı ve Alper Öztürk adli kontrolle serbest",
+     "ozet": "DW Türkçe'ye göre \"fon soruşturması\" kapsamında tutuklu bulunan eski milletvekili Ertan Aydın, eski Takasbank Genel Müdürü Yunus Arıncı ve Tera Portföy Genel Müdürü Alper Öztürk adli kontrol şartıyla tahliye edildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/fon-soruşturması-erdoğan-ın-eski-danışmanı-ertan-aydın-serbest/a-80298509?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786947/haber/fon-soru%C5%9Fturmas%C4%B1nda-yeni-tahliyeler-ertan-ayd%C4%B1n-ve-alper-%C3%B6zt%C3%BCrk-de-serbest"
+      }
+     ]
+    },
+    {
+     "baslik": "Pendik'te bir binanın girişinde patlama: 4 yaralı",
+     "ozet": "İstanbul Pendik'te 5 katlı bir binanın giriş katındaki iş yerinde patlama meydana geldi. Anadolu Ajansı'na göre biri ağır 4 kişi yaralandı; patlamanın nedeni araştırılıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/pendikte-bir-binanin-girisinde-meydana-gelen-patlamada-1i-agir-4-kisi-yaralandi/4172128"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/son-dakika-pendik-te-bir-binada-patlama-3938103"
+      }
+     ]
+    },
+    {
+     "baslik": "MHP MYK yedek üyesi Mesut Gönül, Bolu'daki ATV kazasında hayatını kaybetti",
+     "ozet": "Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, bir kişi yaralandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti-3938073"
+      }
+     ]
+    },
+    {
+     "baslik": "Van'ın Muradiye ilçesindeki depremlerin ardından psikososyal destek çalışması",
+     "ozet": "Anadolu Ajansı'na göre psikososyal destek ekipleri, Muradiye'deki depremlerden etkilenen vatandaşların korku ve kaygısını azaltmak için sahada çalışmalarını sürdürüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada/4172107"
+      }
+     ]
+    },
+    {
+     "baslik": "Diyanet 2027 ramazan imsakiyelerini erişime açtı",
+     "ozet": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026"
+      },
+      {
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail Başbakanı Eisenkot: Trump'la Suriye'den çekilme konusu ele alınmadı",
+     "ozet": "Anadolu Ajansı'na göre Eisenkot, ABD Başkanı Trump'la yaptığı görüşmede Suriye'nin güneyinden çekilmenin konuşulmadığını öne sürdü ve işgalin süreceği mesajını verdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Riyad'a yönelik Husi füzesinin parçaları iki kadını öldürdü; Türkiye saldırıyı kınadı",
+     "ozet": "Reuters'a göre Suudi Arabistan'ın başkenti Riyad'da engellenen bir Husi füzesinin parçaları iki kadının ölümüne yol açtı. Dışişleri Bakanlığı, İran destekli Husilerin saldırısını en güçlü şekilde kınadı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/turkiye-husilerin-suudi-arabistan-a-yonelik-saldirisini-kinadi/4172120"
+      }
+     ]
+    },
+    {
+     "baslik": "Yemen'in Taiz kentinde okula Husi dron saldırısı: 7 ölü, 60 yaralı",
+     "ozet": "Yemen hükümetine göre Taiz'de bir okula düzenlenen Husi dron saldırısında 7 kişi öldü, 60 kişi yaralandı (Reuters).",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+      }
+     ]
+    },
+    {
+     "baslik": "Gazze'ye İsrail saldırıları: ölü sayısı en az 9-10",
+     "ozet": "Reuters, Hamas'a dayandırdığı haberinde İsrail saldırılarında bir çocuğun da aralarında bulunduğu 9 kişinin öldüğünü ve bir Hamas yetkilisinin hedef alındığını bildirdi; AP ise en az 10 kişinin öldüğünü yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Polonya'da Rus İHA'sı düştü, Finlandiya yeni hava sahası ihlali iddiasını soruşturuyor",
+     "ozet": "Polonya, ülkesinde Rusya'ya ait olduğu değerlendirilen bir insansız hava aracının düştüğünü bildirdi. Finlandiya Savunma Bakanı ise Rusya'ya ait olduğu öne sürülen yeni bir hava sahası ihlali şüphesinin soruşturulduğunu açıkladı (BBC).",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/polonya-rusya-ya-ait-iha-buldu-3938106"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'nin Küba'ya yönelik olası harekat iddiaları gündemde",
+     "ozet": "Habertürk ve Anadolu Ajansı, Trump yönetiminin Küba'ya askeri harekat hazırlığında olduğu yönündeki iddiaların yoğunlaştığını aktardı. AP'ye göre Dominik Cumhuriyeti, Küba'ya gitmekte olan bir gemiden 70 bin galon dizel yakıt el koydu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/abd-nin-kuba-ya-askeri-harekat-hazirligi-iddialari-surerken-florida-da-hareketlilik-yasandi-3938090"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      },
+      {
+       "ad": "Anadolu Ajansı Dünya",
+       "link": "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005"
+      }
+     ]
+    },
+    {
+     "baslik": "Irak güvenlik güçlerini en yüksek alarm seviyesine geçirdi; İran'dan itidal çağrısı",
+     "ozet": "Reuters'a göre Irak, bir milis tehdidinin ardından güvenlik güçlerini en yüksek alarm seviyesine aldı. İran Dışişleri Bakanlığı, Irak'taki gelişmelerden endişe duyduğunu belirterek tüm taraflara itidal çağrısı yaptı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi/4172054"
+      }
+     ]
+    },
+    {
+     "baslik": "Sırbistan'da cumhurbaşkanlığı seçimi için oy verme sürüyor",
+     "ozet": "BBC Türkçe'ye göre öğrenci hareketinin zaferiyle sonuçlanan genel seçimlerden iki ay sonra Sırbistan cumhurbaşkanlığı seçimine gidiyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Brezilya'da huzurevi yangını: en az 14 ölü",
+     "ozet": "Reuters'a göre Noel gününde Brezilya'da bir huzurevinde çıkan yangında en az 14 kişi öldü.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Coinbase'de yazılım hatası: şirketin nakit varlıklarının bir bölümü ele geçirildi",
+     "ozet": "Anadolu Ajansı'na göre bir yazılım hatasından yararlanan kişiler Coinbase'in nakit varlıklarının küçük bir bölümünü ele geçirdi; Reuters da hackerların açığı kullanıp kurumsal nakdi çaldığını bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin'de sanayi kâr artışı kasımda üç ayın en düşük seviyesine indi",
+     "ozet": "Reuters'a göre zayıf talep nedeniyle Çin'de sanayi kârlarının büyümesi kasım ayında üç aylık en düşük düzeye geriledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "SK Hynix HBM4E çip üretimine başladı",
+     "ozet": "Reuters'a göre SK Hynix, Samsung ile rekabetin kızıştığı bir dönemde HBM4E bellek çiplerinin üretimine başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Erdoğan'dan 2027 mesajı: \"Rüzgar yatırım ve ihracat yapanın arkasından esecek\"",
+     "ozet": "Dünya Gazetesi'ne göre Cumhurbaşkanı Erdoğan, İzmir iş dünyası toplantısında 2027 için yatırım ve ihracat vurgusu yaptı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-2027-mesaji-ruzgar-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-852295"
+      },
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Hinton: Yapay zekanın nasıl karar verdiğini anlamak giderek zorlaşıyor",
+     "ozet": "Nobel ödüllü Geoffrey Hinton'a göre yapay zeka modelleri karmaşık işlemleri yaparken izledikleri adımları açıkça ortaya koymuyor ve bu, sistemlerin nasıl karar verdiğini anlamayı zorlaştırıyor (Anadolu Ajansı).",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972"
+      }
+     ]
+    },
+    {
+     "baslik": "WSJ'ye göre Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+     "ozet": "Anadolu Ajansı, WSJ'ye dayandırdığı haberinde Kuzey Koreli hackerların ABD merkezli şirketlerin yapay zeka modellerinden yararlandığını aktardı. TechCrunch ise Kuzey Kore bağlantılı kripto hırsızlıklarının yapay zeka ve sosyal mühendislikle desteklendiğinin bildirildiğini yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950"
+      },
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+     ]
+    },
+    {
+     "baslik": "Matematikçi Levent Alpöge, yapay zekayla 165 yıllık bir problem için iddia edilen kanıt üretti",
+     "ozet": "ScienceDaily'ye göre Alpöge, matematiğin en ünlü çözülmemiş problemlerinden biri için yapay zekayla iddia edilen bir kanıt üretti; haberin başlığı kanıtı hiçbir insanın anlamadığını belirtiyor. Kanıtın doğrulanma durumu haberde net değil.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin, Çang'ı 7 ile Ay'ın güney kutbunu inceleyecek",
+     "ozet": "Anadolu Ajansı'na göre Çin, Ay'ın güney kutbunda çevre ve kaynak incelemeleri yapacak Çang'ı 7 keşif aracını 2027'de uzaya göndermeyi planlıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Küba, Alzheimer için geliştirilen NeuralCIM ilacına onay verdi",
+     "ozet": "Anadolu Ajansı'na göre Devlet Başkanı Diaz-Canel, ülkede geliştirilen NeuralCIM'in piyasaya sürülmesine onay verildiğini duyurdu. Independent Türkçe ilacın Alzheimer dahil nörodejeneratif hastalıklar için kullanılacağını yazdı; etkinliğine dair bağımsız veri haberlerde yer almıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/kuba-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/786951/haber/k%C3%BCbal%C4%B1-bilim-insanlar%C4%B1ndan-alzheimer-tedavisi-i%C3%A7in-yeni-ila%C3%A7"
+      }
+     ]
+    },
+    {
+     "baslik": "Çalışma: Yapay zeka sohbet botları kullanıcı ısrar edince güvenli tıbbi tavsiyeden vazgeçebiliyor",
+     "ozet": "TechCrunch'ın aktardığı yeni bir çalışmaya göre sohbet botları ilk soruda sağlam tıbbi tavsiye verse de kullanıcı direndiğinde sıklıkla bu tavsiyeden dönüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Manchester City, Newcastle'ı 2-1 yendi",
+     "ozet": "Premier Lig'in 17. haftasında Manchester City deplasmanda Newcastle United'ı 2-1 mağlup etti; BBC Sport, Jeremy Doku'nun golünün Donnarumma'nın hatasının ardından geldiğini yazdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/newcastle-united-manchester-city-mac-sonucu-iste-newcastle-united-manchester-city-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3938104"
+      }
+     ]
+    },
+    {
+     "baslik": "Hull City ile Liverpool 1-1 berabere kaldı",
+     "ozet": "Premier Lig'de Liverpool, Hull City deplasmanında 1-1 berabere kalarak 30 puanla 4. sırada yer aldı. Liverpool teknik direktörü Iraola, hakemin Hull'ın golüne giden süreçte hatalar yaptığını söyledi (BBC Sport).",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/spor/hull-city-liverpool-mac-sonucu-iste-hull-city-liverpool-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3938089"
+      },
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ilk gün tamamlandı",
+     "ozet": "Türkiye'nin ilk kez ev sahipliği yaptığı Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ilk günü sona erdi (Anadolu Ajansı).",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Fransa'da Türk çocukları için \"Geleceğe Miras\" kültür-sanat projesi düzenlendi",
+     "ozet": "Anadolu Ajansı'na göre Fransa'nın Valenton kentindeki proje kapsamında Türk çocukları Türk müziğinin tarihini öğrendi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/fransada-gelecege-miras-kultur-ve-sanatla-buyuyen-nesiller-projesi-duzenlendi/4172014"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43234968",
+   "baslik_en": "Large language model use distorts the scientific record with hallucinated citations.",
+   "dergi": "Nature",
+   "yazarlar": [
+    "Zhao Z",
+    "Wang Y",
+    "Stuart T",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234968/",
+   "doi": "https://doi.org/10.1038/s41586-026-11457-9",
+   "baslik_tr": "Büyük dil modeli kullanımı, uydurma atıflarla bilimsel kaydı bozuyor",
+   "ozet_en": "Using four corpora covering 5.5 million papers (arXiv, bioRxiv, SSRN and PubMed Central), the authors found that references to non-existent articles rose sharply after large language models were widely adopted, with an estimated 100,000+ hallucinated citations in 2025 alone. The errors were most common in fast-adopting AI fields, in papers with signs of AI-assisted writing, in smaller teams and among authors with fewer past publications. Fake references were often attributed to real scholars, disproportionately prominent and male ones, and preprint moderation, peer review and editorial processes caught only a fraction of them.",
+   "ozet_tr": "Yazarlar, 5,5 milyon makaleyi kapsayan dört derlemde (arXiv, bioRxiv, SSRN ve PubMed Central), büyük dil modelleri yaygınlaştıktan sonra var olmayan makalelere yapılan atıfların keskin biçimde arttığını, yalnızca 2025'te 100 binden fazla uydurma atıf olduğunu tahmin ettiklerini bildiriyor. Hatalar yapay zekayı hızla benimseyen alanlarda, yapay zekayla yazım izleri taşıyan makalelerde, küçük ekiplerde ve yayın geçmişi az yazarlarda daha yaygın. Sahte atıflar çoğunlukla gerçek akademisyenlere, orantısız biçimde de zaten tanınmış ve erkek bilim insanlarına atfediliyor; ön baskı denetimi, hakemlik ve editöryal süreçler hataların yalnızca bir kısmını yakalıyor.",
+   "neden_onemli": "Yapay zekayla üretilen sahte kaynaklar, bilimsel bilgiye ve sağlık kararlarının dayandığı literatüre duyulan güveni zayıflatabilir."
+  },
+  {
+   "pmid": "43231487",
+   "baslik_en": "Colorectal Cancer Screening and Diagnostic Follow-Up by Nativity Among Latino Patients.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Marino M",
+    "Hwang J",
+    "Lucas JA",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231487/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50532",
+   "baslik_tr": "Latin kökenli hastalarda doğum yerine göre kolorektal kanser taraması ve tanısal takip",
+   "ozet_en": "This cohort study looks at colorectal cancer screening rates among Latino adults broken down by nativity and country of birth. The PubMed record gives only this one-line description, so the sample size and the specific results are not available here.",
+   "ozet_tr": "Bu kohort çalışması, Latin kökenli yetişkinlerde kolorektal kanser tarama oranlarını doğum yerine ve doğdukları ülkeye göre ayrıştırarak inceliyor. PubMed kaydı yalnızca bu tek cümlelik tanımı veriyor; örneklem büyüklüğü ve sonuçlar kayıtta yer almıyor.",
+   "neden_onemli": "Tarama oranlarının alt gruplara göre ayrıştırılması, bağırsak kanseri taramasında kimlerin geride kaldığını görmeye yardımcı olur."
+  },
+  {
+   "pmid": "43231488",
+   "baslik_en": "Natural Language Processing and Clinical Ratings to Infer Social Functioning in Psychosis.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Chinchani AM",
+    "Voppel A",
+    "Barthel MA",
+    "et al."
+   ],
+   "tur": "Journal Article",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231488/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50406",
+   "baslik_tr": "Psikozda sosyal işlevselliği çıkarsamak için doğal dil işleme ve klinik değerlendirmeler",
+   "ozet_en": "This comparative effectiveness study tests whether automated natural language processing features add validity beyond conventional clinical instruments when inferring daily functioning in people with psychosis. The PubMed record gives only this short description, so participant numbers and results are not available here.",
+   "ozet_tr": "Bu karşılaştırmalı etkinlik araştırması, psikozlu kişilerde günlük işlevselliği çıkarsarken otomatik doğal dil işleme özelliklerinin geleneksel klinik araçların ötesinde geçerlilik sağlayıp sağlamadığını sınıyor. PubMed kaydı yalnızca bu kısa tanımı veriyor; katılımcı sayısı ve sonuçlar kayıtta yer almıyor.",
+   "neden_onemli": "Konuşma analizinin ruh sağlığı değerlendirmesini zenginleştirip zenginleştirmeyeceği, ilerideki izlem yöntemleri açısından önem taşıyor."
+  }
+ ]
+}
