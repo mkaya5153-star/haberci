@@ -1,0 +1,630 @@
+{
+ "tarih": "2026-12-27",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Netanyahu yanlısı protestocular İsrail polisiyle çatıştı, yangın çıkardı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Sırbistan'da ölümcül fabrika patlamalarının ardından cumhurbaşkanlığı seçimi için oy kullanıldı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından yaptığı açıklamada, \"Kırsal ve merkez mahallelerinin tamamı bu bağlamda Muradiye 'Genel Hayata…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/son-dakika-muradiye-afet-bolgesi-ilan-edildi-3938144"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İsrail, Hizbullah'a yönelik saldırıları tırmandırırken doğu Lübnan'a da saldırı dalgası başlattı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cq700k8k0rxyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İsrail ordusu, grubun komutanını öldürdükten sonra Bekaa'da Hizbullah'ı vuracağını açıkladı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Küba'ya müdahale kapıda: Trump'tan dikkat çeken hamle",
+     "ozet": "ABD'nin Küba'ya yönelik askeri müdahale hazırlığında olduğu iddiaları güçlenirken ABD ordusunun bölgedeki hareketliliği arttı. Küba Devlet Başkanı Miguel Diaz-Canel, olası bir saldırıya karşı…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/dunya/kubaya-mudahale-kapida-trumptan-dikkat-ceken-hamle-43428435"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzktSTZ6dFpmVDVjRXlWaEZMRWhBazFPbG53RUZtY3BKUmw4MGt1ajBZM2QxbFNDaHpNNk4zdGhQUzVmUlhiT0RRODltUmdQcHFxWFMxSXZYR3R0MndDVnBxVVAtcjJETF9Kdmh3X3Qtaml6YXY5OUdseXpDTS1DRlhFRC10ajJ3b05MMS1PVFh0TGtCN2N2Qw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye’de arkeoloji seferberliği: Bir yılda 795 kazı ve araştırma",
+     "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelinde 2026 yılında 795 arkeolojik kazı ve araştırma gerçekleştirdiklerini, müzelere 11 bin 300 eser kazandırdıklarını açıkladı. Cumhuriyet…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/turkiyede-arkeoloji-seferberligi-bir-yilda-795-kazi-ve-arastirma-43428507"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/kultur-sanat/arkeoloji-seferberligi-bir-yilda-795-kazi-3938145"
+      }
+     ]
+    },
+    {
+     "baslik": "İran'dan füze üretimine ilişkin açıklama",
+     "ozet": "İran Cumhurbaşkanı Pezeşkiyan, 2027 yılı bütçe taslağına ilişkin yaptığı açıklamada, \"Füze ve İHA üretiminin kesintisiz sürmesini sağlayacak şekilde planlama yaptık\" dedi",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/iran-cumhurbaskani-fuze-ve-iha-uretiminin-kesintisiz-surmesini-saglayacak-sekilde-planlama-yaptik-3938149"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNUV0lNdncxSDFqNURHRlRZMGwxTUVtZWJnc3VJUk1KWGY2REpxUG5ERXAycUVoSjdsWkZIdkt0ZVh1cmI0NmxLb2UxM0dqT29aV0lPMjV2UEZKTS0wQXh5X1R6SWZzVy1nQzVJaXhyNnJkTmdqNmlYRjdSZldRc21tU3RWZW14QnE5RmtPS25uN0d6VTFPOGNfaW4wTUFsd002S0R5aGViMnJJR0Y5RE02dWZiR2pDZ1NJNEFiYzBHV3JxNkdsMlBUblJRZ0ZIWTgw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
+     "ozet": "Kamerun’un başkenti Yaounde’de Fransız rap sanatçısı Tiakola’nın konserinde izdihamdan an az 10 kişi hayatını kaybederken çok sayıda kişi ise yaralandı. Kamerun İçişleri Bakanı Paul Atanga Nji’nin…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540"
+      },
+      {
+       "ad": "Sözcü",
+       "link": "https://www.sozcu.com.tr/israil-de-gerilim-catismaya-donustu-cok-sayida-gozalti-ve-yarali-var-p393940"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+      }
+     ]
+    },
+    {
+     "baslik": "Emeklilik kararını açıklamıştı: Tolgay Arslan'ın yeni görevi belli oldu",
+     "ozet": "Temmuz ayında futbolu bırakan Tolgay Arslan, Almanya 3. Lig ekiplerinden SV Waldhof Mannheim'ın sportif işlerden sorumlu genel müdürü oldu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/emeklilik-kararini-aciklamisti-tolgay-arslan-in-yeni-gorevi-belli-oldu-2568436"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1vVGc4aHJra1JaTUFiQ212ZU81U1dvblllY01Dc3I3MGJsd1ItREVqUXZNN1hZOTVjeFNjWXZxdE1aQW16TmhjS2ZsWExFX2JOQWRBdzRWaW5VT1lIUE13TVJNN1hCZ18wN2hmLTlLRFpHc19WcGJPNnpnUG56WUZrODFtdUZQY0JWdlZGalVPUm1TOFgxWV9HNDFwWmZDdGRsYXZnQ3JJbXhvMWp1dEQzdjFKSTVNd09BQw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Acun Ilıcalı'dan yeni transfer hedefi için ipucu: '100 milyon olabilecek bir potansiyeli var'",
+     "ozet": "Hull City'nin sahibi Acun Ilıcalı, ismini açıklamadığı genç bir futbolcuyla görüştüğünü belirterek oyuncunun 100 milyon Euro değerine ulaşabilecek potansiyeli olduğunu söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/acun-ilicali-dan-yeni-transfer-hedefi-icin-ipucu-100-milyon-olabilecek-bir-potansiyeli-var-2568419"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaTdXSkNZVGdQRWJHS0JVNVdYZTR2c05wcFNSRWJsQjdwQ0V1NnRCb3NkYXFYZ2c0bVNhWGtmTVlZNWpXQTJhQVZSMy0tdVRJTmxnNzRKNE1ObEdhMUZVSnBWMnB5OWdpQ0s2aHAtNGRwVEtWY08yVnJsbUpYMW1rU29Xa1ZPcGhvaUY0b0g4eGVabVBEaXRXYzFEU3lvUzhTS3V3bVlPV1c?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Antalya'da sağanak ve kar yağışı yaşamı olumsuz etkiledi",
+     "ozet": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar yağışı nedeniyle Korkuteli kara yolu ulaşıma kapandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/antalyada-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi/4172406"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Florida'da üç çocuk ve bir kadın bıçaklanarak öldürüldü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5"
+      },
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Maresca, hatalarla dolu Donnarumma'nın düşürülmesi gerekebileceğini kabul ediyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ19ZaFQyUWlzUklzTm40aWdOMW9WSnk5RlVYQWxVNlVGaXd1WS01SWV2X2lZemVlU2pxdE9uY1llX3RJLTkwZUxWTUptNml5QXdTRHI2Vl9JRkI0T0NQOTFna2owbjYwMnVoSU9nY1NuRnVjekV0d0RoQzJzUkdJVTdTdEdoU1ItSEUzZlFhUnpCSDBfUnhQVG9rbWJzU3ZESGZxU2t5RkV6MTAySmpCdEhObw?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss"
+      },
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Eisenkot'un kışkırtmalara karşı uyarmasıyla İsrail'in yeni hükümete karşı protestosu şiddete dönüştü",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5"
+      },
+      {
+       "ad": "NPR",
+       "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      }
+     ]
+    },
+    {
+     "baslik": "İsrail: Gadi Eisenkot acil toplantı düzenledi",
+     "ozet": "İsrail Başbakanı Gadi Eisenkot, \"İsrail toplumunda şiddet ve nefrete kışkırtma\" olarak tanımladığı durumu ele almak üzere bu Pazar günü özel bir toplantı düzenliyor. Toplantı bundan sonra gelir…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya, Ukrayna'nın Odesa yakınlarında bir kargo gemisini vurduğunu açıkladı",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Caixin, AI destekli hack'in 50'den fazla Çinli ödeme firmasını etkilediğini bildirdi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Electrolux, Avustralya'daki çevrimiçi mağazalara yönelik siber saldırının 18.000 müşteriyi etkileyebileceğini söyledi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
+     "ozet": "Teknoloji sektöründeki işlemlerin toplam değeri, yapay zeka teknolojilerine ve altyapısına yönelik artan talebin etkisiyle yüzde 24 yükselerek 1,44 trilyon dolarla rekor kırdı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti/4172247"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/kuresel-satin-almalara-yapay-zeka-damgasi-islem-hacmi-561-trilyon-dolara-ulasti-haberi-852334"
+      }
+     ]
+    },
+    {
+     "baslik": "OSB'ler ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedelleri belirlendi",
+     "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedellerini belirledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/osblerin-yeni-elektrik-dagitim-bedelleri-aciklandi-haberi-852321"
+      }
+     ]
+    },
+    {
+     "baslik": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
+     "ozet": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295"
+      }
+     ]
+    },
+    {
+     "baslik": "Çelebi Havacılık 2026'da yaklaşık 40 milyon yolcu ve 200 bin uçuşa hizmet verdi",
+     "ozet": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl ~40 milyon yolcu, 200 bin+ uçuş ve ~545-550 bin ton kargoya hizmet verdiklerini; gelecek yıl gelişmekte olan pazarlarda büyümeyi sürdüreceklerini ve…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye'nin gençlik endeksi \"ekonomik fırsat\"la yükseldi",
+     "ozet": "Gençlerin refahını ölçmek amacıyla hesaplanan Türkiye Gençlik Endeksi'nde, 2021-2025 döneminde en büyük artış \"ekonomik fırsat\" bileşeninde gerçekleşti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
+     "ozet": "Türkiye'deki üniversitelerde 2025'te yürütülen yapay zeka temalı proje sayısı 4 bine yaklaştı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309"
+      }
+     ]
+    },
+    {
+     "baslik": "Girişim ekosisteminde 2027'nin yatırım rotası yapay zeka olacak",
+     "ozet": "Girişim ekosisteminde gelecek yıl yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların ilgisini çekmesi bekleniyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/girisim-ekosisteminde-2027nin-yatirim-rotasi-yapay-zeka-olacak/4172300"
+      }
+     ]
+    },
+    {
+     "baslik": "Taykonot Cu Yangcu, Çin'in \"uzayda en uzun süre kalma\" rekorunu kırdı",
+     "ozet": "Taykonot Cu Yangcu, Çin'in Tiengong Uzay İstasyonu'nda 217 günü tamamlayarak ülkesinin \"uzayda en uzun süre kalma\" rekorunu kırdı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi/4172222"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı",
+     "ozet": "Çin'de yapay zeka sistemlerinde kullanılan işlemci, hafıza ve diğer donanım talebindeki artışa paralel olarak elektronik ve yüksek teknoloji imalatıyla bağlantılı iş kollarında faaliyet gösteren…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196"
+      }
+     ]
+    },
+    {
+     "baslik": "Hayvanlarda Sinir Sistemi Nasıl Farklılaşır? Omurgasız ve Omurgalılarda Yapı Nasıldır?",
+     "ozet": "Hayvanlarda sinir sistemi, bir organizmanın bütün nöronlarını kapsayan ve bu hücrelerin vücut planına göre farklı biçimlerde örgütlenmesiyle çeşitlenen bir iletişim ağıdır. Bu mimari, hiç nöronu…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/hayvanlarda-sinir-sistemi-nasil-farklilasir-omurgasiz-ve-omurgalilarda-yapi-nasildir-24484"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "NI'nin sağlık hizmetleri için neden 2027 inişli çıkışlı bir yıl olabilir?",
+     "ozet": "Kuzey İrlanda gelecek yıl sandık başına gitmeye hazırlanırken sağlık hizmetlerinin karşı karşıya olduğu büyük zorluklar neler?",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Manchester City Newcastle'ı yenerken Doku Donnarumma'nın kızarmasını önledi",
+     "ozet": "Manchester City, Newcastle United'ı 2-1 yenerek Premier Lig'de ilk kez arka arkaya maçlar kazanırken, Jeremy Doku'nun harika curling hareketi Gianluigi Donnarumma'nın bir çığlığını daha iptal etti.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
+      }
+     ]
+    },
+    {
+     "baslik": "91. Büyük Atatürk Koşusu yapıldı",
+     "ozet": "Mustafa Kemal Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü dolayısıyla düzenlenen 91. Büyük Atatürk Koşusu'nu erkeklerde Diyar Ergüven, kadınlarda Demet Mutlu kazandı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-yapildi/4172355"
+      }
+     ]
+    },
+    {
+     "baslik": "Kasımpaşa son 11 sezonun en iyi 16 maçlık performansına imza attı",
+     "ozet": "Kasımpaşa, Süper Lig'de ilk 16 maçlar dikkate alındığında son 11 sezonun en iyi performansına imza attı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti/4172301"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "TBMM Başkanı Kurtulmuş, milli şair Mehmet Akif Ersoy'u vefatının 90. yılında andı",
+     "ozet": "TBMM Başkanı Numan Kurtulmuş, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yılı dolayısıyla mesaj yayımladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209"
+      }
+     ]
+    },
+    {
+     "baslik": "Oxfam'da bulunan nadir Hobbit kitabı 5.200 £ karşılığında satılıyor",
+     "ozet": "Hobbit, Batı Londra'daki Portobello Yolu üzerindeki Oxfam kitabevine yapılan bağışlar arasında bulundu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43239890",
+   "baslik_en": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules.",
+   "baslik_tr": "Verimli, dayanıklı perovskit modüller için elektrik alanında homojenleştirilmiş, kendiliğinden birleşen moleküller.",
+   "dergi": "Science (New York, N.Y.)",
+   "yazarlar": [
+    "Liu Y",
+    "Suo ZY",
+    "Li JA",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "The inhomogeneous adsorption and uneven coverage of self-assembled molecules (SAMs) remain a critical challenge in the scalable fabrication of perovskite solar devices. We report a physical strategy for SAM homogenization by applying an electric field during the scalable coating of SAMs. Dissociated SAM ions in methanol respond to an optimal electric field applied by blade coating and facilitate the uniform adsorption and robust anchoring of SAM ions on conductive substrates, which improves deposition homogeneity and stabilizes the device interface.",
+   "ozet_tr": "Kendiliğinden birleşen moleküllerin (SAM'ler) homojen olmayan adsorpsiyonu ve eşit olmayan şekilde kaplanması, perovskit güneş cihazlarının ölçeklenebilir imalatında kritik bir zorluk olmaya devam etmektedir. SAM'lerin ölçeklenebilir kaplaması sırasında bir elektrik alanı uygulayarak SAM homojenizasyonu için fiziksel bir strateji rapor ediyoruz. Metanol içindeki ayrışmış SAM iyonları, bıçak kaplaması tarafından uygulanan optimal bir elektrik alanına yanıt verir ve SAM iyonlarının iletken substratlar üzerinde düzgün adsorpsiyonunu ve sağlam bir şekilde sabitlenmesini kolaylaştırır, bu da birikim homojenliğini artırır ve cihaz arayüzünü stabilize eder.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239890/",
+   "doi": "https://doi.org/10.1126/science.aei7982"
+  },
+  {
+   "pmid": "43239881",
+   "baslik_en": "Programmed mineralization of metal oxides by de novo-designed protein templates.",
+   "baslik_tr": "De novo tasarlanmış protein şablonları ile metal oksitlerin programlanmış mineralizasyonu.",
+   "dergi": "Science (New York, N.Y.)",
+   "yazarlar": [
+    "Saragovi A",
+    "Pyles H",
+    "Huddy EB",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective.",
+   "ozet_tr": "Biyolojik sistemlerde bulunmayan teknolojik olarak ilgili malzemeler de dahil olmak üzere belirli metal oksitlerin mineralizasyonunu yönlendiren protein arayüzlerini tanımlamak için birleşik bir yeni tasarım ve tarama yaklaşımı tanımlıyoruz. Tipik olarak manyetit veren koşullarda hematit büyümesini teşvik eden iki arayüz ve geleneksel ZnO bağlayıcı peptidlerin ve kontrol proteinlerinin etkisiz olduğu koşullar altında heterojen çinko oksit (ZnO) çekirdeklenmesini teşvik eden üç arayüz belirledik.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239881/",
+   "doi": "https://doi.org/10.1126/science.aef4193"
+  },
+  {
+   "pmid": "43240565",
+   "baslik_en": "Molecular dissection of protein complexes isolated from sections of human brain.",
+   "baslik_tr": "İnsan beyninin bölümlerinden izole edilen protein komplekslerinin moleküler diseksiyonu.",
+   "dergi": "Cell",
+   "yazarlar": [
+    "El-Baba TJ",
+    "Lutomski CA",
+    "Bennett JL",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Molecular studies of brain receptors and transporters have typically relied on recombinant systems, which limits insight into their organization in native tissue. Here, we develop nanobody-based immunoprecipitation coupled with native mass spectrometry to interrogate endogenous protein assemblies from post-mortem mouse and human brain tissue lysates. We exemplify our approach by characterizing the synaptic proteins VGLUT1 and mGluR2. From a single mouse brain, we discover mGluR2/3 heterodimers alongside mGluR2 homodimers.",
+   "ozet_tr": "Beyin reseptörleri ve taşıyıcıları üzerine yapılan moleküler çalışmalar tipik olarak rekombinant sistemlere dayanıyordu, bu da onların doğal dokudaki organizasyonlarına ilişkin anlayışı sınırlıyor. Burada, ölüm sonrası fare ve insan beyin dokusu lizatlarından endojen protein düzeneklerini sorgulamak için doğal kütle spektrometrisi ile birleştirilmiş nanobody bazlı immünopresipitasyonu geliştiriyoruz. Yaklaşımımızı sinaptik proteinler VGLUT1 ve mGluR2'yi karakterize ederek örneklendiriyoruz. Tek bir fare beyninden mGluR2 homodimerlerinin yanı sıra mGluR2/3 heterodimerlerini de keşfediyoruz.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+   "doi": "https://doi.org/10.1016/j.cell.2026.11.037"
+  }
+ ]
+}
