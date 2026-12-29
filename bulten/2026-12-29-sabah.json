@@ -1,0 +1,641 @@
+{
+ "tarih": "2026-12-29",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi",
+   "ozet": "ABD Başkanı Donald Trump Küba'ya \"nokta atış\" saldırı düzenlediklerini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. ABD saldırısına birçok…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Euronews Türkçe",
+     "link": "https://tr.euronews.com/2026/12/28/kubaya-yonelik-saldirilarin-ardindan-abden-trumpa-itidal-cagrisi-geldi"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/küba-dan-abd-nin-saldırısına-tepki-kendimizi-savunacağız/a-80305357?maca=tur-rss-tur-all-1495-rdf"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Küba grevleri Demokratları Trump'ın savaş yetkilerine sınır aramaya teşvik etti",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
+    },
+    {
+     "ad": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılın son günlerine yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975"
+    },
+    {
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/787019/haber/bakan-%C3%A7ift%C3%A7i%E2%80%99den-kimlik-kart%C4%B1-uyar%C4%B1s%C4%B1-86-milyon-kart%C4%B1n-s%C3%BCresi-doluyor"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/bakan-ciftci-vatandaslara-kimlik-kartlarinin-son-gecerlilik-tarihini-kontrol-etmelerini-hatirlatti-3938501"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Putin, Rus füzesinin geçen hafta Finlandiya'ya geçtiğini kabul etti ve bunun 'kasıtsız' bir olay olduğunu söyledi",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+    },
+    {
+     "ad": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/putin-admits-responsibility-for-missile-entering-finland_6814942_4.html"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Yunanistan'da grip ve Kovid-19 salgını nedeniyle hastanelerde maske zorunluluğu başladı",
+   "ozet": "Grip ve Kovid-19 salgınının yaşandığı Yunanistan'da hastanelerde maske zorunluluğu getirildi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/yunanistanda-kovid-19-alarmi-maske-zorunlulugu-basladi-43430117"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEhPZDFUZkp2Q182UlBYNjJubldwZWRKRUtDWkEyVHk5YTZxdnVQRkFhU2x1T0lnVHBFNzdjRmhHNUhPaVphUHFfXy1TR3JGV2F3MHF4aURaTGxYazNPd2FERnZ2VFBzRlo1UW55Z1E3cE45bm5WeGJBUTNfdGc2M21Ha21FNUF6Nko2YUlWa0Fpa2U0ZWt0enRZWVpmUQ?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "2027 yılı arabuluculuk ücret tarifesi Resmî Gazete’de yayımlandı",
+     "ozet": "Adalet Bakanlığı tarafından hazırlanan 2027 yılı arabuluculuk ücret tarifesi Resmî Gazete’de yayımlandı. Tarifeye göre, konusu para olmayan uyuşmazlıklarda ilk iki saat için 6 bin lira ücret…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/787021/haber/2027-y%C4%B1l%C4%B1-arabuluculuk-%C3%BCcret-tarifesi-resm%C3%AE-gazete%E2%80%99de-yay%C4%B1mland%C4%B1"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-2027-yili-arabuluculuk-ucretleri-belli-oldu-2568805"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını görüştü",
+     "ozet": "İçişleri Bakanı Mustafa Çiftçi ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye’nin turizm hedefleri ve güvenlik hassasiyetleri doğrultusunda Körfez ve Avrupa ülkelerine yönelik vize…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/787018/haber/bakanlar-%C3%A7ift%C3%A7i-ve-ersoy-k%C3%B6rfez-ve-avrupa-%C3%BClkelerine-y%C3%B6nelik-vize-uygulamalar%C4%B1n%C4%B1"
+      },
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014"
+      }
+     ]
+    },
+    {
+     "baslik": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+     "ozet": "AK Parti MYK toplantısı sona erdi. AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, toplantı sonrası açıklamalarda bulundu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-omer-celikten-onemli-aciklamalar-43429828"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlHd01ROUNqaXJ4VUI2VFNvYlNMeU5NcnFTTkx4TFVfR2p1XzAwYmp0eHRMRHZlclFDVWdLeUZKMEg3amZZZDhPWjlhZWgzTk9hYWJUSU56a1RDUHJud0JKbkFGcThKTmhUTXBheFd3b3MwY0xFS2V0RzUxQnQtTjkxT19UWDA2Y3RJZDVZSy1PM1R4b0Y3cw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Esenyurt'ta yıkımı yapılan bina çöktü! Yol trafiğe kapatıldı, ekipler sevk edildi",
+     "ozet": "İstanbul Esenyurt’ta kentsel dönüşüm nedeniyle yıkımı yapılan bina aniden çöktü. Bir tarafı yola çöken bina nedeniyle yol trafiğe kapatıldı. İhbar üzerine olay yerine ekipler sevk edildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/esenyurtta-yikimi-yapilan-bina-coktu-yol-trafige-kapatildi-ekipler-sevk-edildi-43429741"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE8yT2ZjREExZmhOdENhZVIyblFrZ1dYWm5iZkV6QS0yYUlzTC1XUzVxVExpS1ZFb2FDeXMwWkM1LTNab0ZjdFZfNVl2UGVITEdtUGdXamFtOXpxYkFjUHp4d2ppZExtY0gyWGt6ajR2U0ZQTU44R1RYQlo2Q3RqY3FqX2pVUTVOTWpvdjk4dERPX3NN0gGaAUFVX3lxTE1zZ2dVSE5mVFNuTkozVndmVWdhT0pRYmRtenlrWmNSWHItUGlxT1E5M3BOZDI1QWhwbENTeGt4YWhqMlNPd0RDOHpNY0UtcFFxOEdiNzlBb05FWGpMODF1Ukg5b1oyMkt2OXotOWcycENWZjRwbndkOG5VYzZhVnBGZXByWUtfWWtBSWU2Y2k5NFNMV1ZncXBSeVE?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!'",
+     "ozet": "Galatasaray Kulübü Başkanı Dursun Özbek, 1905 GSYİAD, \"yeni yıl gala yemeği\" etkinliğinde açıklamalarda bulundu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/dursun-ozbek-avrupada-ve-super-ligde-en-iyisini-yapacagiz-43430085"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNenVWd056S2d1RzdYM28tZVJsNGZiekktU0sxX29MN0ZwNEU5dHFDVldJWk1WaExlRHhyRFlpdGV2WExla1k1OTRPbHBfd1p2dDVnX2d0cV9NWDhqTDJRMzVNMUJOc2dNUVdTaVotX1BxREVEVl9jVFVOUjZycXBSbmZIdjdETU1CSGFKRGVUd0dXY0VyQlA1UUhVT19mWlk5Zm5aWVp3WQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İşçileri taşıyan minibüs takla attı: 1 ölü, 10 yaralı",
+     "ozet": "Konya’nın Ereğli ilçesindeki kazada alkollü olduğu öne sürülen sürücünün kullandığı otomobilin işçileri taşıyan minibüse çarpması sonucu minibüs yoldan çıkarak takla attı. Kazada 1 kişi hayatını…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/konya-da-iscileri-tasiyan-minibus-takla-atti-1-olu-10-yarali-3938513"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/kutahya-da-otomobil-takla-atti-1-olu-1-i-agir-2-yarali-2568803"
+      }
+     ]
+    },
+    {
+     "baslik": "Kırşehir-Kayseri yolunda feci kaza! 4 kişi hayatını kaybetti",
+     "ozet": "Kırşehir-Kayseri kara yolunda TIR ile otomobilin çarpışması sonucu meydana gelen trafik kazasında aynı aileden olduğu belirtilen 4 kişi yaşamını yitirdi. TIR sürücüsü gözaltına alındı. Devamı için…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/yasam/kirsehir-kayseri-yolunda-feci-kaza-4-kisi-hayatini-kaybetti-7731464"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bkpwaS1Od1RGVThZOHlRQ05UamNhSFVtNGJjZ0dqQ1NyNzJmUXVlSW9lWXV1ZGIyMG5GTjBBWk82bmxPZGlWNUUtbzdVdWtmcmFteWZrS3FCZFlLdlRhYzdB0gFnQVVfeXFMTUNxZzdtNkFyaDY3Q1RKck05d0ZSZmVwOVNiazUteEIwWk9LSmJnTDU4MkZnSDhGeXhhUUwtem9PMFRKUkwtQmhoYWQtd1FxdHN2Yk9JUUxrZEdYZGNXT0RhWE9QcUlJcw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Tayland Yüksek Mahkemesi, 2024 Senato seçimlerinde oylamaya hile karıştırıldığı iddiasıyla 25 senatörün görevden alınmasına karar verdi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVHMzJCS09FUUNYTEN3WFppZkRYWGdZeDJIeWY2NlYwZUxQMkJ2Y0k1RXo0NFFmQThFeDZFUklPZjZieXI0cDh5eXJHSEhjYkxuUEctNjBNRU96bXlNbFMwLXlWYXBNNTJYRnpmRENQYTRhWG5vWmdnWkVRUXJ3dEhwZ21WN2VMX2tTMlpxQ3RKblBhOVFjNmFJaTAxLTBGUkE0Z0EtOGtkUQ?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Fotoğraflar, ABD'nin bir tersaneye saldırmasının ardından Havana'yı ve Miami ve ötesindeki tepkileri gösteriyor",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTM1TjZFUWw2bFk4dzZGUFQ1VDUwdkx5ZkRWRTdPNEhmc01WM1J5ejFjQ1RBeHh1T3huUi1WZFpzLWhNeEtwdjgwaXVhUzY1QkZ3blpUcEpFdlRCR05OTHdEQ19FQk1saUxiWFdNRnFlUFZvb09QLW5mbzZNQVRCOWkzcHI1WGNONjlWLUtsWVByeGVjUzZibXl0U2oxNmdha3gweXVWV1BsZjFWeDhyT0g5UlhGTC1KalNYUA?oc=5"
+      },
+      {
+       "ad": "NPR",
+       "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+      },
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+      }
+     ]
+    },
+    {
+     "baslik": "'Plan nedir?': Trump'ın müttefikleri bile Küba'ya yapılacak yeni dış müdahaleden bıktı",
+     "ozet": "Güney Florida'daki Küba diasporası, Havana'da yakın zamanda rejim değişikliği yaşanacağı umuduyla kutlama yapıyor gibi görünürken, ABD'nin Küba'ya saldıracağı haberi Cumhuriyetçileri böldü ve yaygın kınamalara yol açtı...",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Kaliforniya'da Sih tapınağındaki silahlı saldırıda bir kişi öldü, çok sayıda kişi de yaralandı",
+     "ozet": "Polis, Pazar günü Fransız Kampındaki kalabalık tapınağa yapılan silahlı saldırı sonrasında bir şüphelinin tutuklandığını söyledi Kaliforniya'nın merkezindeki bir Sih tapınağına düzenlenen silahlı saldırıda bir kişi öldü, beş kişi de hastanede kaldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD Küba'ya asla gelmeyen misillemeye hazırlandı",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Küba Devlet Başkanı Diaz-Canel, ABD hükümetinin Küba'yı \"yok etmeye\" çalıştığını söyledi",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5"
+      },
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "baslik": "Zelenskiy, Rusya'nın altyapıya yönelik yeni kitlesel saldırılara hazırlandığını söyledi",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Borsa günü düşüşle tamamladı",
+     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-tamamladi-haberi-852460"
+      }
+     ]
+    },
+    {
+     "baslik": "TMB Başkanı Eren: Uluslararası projelerde ulaştırma öne çıktı",
+     "ozet": "Türkiye Müteahhitler Birliği (TMB) Başkanı Erdal Eren, bu yıl uluslararası faaliyetlerde özellikle ulaştırma projelerinin belirleyici olduğunu, en fazla işin Körfez bölgesinde Suudi Arabistan'da…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tmb-baskani-eren-ulastirma-projeleri-one-cikti-3799065"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/sektorler/emlak/mb-baskani-erdal-eren-bu-yil-yurt-disi-projelerde-ulastirma-belirleyici-oldu-haberi-852464"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
+     "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661"
+      }
+     ]
+    },
+    {
+     "baslik": "60 saniyede ekonomide bugün (28 Aralık 2026)",
+     "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz",
+     "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"Devletimizin, işverenlerimizin, çalışanlarımızın ve tüm sosyal taraflarımızın ortak gayretiyle ülkemizde güvenli çalışma kültürünü çok daha ileriye…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Türkiye’nin genç teknoloji geliştiricileri projelerini 81 ilde sergiledi",
+     "ozet": "5. Faz DENEYAP Takımlar Dönemi Final Sergisi, 3 bin 361 takım ve 13 bin 906 öğrencinin katılımıyla 81 ilde eş zamanlı gerçekleştirildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083"
+      }
+     ]
+    },
+    {
+     "baslik": "Yapay zeka modeli Claude'un masaüstü uygulamasında bilgisayarları inceleyen \"yerleşik modül\" bulunduğu iddiası",
+     "ozet": "ABD merkezli yapay zeka şirketi Anthropic'in Claude modeline ait masaüstü uygulamasında, bazı kullanıcıların bilgisayarlarından çeşitli sistem bilgilerini topladığı öne sürülen bir modül tespit…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006"
+      }
+     ]
+    },
+    {
+     "baslik": "GÖKBEY'in görev alanı sağlık hizmetleriyle genişliyor",
+     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, GÖKBEY helikopterinin gelecek yıldan itibaren sağlık ekiplerinin en zorlu coğrafyalarda dahi vatandaşlara daha hızlı ulaşmasını sağlayacağını…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor/4173957"
+      }
+     ]
+    },
+    {
+     "baslik": "TAYFUN yeni yetenekleriyle sahadaki ve masadaki gücü katlayacak",
+     "ozet": "Türk savunma sanayisinin en uzun menzilli füze sistemi TAYFUN, yeni yetenekleriyle gerek operasyonel gerekse diplomatik açıdan önemli güç çarpanı oluşturuyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-yeni-yetenekleriyle-sahadaki-ve-masadaki-gucu-katlayacak/4173411"
+      }
+     ]
+    },
+    {
+     "baslik": "Cahit Arf Kimdir? Matematiğe Katkıları Nelerdir?",
+     "ozet": "Cahit Arf, cebir ve sayılar kuramı alanlarındaki Arf değişmezi ve Hasse-Arf teoremi gibi kendi adıyla anılan kavram ve sonuçlarla tanınan Türk matematikçidir. 11 Ekim 1910 tarihinde Selanik'te…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/cahit-arf-kimdir-matematige-katkilari-nelerdir-24586"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Kocamın ölümünü izlemek için günde altı saat yolculuk yaptım",
+     "ozet": "Yaşam sonu kırsal hastane bakımının olmayışı, Eileen Jones'un kocasıyla geçirdiği zamana mal olduğunu söylüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Hayır kurumunun mektup arkadaşıyla arkadaş olma hizmeti için hibe",
+     "ozet": "Merkezi Shrewsbury'de bulunan Omega'ya 3.000 £ ödül verildi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Muhteşem Gurney geri dönüşünün ardından ikinci seribaşı Van Veen çıktı",
+     "ozet": "İkinci seribaşı Gian van Veen, 31. seribaşı Daryl Gurney'in muhteşem geri dönüşünün ardından PDC Dünya Şampiyonası'ndan elendi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
+      }
+     ]
+    },
+    {
+     "baslik": "Fishery Lane, Galler Büyük Milleti'nin 33-1'lik şok galibiyetini iddia ediyor",
+     "ozet": "Yabancı Balıkçılık Yolu, Chepstow'daki çitlerin üzerinden Galler Büyük Milleti'ni kazandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live"
+      }
+     ]
+    },
+    {
+     "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün tamamlandı",
+     "ozet": "İstanbul'da düzenlenen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün sona erdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Türk Dünyası Kütüphaneciler Vakfı ortak alfabe ve müfredat için çalışıyor",
+     "ozet": "Türk Dünyası Kütüphaneciler Vakfı Yönetim Kurulu Başkanı Ali Odabaş, Türk dünyasıyla ilişkileri güçlendirmek amacıyla ortak alfabe ile yayın ve kütüphanecilik eğitiminde ortak müfredat…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/turk-dunyasi-kutuphaneciler-vakfi-ortak-alfabe-ve-mufredat-icin-calisiyor/4174081"
+      }
+     ]
+    },
+    {
+     "baslik": "Dünya Etnospor Birliği Başkanı Erdoğan: Geçmişini bilmeyenin kendine ait bir geleceği olamaz",
+     "ozet": "Bilal Erdoğan, \"Yeni nesillerimize bu büyük mirası, köklü mirası aktarırken de bu düşünceyle aktarıyoruz ki güçlü Türkiye'nin geleceği kendine ait olsun. Kendi kimliğiyle, kendi kültürüyle gelecekte…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/dunya-etnospor-birligi-baskani-erdogan-gecmisini-bilmeyenin-kendine-ait-bir-gelecegi-olamaz/4173364"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43245249",
+   "baslik_en": "Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.",
+   "baslik_tr": "Orta Derecede Depresyon için Entegre Akupunktur: Randomize Bir Klinik Araştırma.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Ning B",
+    "Wu Q",
+    "Su S",
+    "et al."
+   ],
+   "tur": "Randomized Controlled Trial, Multicenter Study",
+   "ozet_en": "IMPORTANCE: Evidence for integrated acupuncture to treat moderate depression remains insufficient, and whether combined sertraline brings extra efficacy is unclear. OBJECTIVE: To evaluate the efficacy and safety of integrated acupuncture therapy (IAT) for moderate depression, and to test whether IAT plus sertraline produced additional symptom improvements. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, placebo-controlled, 2 × 2 factorial-randomized clinical trial was conducted at 9 hospitals in China from May 2021 to October 2024.",
+   "ozet_tr": "ÖNEMİ: Orta dereceli depresyonu tedavi etmek için entegre akupunkturun kullanıldığına dair kanıtlar yetersizdir ve kombine sertralinin ekstra etkinlik sağlayıp sağlamadığı belirsizdir. AMAÇ: Orta dereceli depresyon için entegre akupunktur tedavisinin (IAT) etkinliğini ve güvenliğini değerlendirmek ve IAT artı sertralinin semptomlarda ek iyileşme sağlayıp sağlamadığını test etmek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu çok merkezli, plasebo kontrollü, 2 x 2 faktöriyel randomize klinik çalışma, Mayıs 2021'den Ekim 2024'e kadar Çin'deki 9 hastanede gerçekleştirildi.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245249/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50331"
+  },
+  {
+   "pmid": "43245226",
+   "baslik_en": "Iodinated Contrast Medium Selection by Side Chain Structure for Recurrent Acute Adverse Reactions: The CT-SIDECARE Randomized Clinical Trial.",
+   "baslik_tr": "Tekrarlayan Akut Advers Reaksiyonlar için Yan Zincir Yapısına Göre İyotlu Kontrast Ortamı Seçimi: CT-SIDECARE Randomize Klinik Çalışması.",
+   "dergi": "JAMA internal medicine",
+   "yazarlar": [
+    "Suh CH",
+    "Kim PH",
+    "Lee CW",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: Switching to an alternative iodinated contrast medium (ICM) is recommended in patients with a prior ICM-associated adverse drug reaction (ADR), but evidence guiding agent selection is lacking. OBJECTIVE: To evaluate whether an ICM with a different vs the same N-(2,3-dihydroxypropyl) carbamoyl (DHPC) side chain structure as the index ICM reduces recurrent acute ADRs. DESIGN, SETTING, AND PARTICIPANTS: This pragmatic, parallel, double-blind, randomized clinical trial was conducted at a single tertiary center in Seoul, Korea, between July 2024 and March 2026. Adult outpatients with a prior acute ICM-associated ADR undergoing contrast-enhanced CT were enrolled.",
+   "ozet_tr": "ÖNEMİ: Daha önce ICM ile ilişkili advers ilaç reaksiyonu (ADR) geçirmiş olan hastalarda alternatif bir iyotlu kontrast maddeye (ICM) geçilmesi önerilir, ancak ajan seçimine yön veren kanıtlar eksiktir. AMAÇ: ICM indeksi olarak farklı ve aynı N-(2,3-dihidroksipropil) karbamoil (DHPC) yan zincir yapısına sahip bir ICM'nin tekrarlayan akut ADR'leri azaltıp azaltmadığını değerlendirmek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu pragmatik, paralel, çift kör, randomize klinik çalışma, Temmuz 2024 ile Mart 2026 arasında Seul, Kore'deki tek bir üçüncü basamak merkezde gerçekleştirildi. Daha önce akut ICM ile ilişkili ADR geçirmiş ve kontrastlı BT uygulanan yetişkin ayakta tedavi hastaları dahil edildi.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245226/",
+   "doi": "https://doi.org/10.1001/jamainternmed.2026.6676"
+  },
+  {
+   "pmid": "43245246",
+   "baslik_en": "Pediatric Obesity and Labor Market Outcomes.",
+   "baslik_tr": "Pediatrik Obezite ve İşgücü Piyasası Sonuçları.",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Putri RR",
+    "Marcus C",
+    "Danielsson P",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "IMPORTANCE: Pediatric obesity has been associated with adverse educational and health outcomes, but its impact on early labor market participation has been less studied, despite important implications for population health and social inequality. OBJECTIVE: To examine whether pediatric obesity is associated with labor market participation at age 25 years, compared with matched population comparators. DESIGN, SETTING, AND PARTICIPANTS: This is a nationwide cohort study in Sweden with general population comparators.",
+   "ozet_tr": "ÖNEMİ: Pediatrik obezite, olumsuz eğitim ve sağlık sonuçlarıyla ilişkilendirilmiştir, ancak toplum sağlığı ve sosyal eşitsizlik açısından önemli sonuçlarına rağmen, bunun işgücü piyasasına erken katılım üzerindeki etkisi daha az incelenmiştir. AMAÇ: Eşleştirilmiş popülasyon karşılaştırıcılarıyla karşılaştırıldığında, pediatrik obezitenin 25 yaşında işgücü piyasasına katılımla ilişkili olup olmadığını incelemek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu, İsveç'te genel nüfus karşılaştırıcılarının kullanıldığı ülke çapında bir kohort çalışmasıdır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245246/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50775"
+  }
+ ]
+}
