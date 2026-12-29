@@ -1,13 +1,37 @@
 {
  "tarih": "2026-12-29",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "Gün, ABD'nin Küba'ya yönelik saldırısının yarattığı uluslararası tepkilerle ve Birleşmiş Milletler Güvenlik Konseyi'nin olası acil toplantısıyla başlıyor. Hürmüz Boğazı'ndaki tanker saldırısı petrol piyasasında arz endişesini artırırken, Putin Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti. Yurt içinde Resmî Gazete'de yayımlanan düzenlemeler ve yıl sonu uyarıları öne çıkıyor.",
  "one_cikanlar": [
   {
-   "baslik": "ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi",
-   "ozet": "ABD Başkanı Donald Trump Küba'ya \"nokta atış\" saldırı düzenlediklerini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. ABD saldırısına birçok…",
+   "baslik": "ABD'nin Küba'ya yönelik saldırısı uluslararası tepki çekti; Kongre'de savaş yetkileri tartışması başladı",
+   "ozet": "ABD Başkanı Trump, Havana'daki bir askeri tesis ile donanma tersanesine hava saldırısı düzenlediklerini ve 'devamının gelebileceğini' söyledi. Küba, Birleşmiş Milletler Güvenlik Konseyi'ni acil toplantıya çağırdı; Fransa Cumhurbaşkanı Macron saldırıyı uluslararası hukuka aykırı olarak niteledi, Avustralya ise saldırıyı desteklemediğini açıkladı. Reuters'a göre ABD'li Demokratlar Trump'ın savaş yetkilerini sınırlamak istiyor; uzmanlar Küba'nın ABD için 'ölümcül tehdit' oluşturduğu iddiasını sorguluyor.",
    "etiket": "teyitli",
    "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+    },
     {
      "ad": "BBC Türkçe",
      "link": "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss"
@@ -18,70 +42,66 @@
     },
     {
      "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957"
+     "link": "https://www.hurriyet.com.tr/dunya/trump-emri-verdi-abd-kubayi-vurdu-43430129"
     },
     {
      "ad": "Habertürk",
      "link": "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309"
     },
     {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/küba-dan-abd-nin-saldırısına-tepki-kendimizi-savunacağız/a-80305357?maca=tur-rss-tur-all-1495-rdf"
-    }
-   ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "Küba grevleri Demokratları Trump'ın savaş yetkilerine sınır aramaya teşvik etti",
-   "ozet": "",
-   "etiket": "teyitli",
-   "kaynaklar": [
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/disisleri-bakanligi-kuba-aciklamasi-p394428"
+    },
     {
      "ad": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5"
     },
     {
-     "ad": "NPR",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
     },
     {
-     "ad": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
     },
     {
-     "ad": "Euronews",
-     "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Latin Amerika'da yeni bir ABD müdahalesi, bölgesel istikrarı ve uluslararası hukuk tartışmalarını doğrudan etkiliyor."
   },
   {
-   "baslik": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılın son günlerine yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi.",
+   "baslik": "Hürmüz Boğazı'nda tanker vuruldu, petrol fiyatları yükseldi",
+   "ozet": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Hürmüz Boğazı'nda seyreden bir tankerin kimliği belirsiz bir mühimmatla vurulduğunu bildirdi. Reuters'a göre saldırılar arz endişesini artırdı ve petrol fiyatları hafif yükseldi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
      "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975"
-    },
-    {
-     "ad": "Independent Türkçe",
-     "link": "https://www.indyturk.com/node/787019/haber/bakan-%C3%A7ift%C3%A7i%E2%80%99den-kimlik-kart%C4%B1-uyar%C4%B1s%C4%B1-86-milyon-kart%C4%B1n-s%C3%BCresi-doluyor"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
+     "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077"
     },
     {
      "ad": "Habertürk",
-     "link": "https://www.haberturk.com/gundem/bakan-ciftci-vatandaslara-kimlik-kartlarinin-son-gecerlilik-tarihini-kontrol-etmelerini-hatirlatti-3938501"
+     "link": "https://www.haberturk.com/dunya/ukmto-hurmuz-bogazi-nda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu-3938515"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Boğaz, küresel petrol ticaretinin önemli bir geçiş noktası; saldırılar enerji fiyatlarını etkileyebilir."
   },
   {
-   "baslik": "Putin, Rus füzesinin geçen hafta Finlandiya'ya geçtiğini kabul etti ve bunun 'kasıtsız' bir olay olduğunu söyledi",
-   "ozet": "",
+   "baslik": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
+   "ozet": "Associated Press'e göre Putin, geçen hafta bir Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti ve olayı 'kasıtsız' olarak niteledi. BBC Türkçe'ye göre Putin, Finlandiya Devlet Başkanı Stubb ile telefonda görüştü ve ihlalin teknik bir arızadan kaynaklandığını söyledi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -99,29 +119,53 @@
     {
      "ad": "Le Monde",
      "link": "https://www.lemonde.fr/en/international/article/2026/12/28/putin-admits-responsibility-for-missile-entering-finland_6814942_4.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/ck3rrnd8z820o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Bir NATO üyesinin hava sahasının ihlali, Rusya-Batı geriliminde hassas bir başlık."
   },
   {
-   "baslik": "Yunanistan'da grip ve Kovid-19 salgını nedeniyle hastanelerde maske zorunluluğu başladı",
-   "ozet": "Grip ve Kovid-19 salgınının yaşandığı Yunanistan'da hastanelerde maske zorunluluğu getirildi.",
+   "baslik": "Rusya'nın Ukrayna'ya saldırıları 4 can aldı, Kiev'de elektrik kesintisi yaşandı",
+   "ozet": "Associated Press'e göre Rusya'nın gece boyunca Ukrayna'ya düzenlediği saldırılarda en az 4 kişi öldü ve Kiev'de yeni elektrik kesintileri yaşandı. Saldırılar, planlanan bayram ateşkesi öncesinde gerçekleşti.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
     },
     {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/yunanistanda-kovid-19-alarmi-maske-zorunlulugu-basladi-43430117"
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
     },
     {
-     "ad": "Google Haberler Türkiye",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEhPZDFUZkp2Q182UlBYNjJubldwZWRKRUtDWkEyVHk5YTZxdnVQRkFhU2x1T0lnVHBFNzdjRmhHNUhPaVphUHFfXy1TR3JGV2F3MHF4aURaTGxYazNPd2FERnZ2VFBzRlo1UW55Z1E3cE45bm5WeGJBUTNfdGc2M21Ha21FNUF6Nko2YUlWa0Fpa2U0ZWt0enRZWVpmUQ?oc=5"
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Planlanan ateşkesin öncesindeki saldırılar, ateşkesin kırılganlığına işaret ediyor."
+  },
+  {
+   "baslik": "Gazze'de can kaybı 75 bine ulaştı",
+   "ozet": "Gazze Sağlık Bakanlığı, İsrail-Hamas savaşında hayatını kaybedenlerin sayısının 75 bine ulaştığını açıkladı. Sağlık Bakanlığı Genel Müdürü Münir el-Burş de rakamı dünyaya duyurdu.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063"
+    }
+   ],
+   "neden_onemli": "Savaşın insani bedeli, bölgedeki diplomasi ve yardım tartışmalarının merkezinde."
   }
  ],
  "bolumler": [
@@ -130,8 +174,65 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "2027 yılı arabuluculuk ücret tarifesi Resmî Gazete’de yayımlandı",
-     "ozet": "Adalet Bakanlığı tarafından hazırlanan 2027 yılı arabuluculuk ücret tarifesi Resmî Gazete’de yayımlandı. Tarifeye göre, konusu para olmayan uyuşmazlıklarda ilk iki saat için 6 bin lira ücret…",
+     "baslik": "AK Parti Sözcüsü Çelik: Küba'ya saldırı kabul edilemez",
+     "ozet": "AK Parti Sözcüsü Ömer Çelik, ABD'nin Küba'ya yönelik saldırısını değerlendirerek Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırıların kabul edilemez olduğunu söyledi. Çelik'e göre hiçbir halk rejim değiştirme ya da potansiyel tehdit adı altında hedef alınmamalı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/omer-celik-kubaya-saldiri-kabul-edilemez-43430100"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlHd01ROUNqaXJ4VUI2VFNvYlNMeU5NcnFTTkx4TFVfR2p1XzAwYmp0eHRMRHZlclFDVWdLeUZKMEg3amZZZDhPWjlhZWgzTk9hYWJUSU56a1RDUHJud0JKbkFGcThKTmhUTXBheFd3b3MwY0xFS2V0RzUxQnQtTjkxT19UWDA2Y3RJZDVZSy1PM1R4b0Y3cw?oc=5"
+      },
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/28/ak-partiden-kuba-tepkisi-ilkesel-olarak-bu-saldirilarin-karsisindayiz"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/dunya/kuba-ya-karsi-yipratma-savasi-bu-saldirganliga-ser-tepki-verilmeli-2568816"
+      }
+     ]
+    },
+    {
+     "baslik": "Sağlık turizmi yönetmeliğinde değişiklik Resmî Gazete'de",
+     "ozet": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik'te yapılan değişiklik Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-3938519"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-2568799"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVBKcEoyMGVFOGpTWldoRVFfZ0lTbk9rUVN5aG5DcmdTUkNYMV8xQXUxR2tYUFNneEg0TFc0VzZJblBlV2lXemdnNDgxSzZZWHE2bUxoM3VPZHRjZ0hQekltX3lsUXl2V0lPNjFiQmR6d3hHVFVRcWJxd2owTFNidTBzYU5OZk53?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İçişleri Bakanı Çiftçi'den kimlik kartı uyarısı",
+     "ozet": "İçişleri Bakanı Mustafa Çiftçi, 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi. Independent Türkçe'ye göre 8,6 milyon kartın süresi doluyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975"
+      },
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/787019/haber/bakan-%C3%A7ift%C3%A7i%E2%80%99den-kimlik-kart%C4%B1-uyar%C4%B1s%C4%B1-86-milyon-kart%C4%B1n-s%C3%BCresi-doluyor"
+      }
+     ]
+    },
+    {
+     "baslik": "2027 arabuluculuk ücret tarifesi yayımlandı",
+     "ozet": "Adalet Bakanlığı'nın hazırladığı 2027 yılı arabuluculuk ücret tarifesi Resmî Gazete'de yayımlandı. Tarifeye göre konusu para olmayan uyuşmazlıklarda ilk iki saat için 6 bin lira ücret belirlendi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -145,92 +246,35 @@
      ]
     },
     {
-     "baslik": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını görüştü",
-     "ozet": "İçişleri Bakanı Mustafa Çiftçi ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye’nin turizm hedefleri ve güvenlik hassasiyetleri doğrultusunda Körfez ve Avrupa ülkelerine yönelik vize…",
-     "etiket": "teyitli",
+     "baslik": "Fidan, Suudi Arabistan Dışişleri Bakanı ile bölgesel gelişmeleri görüştü",
+     "ozet": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan ile telefonda görüşerek bölgedeki son gelişmeleri ele aldı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/787018/haber/bakanlar-%C3%A7ift%C3%A7i-ve-ersoy-k%C3%B6rfez-ve-avrupa-%C3%BClkelerine-y%C3%B6nelik-vize-uygulamalar%C4%B1n%C4%B1"
-      },
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086"
       }
      ]
     },
     {
-     "baslik": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-     "ozet": "AK Parti MYK toplantısı sona erdi. AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, toplantı sonrası açıklamalarda bulundu.",
-     "etiket": "teyitli",
+     "baslik": "Tofaş üretime 31 Aralık-10 Ocak arasında ara verecek",
+     "ozet": "Tofaş, yıl sonu envanter sayımı ve planlı bakım çalışmaları nedeniyle 31 Aralık 2026 ile 10 Ocak 2027 tarihleri arasında üretime ara vereceğini açıkladı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-omer-celikten-onemli-aciklamalar-43429828"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlHd01ROUNqaXJ4VUI2VFNvYlNMeU5NcnFTTkx4TFVfR2p1XzAwYmp0eHRMRHZlclFDVWdLeUZKMEg3amZZZDhPWjlhZWgzTk9hYWJUSU56a1RDUHJud0JKbkFGcThKTmhUTXBheFd3b3MwY0xFS2V0RzUxQnQtTjkxT19UWDA2Y3RJZDVZSy1PM1R4b0Y3cw?oc=5"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/tofas-uretime-gecici-olarak-ara-verecek-3799097"
       }
      ]
     },
     {
-     "baslik": "Esenyurt'ta yıkımı yapılan bina çöktü! Yol trafiğe kapatıldı, ekipler sevk edildi",
-     "ozet": "İstanbul Esenyurt’ta kentsel dönüşüm nedeniyle yıkımı yapılan bina aniden çöktü. Bir tarafı yola çöken bina nedeniyle yol trafiğe kapatıldı. İhbar üzerine olay yerine ekipler sevk edildi.",
-     "etiket": "teyitli",
+     "baslik": "Hakkari ve Van'da kar nedeniyle eğitime ara verildi",
+     "ozet": "Hakkari'de kent merkezi, Yüksekova ve Şemdinli'deki okullarda eğitime bir gün ara verildi. Van'ın Başkale ilçesinde ise taşımalı eğitim durduruldu.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/esenyurtta-yikimi-yapilan-bina-coktu-yol-trafige-kapatildi-ekipler-sevk-edildi-43429741"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE8yT2ZjREExZmhOdENhZVIyblFrZ1dYWm5iZkV6QS0yYUlzTC1XUzVxVExpS1ZFb2FDeXMwWkM1LTNab0ZjdFZfNVl2UGVITEdtUGdXamFtOXpxYkFjUHp4d2ppZExtY0gyWGt6ajR2U0ZQTU44R1RYQlo2Q3RqY3FqX2pVUTVOTWpvdjk4dERPX3NN0gGaAUFVX3lxTE1zZ2dVSE5mVFNuTkozVndmVWdhT0pRYmRtenlrWmNSWHItUGlxT1E5M3BOZDI1QWhwbENTeGt4YWhqMlNPd0RDOHpNY0UtcFFxOEdiNzlBb05FWGpMODF1Ukg5b1oyMkt2OXotOWcycENWZjRwbndkOG5VYzZhVnBGZXByWUtfWWtBSWU2Y2k5NFNMV1ZncXBSeVE?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!'",
-     "ozet": "Galatasaray Kulübü Başkanı Dursun Özbek, 1905 GSYİAD, \"yeni yıl gala yemeği\" etkinliğinde açıklamalarda bulundu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/dursun-ozbek-avrupada-ve-super-ligde-en-iyisini-yapacagiz-43430085"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNenVWd056S2d1RzdYM28tZVJsNGZiekktU0sxX29MN0ZwNEU5dHFDVldJWk1WaExlRHhyRFlpdGV2WExla1k1OTRPbHBfd1p2dDVnX2d0cV9NWDhqTDJRMzVNMUJOc2dNUVdTaVotX1BxREVEVl9jVFVOUjZycXBSbmZIdjdETU1CSGFKRGVUd0dXY0VyQlA1UUhVT19mWlk5Zm5aWVp3WQ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "İşçileri taşıyan minibüs takla attı: 1 ölü, 10 yaralı",
-     "ozet": "Konya’nın Ereğli ilçesindeki kazada alkollü olduğu öne sürülen sürücünün kullandığı otomobilin işçileri taşıyan minibüse çarpması sonucu minibüs yoldan çıkarak takla attı. Kazada 1 kişi hayatını…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/konya-da-iscileri-tasiyan-minibus-takla-atti-1-olu-10-yarali-3938513"
-      },
-      {
-       "ad": "Cumhuriyet",
-       "link": "https://www.cumhuriyet.com.tr/turkiye/kutahya-da-otomobil-takla-atti-1-olu-1-i-agir-2-yarali-2568803"
-      }
-     ]
-    },
-    {
-     "baslik": "Kırşehir-Kayseri yolunda feci kaza! 4 kişi hayatını kaybetti",
-     "ozet": "Kırşehir-Kayseri kara yolunda TIR ile otomobilin çarpışması sonucu meydana gelen trafik kazasında aynı aileden olduğu belirtilen 4 kişi yaşamını yitirdi. TIR sürücüsü gözaltına alındı. Devamı için…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/yasam/kirsehir-kayseri-yolunda-feci-kaza-4-kisi-hayatini-kaybetti-7731464"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bkpwaS1Od1RGVThZOHlRQ05UamNhSFVtNGJjZ0dqQ1NyNzJmUXVlSW9lWXV1ZGIyMG5GTjBBWk82bmxPZGlWNUUtbzdVdWtmcmFteWZrS3FCZFlLdlRhYzdB0gFnQVVfeXFMTUNxZzdtNkFyaDY3Q1RKck05d0ZSZmVwOVNiazUteEIwWk9LSmJnTDU4MkZnSDhGeXhhUUwtem9PMFRKUkwtQmhoYWQtd1FxdHN2Yk9JUUxrZEdYZGNXT0RhWE9QcUlJcw?oc=5"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001"
       }
      ]
     }
@@ -241,8 +285,23 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Tayland Yüksek Mahkemesi, 2024 Senato seçimlerinde oylamaya hile karıştırıldığı iddiasıyla 25 senatörün görevden alınmasına karar verdi",
-     "ozet": "",
+     "baslik": "Nijerya'nın kuzeybatısında silahlı saldırı: en az 18 ölü",
+     "ozet": "Associated Press, Nijerya'nın kuzeybatısında silahlı kişilerin düzenlediği saldırıda en az 18 kişinin öldüğünü bildirdi. Al Jazeera, saldırının seçim mitingi öncesinde yaşandığını ve ölü sayısının en az 21 olduğunu aktarıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Tayland Yüksek Mahkemesi 25 senatörü görevden uzaklaştırdı",
+     "ozet": "Tayland Yüksek Mahkemesi, 2024 Senato seçiminde oy manipülasyonu iddiasıyla 25 senatörün görevini askıya aldı.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -256,92 +315,58 @@
      ]
     },
     {
-     "baslik": "Fotoğraflar, ABD'nin bir tersaneye saldırmasının ardından Havana'yı ve Miami ve ötesindeki tepkileri gösteriyor",
-     "ozet": "",
+     "baslik": "ABD'nin doğu kıyısında şiddetli fırtına: çok sayıda ölü",
+     "ozet": "Associated Press'e göre ABD'nin doğu kıyısını etkileyen şiddetli yağmur ve kar fırtınasında birkaç kişi hayatını kaybetti.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
        "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTM1TjZFUWw2bFk4dzZGUFQ1VDUwdkx5ZkRWRTdPNEhmc01WM1J5ejFjQ1RBeHh1T3huUi1WZFpzLWhNeEtwdjgwaXVhUzY1QkZ3blpUcEpFdlRCR05OTHdEQ19FQk1saUxiWFdNRnFlUFZvb09QLW5mbzZNQVRCOWkzcHI1WGNONjlWLUtsWVByeGVjUzZibXl0U2oxNmdha3gweXVWV1BsZjFWeDhyT0g5UlhGTC1KalNYUA?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5"
       },
       {
-       "ad": "NPR",
-       "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
       },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-      }
-     ]
-    },
-    {
-     "baslik": "'Plan nedir?': Trump'ın müttefikleri bile Küba'ya yapılacak yeni dış müdahaleden bıktı",
-     "ozet": "Güney Florida'daki Küba diasporası, Havana'da yakın zamanda rejim değişikliği yaşanacağı umuduyla kutlama yapıyor gibi görünürken, ABD'nin Küba'ya saldıracağı haberi Cumhuriyetçileri böldü ve yaygın kınamalara yol açtı...",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Kaliforniya'da Sih tapınağındaki silahlı saldırıda bir kişi öldü, çok sayıda kişi de yaralandı",
-     "ozet": "Polis, Pazar günü Fransız Kampındaki kalabalık tapınağa yapılan silahlı saldırı sonrasında bir şüphelinin tutuklandığını söyledi Kaliforniya'nın merkezindeki bir Sih tapınağına düzenlenen silahlı saldırıda bir kişi öldü, beş kişi de hastanede kaldı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
       {
        "ad": "The Guardian",
-       "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+       "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+      }
+     ]
+    },
+    {
+     "baslik": "Almanya'nın Leverkusen kentinde apartman çöktü",
+     "ozet": "Leverkusen'de bir apartman bloğunun çökmesi sonucu en az iki kişi öldü, kurtarma ekipleri geniş çaplı bir operasyon yürütüyor. Al Jazeera'ya göre birkaç kişi kayıp.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead"
       },
       {
        "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+       "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
       }
      ]
     },
     {
-     "baslik": "ABD Küba'ya asla gelmeyen misillemeye hazırlandı",
-     "ozet": "",
+     "baslik": "Belçika'da Fransızca konuşan topluluğun hükümetine siber saldırı",
+     "ozet": "Belçika'da son haftalarda artan siber saldırılara Valonya-Brüksel Federasyonu hükümeti de hedef oldu; bazı hizmetlerde aksama yaşandığı bildirildi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042"
       }
      ]
     },
     {
-     "baslik": "Küba Devlet Başkanı Diaz-Canel, ABD hükümetinin Küba'yı \"yok etmeye\" çalıştığını söyledi",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5"
-      },
-      {
-       "ad": "Financial Times",
-       "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "baslik": "Zelenskiy, Rusya'nın altyapıya yönelik yeni kitlesel saldırılara hazırlandığını söyledi",
-     "ozet": "",
+     "baslik": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+     "ozet": "Grip ve Kovid-19 salgınının yaşandığı Yunanistan'da hastanelerde maske zorunluluğu getirildi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
       }
      ]
     }
@@ -352,65 +377,61 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
-     "baslik": "Borsa günü düşüşle tamamladı",
-     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
-     "etiket": "teyitli",
+     "baslik": "Borsa İstanbul günü düşüşle kapattı",
+     "ozet": "BIST 100 endeksi günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Ekonomi",
        "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-tamamladi-haberi-852460"
       }
      ]
     },
     {
-     "baslik": "TMB Başkanı Eren: Uluslararası projelerde ulaştırma öne çıktı",
-     "ozet": "Türkiye Müteahhitler Birliği (TMB) Başkanı Erdal Eren, bu yıl uluslararası faaliyetlerde özellikle ulaştırma projelerinin belirleyici olduğunu, en fazla işin Körfez bölgesinde Suudi Arabistan'da…",
+     "baslik": "Hürmüz'deki saldırılar petrol piyasasında arz endişesini artırdı",
+     "ozet": "Dünya Gazetesi'ne göre petrol fiyatları Hürmüz Boğazı'ndaki arz endişesiyle yükselişte. Reuters, saldırıların petrolü hafif yukarı taşıdığını bildiriyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/tmb-baskani-eren-ulastirma-projeleri-one-cikti-3799065"
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/petrol-fiyatlari-yukseliste-hurmuz-bogazinda-arz-endisesi-buyuyor-haberi-852487"
       },
       {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/sektorler/emlak/mb-baskani-erdal-eren-bu-yil-yurt-disi-projelerde-ulastirma-belirleyici-oldu-haberi-852464"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
       }
      ]
     },
     {
-     "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
-     "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
+     "baslik": "Kamu konutlarında 2027 kira bedelleri açıklandı",
+     "ozet": "Kamu konutlarında 2027 yılı aylık kira bedelleri, metrekare başına konutun özelliklerine göre 13,08 lira ile 26,81 lira arasında belirlendi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/kamu-konutlarinda-2027-kira-bedelleri-aciklandi-3799101"
       }
      ]
     },
     {
-     "baslik": "60 saniyede ekonomide bugün (28 Aralık 2026)",
-     "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+     "baslik": "Çin borsalarında teknoloji hisseleri sert düştü",
+     "ozet": "Financial Times'a göre Çin'in CSI 300 endeksi, pandemiden bu yana en büyük yıllık düşüşe doğru ilerliyor; teknoloji hisselerindeki satış dalgası etkili oldu.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547"
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "baslik": "Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz",
-     "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"Devletimizin, işverenlerimizin, çalışanlarımızın ve tüm sosyal taraflarımızın ortak gayretiyle ülkemizde güvenli çalışma kültürünü çok daha ileriye…",
+     "baslik": "Pentagon, Çinli çip üreticisi CXMT'yi kara listeden çıkarıyor",
+     "ozet": "Pentagon, Çinli bellek çipi üreticisi CXMT'yi Çin ordusuna destek vermekle suçlanan şirketler listesinden çıkarma kararı aldı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/pentagon-cinli-cip-ureticisi-cxmt-yi-kara-listeden-cikariyor-3799096"
       }
      ]
     }
@@ -421,19 +442,34 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "Türkiye’nin genç teknoloji geliştiricileri projelerini 81 ilde sergiledi",
-     "ozet": "5. Faz DENEYAP Takımlar Dönemi Final Sergisi, 3 bin 361 takım ve 13 bin 906 öğrencinin katılımıyla 81 ilde eş zamanlı gerçekleştirildi.",
-     "etiket": "tek kaynak",
+     "baslik": "Springer Nature siteleri siber saldırı nedeniyle günlerdir kapalı",
+     "ozet": "Nature ve BioMed Central gibi Springer Nature sitelerine 24 Aralık'ta tespit edilen bir siber saldırının ardından üç gündür erişilemiyor.",
+     "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083"
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+      },
+      {
+       "ad": "Hacker News",
+       "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
       }
      ]
     },
     {
-     "baslik": "Yapay zeka modeli Claude'un masaüstü uygulamasında bilgisayarları inceleyen \"yerleşik modül\" bulunduğu iddiası",
-     "ozet": "ABD merkezli yapay zeka şirketi Anthropic'in Claude modeline ait masaüstü uygulamasında, bazı kullanıcıların bilgisayarlarından çeşitli sistem bilgilerini topladığı öne sürülen bir modül tespit…",
+     "baslik": "Trump, yapay zekâ çip ihracat denetimi yasasını imzalamayacak ama yasalaşmasına izin verecek",
+     "ozet": "The Verge'e göre Trump, Çin'in gelişmiş yapay zekâ çiplerine erişimini sınırlayan yasayı imzalamayacağını, ancak yasalaşmasına izin vereceğini açıkladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      }
+     ]
+    },
+    {
+     "baslik": "Claude masaüstü uygulamasında veri toplayan modül iddiası",
+     "ozet": "Anadolu Ajansı'na göre Anthropic'in Claude masaüstü uygulamasında bazı kullanıcıların bilgisayarlarından sistem bilgileri topladığı öne sürülen bir modül tespit edildiği iddia edildi. İddia henüz bağımsız olarak doğrulanmış değil.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
@@ -443,35 +479,24 @@
      ]
     },
     {
-     "baslik": "GÖKBEY'in görev alanı sağlık hizmetleriyle genişliyor",
-     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, GÖKBEY helikopterinin gelecek yıldan itibaren sağlık ekiplerinin en zorlu coğrafyalarda dahi vatandaşlara daha hızlı ulaşmasını sağlayacağını…",
+     "baslik": "Kozmik ışıktaki bozulmalar karanlık maddeyi ortaya çıkarabilir",
+     "ozet": "ScienceDaily'ye göre gökbilimciler, dalga benzeri karanlık maddenin uzak kozmik kaynaklardan gelen ışıkta gizli izler bırakabileceğini gösteren simülasyonlar geliştirdi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor/4173957"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
       }
      ]
     },
     {
-     "baslik": "TAYFUN yeni yetenekleriyle sahadaki ve masadaki gücü katlayacak",
-     "ozet": "Türk savunma sanayisinin en uzun menzilli füze sistemi TAYFUN, yeni yetenekleriyle gerek operasyonel gerekse diplomatik açıdan önemli güç çarpanı oluşturuyor.",
+     "baslik": "Webb Teleskobu NGC 602 yıldız kümesinin yeni görüntüsünü yayımladı",
+     "ozet": "NASA, James Webb Uzay Teleskobu'nun 18 Aralık tarihli NGC 602 görüntüsünü paylaştı. Küçük Macellan Bulutu'ndaki bu bölgenin yıldız oluşumuna yaklaşık 8 milyon yıl önce başladığı düşünülüyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-yeni-yetenekleriyle-sahadaki-ve-masadaki-gucu-katlayacak/4173411"
-      }
-     ]
-    },
-    {
-     "baslik": "Cahit Arf Kimdir? Matematiğe Katkıları Nelerdir?",
-     "ozet": "Cahit Arf, cebir ve sayılar kuramı alanlarındaki Arf değişmezi ve Hasse-Arf teoremi gibi kendi adıyla anılan kavram ve sonuçlarla tanınan Türk matematikçidir. 11 Ekim 1910 tarihinde Selanik'te…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Evrim Ağacı",
-       "link": "https://evrimagaci.org/cahit-arf-kimdir-matematige-katkilari-nelerdir-24586"
+       "ad": "NASA",
+       "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
       }
      ]
     }
@@ -482,24 +507,24 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Kocamın ölümünü izlemek için günde altı saat yolculuk yaptım",
-     "ozet": "Yaşam sonu kırsal hastane bakımının olmayışı, Eileen Jones'un kocasıyla geçirdiği zamana mal olduğunu söylüyor.",
+     "baslik": "NHS: Yıl sonunda kalp krizi riskindeki artışa dikkat",
+     "ozet": "BBC Health'e göre NHS, bayram dönemi boyunca kalp krizi riskinin arttığına dair uyarıda bulundu ve belirtilere dikkat çekti.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss"
+       "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "baslik": "Hayır kurumunun mektup arkadaşıyla arkadaş olma hizmeti için hibe",
-     "ozet": "Merkezi Shrewsbury'de bulunan Omega'ya 3.000 £ ödül verildi.",
+     "baslik": "D vitamini ile kanser ölümlerinde azalma, ancak yalnızca belirli kişilerde",
+     "ozet": "ScienceDaily'ye göre UK Biobank verilerinin geniş bir analizi, D vitamini eksikliğinin giderilmesinin kanser ölümlerini yaklaşık yüzde 13 azaltabileceğini, ancak yararın kişinin mevcut D vitamini düzeyine bağlı olduğunu öne sürüyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "BBC Health",
-       "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do?at_medium=RSS&at_campaign=rss"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
       }
      ]
     }
@@ -510,43 +535,24 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Muhteşem Gurney geri dönüşünün ardından ikinci seribaşı Van Veen çıktı",
-     "ozet": "İkinci seribaşı Gian van Veen, 31. seribaşı Daryl Gurney'in muhteşem geri dönüşünün ardından PDC Dünya Şampiyonası'ndan elendi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
-      }
-     ]
-    },
-    {
-     "baslik": "Fishery Lane, Galler Büyük Milleti'nin 33-1'lik şok galibiyetini iddia ediyor",
-     "ozet": "Yabancı Balıkçılık Yolu, Chepstow'daki çitlerin üzerinden Galler Büyük Milleti'ni kazandı.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live"
-      }
-     ]
-    },
-    {
-     "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün tamamlandı",
-     "ozet": "İstanbul'da düzenlenen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün sona erdi.",
+     "baslik": "Arda Güler 'Maradona Ödülü'nü kazandı",
+     "ozet": "Real Madrid'de forma giyen 21 yaşındaki milli futbolcu Arda Güler, 2026 Küresel Futbol Ödülleri'nde Maradona Ödülü'nün sahibi oldu.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953"
+       "link": "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951"
+      }
+     ]
+    },
+    {
+     "baslik": "Kadınlar Türkiye Kupası'nı Galatasaray kazandı",
+     "ozet": "Basketbol Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray Çağdaş Faktoring, Fenerbahçe Tarfin'i 55-51 yenerek şampiyon oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813"
       }
      ]
     }
@@ -558,23 +564,12 @@
    "haberler": [
     {
      "baslik": "Türk Dünyası Kütüphaneciler Vakfı ortak alfabe ve müfredat için çalışıyor",
-     "ozet": "Türk Dünyası Kütüphaneciler Vakfı Yönetim Kurulu Başkanı Ali Odabaş, Türk dünyasıyla ilişkileri güçlendirmek amacıyla ortak alfabe ile yayın ve kütüphanecilik eğitiminde ortak müfredat…",
+     "ozet": "Vakıf Yönetim Kurulu Başkanı Ali Odabaş, Türk dünyasıyla ilişkileri güçlendirmek için ortak alfabe ile yayıncılık ve kütüphanecilik eğitiminde ortak müfredat üzerinde çalıştıklarını söyledi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Anadolu Ajansı Kültür-Sanat",
        "link": "https://www.aa.com.tr/tr/kultur/turk-dunyasi-kutuphaneciler-vakfi-ortak-alfabe-ve-mufredat-icin-calisiyor/4174081"
-      }
-     ]
-    },
-    {
-     "baslik": "Dünya Etnospor Birliği Başkanı Erdoğan: Geçmişini bilmeyenin kendine ait bir geleceği olamaz",
-     "ozet": "Bilal Erdoğan, \"Yeni nesillerimize bu büyük mirası, köklü mirası aktarırken de bu düşünceyle aktarıyoruz ki güçlü Türkiye'nin geleceği kendine ait olsun. Kendi kimliğiyle, kendi kültürüyle gelecekte…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/dunya-etnospor-birligi-baskani-erdogan-gecmisini-bilmeyenin-kendine-ait-bir-gelecegi-olamaz/4173364"
       }
      ]
     }
@@ -584,58 +579,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43245249",
-   "baslik_en": "Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.",
-   "baslik_tr": "Orta Derecede Depresyon için Entegre Akupunktur: Randomize Bir Klinik Araştırma.",
-   "dergi": "JAMA network open",
-   "yazarlar": [
-    "Ning B",
-    "Wu Q",
-    "Su S",
-    "et al."
-   ],
-   "tur": "Randomized Controlled Trial, Multicenter Study",
-   "ozet_en": "IMPORTANCE: Evidence for integrated acupuncture to treat moderate depression remains insufficient, and whether combined sertraline brings extra efficacy is unclear. OBJECTIVE: To evaluate the efficacy and safety of integrated acupuncture therapy (IAT) for moderate depression, and to test whether IAT plus sertraline produced additional symptom improvements. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, placebo-controlled, 2 × 2 factorial-randomized clinical trial was conducted at 9 hospitals in China from May 2021 to October 2024.",
-   "ozet_tr": "ÖNEMİ: Orta dereceli depresyonu tedavi etmek için entegre akupunkturun kullanıldığına dair kanıtlar yetersizdir ve kombine sertralinin ekstra etkinlik sağlayıp sağlamadığı belirsizdir. AMAÇ: Orta dereceli depresyon için entegre akupunktur tedavisinin (IAT) etkinliğini ve güvenliğini değerlendirmek ve IAT artı sertralinin semptomlarda ek iyileşme sağlayıp sağlamadığını test etmek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu çok merkezli, plasebo kontrollü, 2 x 2 faktöriyel randomize klinik çalışma, Mayıs 2021'den Ekim 2024'e kadar Çin'deki 9 hastanede gerçekleştirildi.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43245249/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50331"
-  },
-  {
-   "pmid": "43245226",
-   "baslik_en": "Iodinated Contrast Medium Selection by Side Chain Structure for Recurrent Acute Adverse Reactions: The CT-SIDECARE Randomized Clinical Trial.",
-   "baslik_tr": "Tekrarlayan Akut Advers Reaksiyonlar için Yan Zincir Yapısına Göre İyotlu Kontrast Ortamı Seçimi: CT-SIDECARE Randomize Klinik Çalışması.",
+   "pmid": "43245240",
+   "baslik_en": "Frequency of Clinically Significant Low-Dose Methotrexate Laboratory Abnormalities and Monitoring Harms.",
+   "baslik_tr": "Düşük Doz Metotreksat İzleminde Klinik Olarak Anlamlı Laboratuvar Anormallikleri Sıklığı ve İzlemin Zararları",
    "dergi": "JAMA internal medicine",
    "yazarlar": [
-    "Suh CH",
-    "Kim PH",
-    "Lee CW",
+    "Reed GJ",
+    "Yang JX",
+    "El Hasbani G",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Switching to an alternative iodinated contrast medium (ICM) is recommended in patients with a prior ICM-associated adverse drug reaction (ADR), but evidence guiding agent selection is lacking. OBJECTIVE: To evaluate whether an ICM with a different vs the same N-(2,3-dihydroxypropyl) carbamoyl (DHPC) side chain structure as the index ICM reduces recurrent acute ADRs. DESIGN, SETTING, AND PARTICIPANTS: This pragmatic, parallel, double-blind, randomized clinical trial was conducted at a single tertiary center in Seoul, Korea, between July 2024 and March 2026. Adult outpatients with a prior acute ICM-associated ADR undergoing contrast-enhanced CT were enrolled.",
-   "ozet_tr": "ÖNEMİ: Daha önce ICM ile ilişkili advers ilaç reaksiyonu (ADR) geçirmiş olan hastalarda alternatif bir iyotlu kontrast maddeye (ICM) geçilmesi önerilir, ancak ajan seçimine yön veren kanıtlar eksiktir. AMAÇ: ICM indeksi olarak farklı ve aynı N-(2,3-dihidroksipropil) karbamoil (DHPC) yan zincir yapısına sahip bir ICM'nin tekrarlayan akut ADR'leri azaltıp azaltmadığını değerlendirmek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu pragmatik, paralel, çift kör, randomize klinik çalışma, Temmuz 2024 ile Mart 2026 arasında Seul, Kore'deki tek bir üçüncü basamak merkezde gerçekleştirildi. Daha önce akut ICM ile ilişkili ADR geçirmiş ve kontrastlı BT uygulanan yetişkin ayakta tedavi hastaları dahil edildi.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43245226/",
-   "doi": "https://doi.org/10.1001/jamainternmed.2026.6676"
+   "tur": "Kohort çalışması",
+   "ozet_en": "Researchers followed 2,414 people with immune-mediated inflammatory disease who started low-dose methotrexate in Minnesota and Wisconsin. Of 121,995 monitoring blood tests, 3.7% were abnormal, but only 0.09% were clinically significant abnormalities attributable to the drug. Only one of seven possible methotrexate-related organ injuries was found through monitoring alone. The authors suggest that less frequent monitoring should be studied.",
+   "ozet_tr": "Araştırmacılar Minnesota ve Wisconsin'de düşük doz metotreksat başlayan, bağışıklık aracılı iltihabi hastalığı olan 2.414 kişiyi izledi. 121.995 izlem testinin yüzde 3,7'si anormaldi, ancak ilaca bağlanan klinik olarak anlamlı anormallik oranı yalnızca yüzde 0,09'du. İlaca bağlı olabileceği düşünülen yedi organ hasarından yalnızca biri sadece izlemle saptandı. Yazarlar, daha seyrek izlemin araştırılmasını öneriyor.",
+   "neden_onemli": "Romatizma gibi hastalıklarda sık kullanılan bir ilacın sık kan tahlili izleminin yararı sorgulanıyor; ancak ilacı kullananlar izlem planını kendi başlarına değiştirmemeli.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245240/",
+   "doi": "https://doi.org/10.1001/jamainternmed.2026.6836"
   },
   {
-   "pmid": "43245246",
-   "baslik_en": "Pediatric Obesity and Labor Market Outcomes.",
-   "baslik_tr": "Pediatrik Obezite ve İşgücü Piyasası Sonuçları.",
+   "pmid": "43245247",
+   "baslik_en": "Socioeconomic Deprivation, Urbanicity, and Geographic Access to US Trauma Centers.",
+   "baslik_tr": "Sosyoekonomik Yoksunluk, Kentsellik ve ABD'deki Travma Merkezlerine Coğrafi Erişim",
    "dergi": "JAMA network open",
    "yazarlar": [
-    "Putri RR",
-    "Marcus C",
-    "Danielsson P",
+    "Alvarado FJ",
+    "Helderop E",
+    "Williams T",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "IMPORTANCE: Pediatric obesity has been associated with adverse educational and health outcomes, but its impact on early labor market participation has been less studied, despite important implications for population health and social inequality. OBJECTIVE: To examine whether pediatric obesity is associated with labor market participation at age 25 years, compared with matched population comparators. DESIGN, SETTING, AND PARTICIPANTS: This is a nationwide cohort study in Sweden with general population comparators.",
-   "ozet_tr": "ÖNEMİ: Pediatrik obezite, olumsuz eğitim ve sağlık sonuçlarıyla ilişkilendirilmiştir, ancak toplum sağlığı ve sosyal eşitsizlik açısından önemli sonuçlarına rağmen, bunun işgücü piyasasına erken katılım üzerindeki etkisi daha az incelenmiştir. AMAÇ: Eşleştirilmiş popülasyon karşılaştırıcılarıyla karşılaştırıldığında, pediatrik obezitenin 25 yaşında işgücü piyasasına katılımla ilişkili olup olmadığını incelemek. TASARIM, YERLEŞİM VE KATILIMCILAR: Bu, İsveç'te genel nüfus karşılaştırıcılarının kullanıldığı ülke çapında bir kohort çalışmasıdır.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43245246/",
-   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50775"
+   "tur": "Kesitsel çalışma",
+   "ozet_en": "This cross-sectional study covered about 325 million US residents in 25,708 zip code areas. Only 37.1% of areas were within 30 minutes of a level I or II trauma center, while 32.8% were more than 60 minutes away. Neighborhood deprivation was highest in the most remote rural areas, and higher deprivation was linked to lower odds of being within 30 minutes of a trauma center. The design shows association, not cause.",
+   "ozet_tr": "Bu kesitsel çalışma ABD'de yaklaşık 325 milyon kişiyi ve 25.708 posta kodu bölgesini kapsadı. Bölgelerin yalnızca yüzde 37,1'i seviye I veya II bir travma merkezine 30 dakikadan yakınken yüzde 32,8'i 60 dakikadan uzaktaydı. Mahalle düzeyindeki yoksunluk en çok uzak kırsal bölgelerde yüksekti ve yoksunluk arttıkça 30 dakika içinde travma merkezine ulaşma olasılığı azalıyordu. Çalışma tasarımı nedensellik değil, ilişki gösterir.",
+   "neden_onemli": "Acil sağlık hizmetine erişimdeki eşitsizlik, kazalarda yaşam şansını etkileyebilecek bir halk sağlığı sorunu olarak öne çıkıyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245247/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50723"
+  },
+  {
+   "pmid": "43245248",
+   "baslik_en": "Long-Term Morbidity and Mortality Among 5-Year Survivors of Childhood Medulloblastoma.",
+   "baslik_tr": "Çocukluk Çağı Medulloblastomundan 5 Yıl Sağ Kalanlarda Uzun Dönem Hastalık ve Ölüm",
+   "dergi": "JAMA network open",
+   "yazarlar": [
+    "Tabatneck ME",
+    "Ward ZJ",
+    "Stratton K",
+    "et al."
+   ],
+   "tur": "Simülasyon modelleme çalışması",
+   "ozet_en": "This simulation study used data on 924 five-year survivors of childhood medulloblastoma diagnosed between 1970 and 1999. About 46% were projected to be alive at age 50, roughly half the rate of the general population. Late recurrence fell over the decades, while projected risks of secondary glial tumors and stroke rose. Results are model-based projections, and the group treated without cranial radiation was small and uncertain.",
+   "ozet_tr": "Bu simülasyon çalışması, 1970-1999 arasında tanı alan ve 5 yıl hayatta kalan 924 çocukluk çağı medulloblastom hastasının verilerini kullandı. Hastaların yaklaşık yüzde 46'sının 50 yaşında hayatta olacağı öngörüldü; bu oran genel nüfusun yaklaşık yarısı. Geç nüks oranı on yıllar içinde düştü, ikincil glial tümör ve inme riskleri ise arttı. Sonuçlar model tahminidir; kafa ışınlaması almayan grup küçük ve belirsizdi.",
+   "neden_onemli": "Çocukluk çağı kanserinden kurtulanların ömür boyu takibinin neden önemli olduğunu gösteriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245248/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50714"
   }
  ]
 }
