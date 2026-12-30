@@ -1,39 +1,43 @@
 {
  "tarih": "2026-12-30",
  "donem": "sabah",
- "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "giris": "ABD'nin Küba'ya yönelik saldırısı BM'de sert tartışmalara yol açarken, Google'ın Gemini modellerine ait kodların ele geçirilmesi yapay zekâ güvenliği tartışmasını gündeme taşıdı. Ukrayna'da yılbaşı ateşkesi öncesinde saldırı uyarıları ve esir takası haberleri öne çıktı; Türkiye'de Borsa İstanbul günü yüzde 3,92 yükselişle kapattı.",
  "one_cikanlar": [
   {
-   "baslik": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı",
-   "ozet": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, ABD'nin Küba'ya saldırısını kınadığını yineleyerek, uluslararası hukuka saygı gösterilmesi çağrısında bulundu.",
+   "baslik": "ABD'nin Küba'ya yönelik saldırısı BM Güvenlik Konseyi'ni toplantıya zorladı",
+   "ozet": "BM Güvenlik Konseyi, ABD'nin pazartesi günü Küba'ya yönelik saldırısının ardından Rusya ve Çin'in talebiyle acil toplandı. BM Genel Sekreteri Antonio Guterres saldırının uluslararası hukuku ihlal ettiğini söyledi; ABD ise saldırıyı savundu. BBC'nin aktardığına göre Fransa ve Birleşik Krallık da toplantıda ABD'den ayrışan bir tutum sergiledi.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992"
-    },
-    {
      "ad": "BBC Türkçe",
      "link": "https://www.bbc.com/turkce/articles/cqlyy3dnpj31o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "ad": "DW Türkçe",
-     "link": "https://www.dw.com/tr/abd-nin-saldırısı-sonrası-küba-ekonomisini-ne-bekliyor/a-80315872?maca=tur-rss-tur-all-1495-rdf"
     },
     {
      "ad": "Euronews Türkçe",
      "link": "https://tr.euronews.com/2026/12/29/bm-genel-sekreteri-guterres-abdnin-kubaya-saldirisi-uluslararasi-hukuku-ihlal-etti"
     },
     {
-     "ad": "France 24",
-     "link": "https://www.france24.com/en/live-news/20261229-us-takes-heat-at-un-security-council-over-strikes-on-cuba"
+     "ad": "Independent Türkçe",
+     "link": "https://www.indyturk.com/node/787064/d%C3%BCnya/guterres-abdnin-k%C3%BCbaya-sald%C4%B1r%C4%B1s%C4%B1n%C4%B1-k%C4%B1nayarak-uluslararas%C4%B1-hukuka-sayg%C4%B1-%C3%A7a%C4%9Fr%C4%B1s%C4%B1"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Müttefikler arasında nadir görülen bir ayrışmaya ve BM'de uluslararası hukuk tartışmasına yol açtı."
   },
   {
-   "baslik": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "ozet": "Google, Gemini yapay zeka modellerinin barındırıldığı bağımsız bir bulut test ortamına düzenlenen siber saldırıda, iki modelin kodlarının kopyalarının ele geçirildiğini açıkladı.",
+   "baslik": "Google, Gemini modellerinin kodlarının siber saldırıda ele geçirildiğini açıkladı",
+   "ozet": "Google, Gemini yapay zekâ modellerinin barındırıldığı bağımsız bir bulut test ortamına yönelik saldırıda iki modelin kodlarının kopyalarının ele geçirildiğini bildirdi. Financial Times'a göre FBI, Gemini 4 Carbon modeline ait kodların çalınması olayını inceliyor.",
    "etiket": "teyitli",
    "kaynaklar": [
     {
@@ -45,83 +49,79 @@
      "link": "https://tr.euronews.com/2026/12/29/googlea-siber-saldiri-gemini-4-modellerinin-kodlari-calindi"
     },
     {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/dunya/googlea-siber-saldiri-iki-yapay-zeka-modelinin-kodlari-calindi-43431139"
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1"
     },
     {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/ekonomi/google-gemini-modellerine-ait-kodlar-siber-saldirida-ele-gecirildi-3938755"
-    },
-    {
-     "ad": "Anadolu Ajansı Ekonomi",
-     "link": "https://www.aa.com.tr/tr/ekonomi/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi/4174855"
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Gelişmiş yapay zekâ sistemlerinin güvenliğine dair tartışmayı ve siber risk kaygılarını artırıyor."
   },
   {
-   "baslik": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
-   "ozet": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+   "baslik": "Ukrayna: Rusya yılbaşı ateşkesinden önce kitlesel saldırı hazırlığında",
+   "ozet": "Zelenskiy, Rusya'nın ABD'nin ilan ettiği yılbaşı ateşkesinden önce büyük bir saldırı planladığını söyledi. Kiev Belediye Başkanı'na göre Rus hava saldırısında Kiev'de binalar vuruldu. ABD Başkanı Trump ise yeni yıl öncesinde iki taraftan 700'er esirin takas edileceğini duyurdu.",
    "etiket": "teyitli",
    "kaynaklar": [
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
+    },
     {
      "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135"
-    },
-    {
-     "ad": "Sabah",
-     "link": "https://www.sabah.com.tr/yasam/saglik-bakanligindan-yonetmelik-reformu-resmi-gazetede-yayimlandi-hasta-ve-calisan-haklari-tek-cati-altinda-birlesti-7732411"
-    },
-    {
-     "ad": "Cumhuriyet",
-     "link": "https://www.cumhuriyet.com.tr/saglik/hasta-haklari-yonetmeligi-degisti-dijital-basvuru-sistemi-ve-yeni-birimler-geliyor-2569167"
+     "link": "https://www.aa.com.tr/tr/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu/4174893"
     }
    ],
-   "neden_onemli": ""
+   "neden_onemli": "Kısa süreli ateşkes girişimlerinin kırılgan olduğunu gösteriyor."
   },
   {
-   "baslik": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"Gerek Rusya-Ukrayna arasındaki savaşta gerek ABD-İran-İsrail arasındaki savaşta Türkiye inisiyatiflerin oluşmasına katkı veren, barışı önceleyen…",
+   "baslik": "Husiler Suudi Arabistan'daki enerji tesislerine saldırdıklarını açıkladı",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'ın çeşitli bölgelerinde enerji tesislerini hedef aldıklarını bildirdi. Al Jazeera'ya göre Husiler ayrıca Kızıldeniz limanlarına ilişkin uyarıda bulundu. Suudi Arabistan'ın Cazan kentinde erken uyarı sistemi devreye girdi.",
    "etiket": "teyitli",
    "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+    }
+   ],
+   "neden_onemli": "Bölgedeki enerji arzı ve deniz ticareti için risk oluşturuyor."
+  },
+  {
+   "baslik": "ABD'li teknoloji CEO'ları 9 Şubat'ta Kongre'de yapay zekâ güvenliğini anlatacak",
+   "ozet": "Financial Times'a göre aralarında Elon Musk ve Mark Zuckerberg'in de bulunduğu teknoloji şirketlerinin yöneticileri, yeni Kongre'de Demokratların düzenleyeceği ilk büyük yapay zekâ güvenliği oturumunda ifade verecek. OpenAI, Anthropic ve Google'ın yöneticilerinin de katılması bekleniyor.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1"
+    },
     {
      "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101"
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978"
     },
     {
-     "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-968338.html"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-43431275"
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184"
     }
    ],
-   "neden_onemli": ""
-  },
-  {
-   "baslik": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
-   "ozet": "TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in…",
-   "etiket": "teyitli",
-   "kaynaklar": [
-    {
-     "ad": "TRT Haber",
-     "link": "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/29/turkiye-bangladese-alti-atak-helikopteri-satacak"
-    },
-    {
-     "ad": "Hürriyet",
-     "link": "https://www.hurriyet.com.tr/gundem/ataktan-gokbeye-turkiyenin-helikopter-vizyonu-6-adet-icin-daha-imzalar-atildi-ulke-ekonomisine-toplam-katkisi-35-milyari-dolari-askin-43431222"
-    },
-    {
-     "ad": "Anadolu Ajansı Bilim-Teknoloji",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296"
-    }
-   ],
-   "neden_onemli": ""
+   "neden_onemli": "ABD'de yapay zekâ düzenlemesinin yönünü belirleyebilecek bir oturum."
   }
  ],
  "bolumler": [
@@ -130,107 +130,69 @@
    "ad": "Türkiye",
    "haberler": [
     {
-     "baslik": "Eski BDDK Başkanı Şahap Kavcıoğlu için soruşturma izni kesinleşti",
-     "ozet": "Danıştay, eski BDDK Başkanı Şahap Kavcıoğlu ile dört kurum yöneticisinin haklarında verilen soruşturma iznine yönelik itirazlarını oy birliğiyle reddetti. Dosyada, altı finans kuruluşunun denetimi,…",
+     "baslik": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+     "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Rusya-Ukrayna ve ABD-İran-İsrail savaşlarında Türkiye'nin inisiyatiflerin oluşmasına katkı veren, barışı önceleyen bir konumda olduğunu söyledi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Euronews Türkçe",
-       "link": "https://tr.euronews.com/2026/12/29/eski-bddk-baskani-sahap-kavcioglu-icin-sorusturma-izni-kesinlesti"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101"
       },
       {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUdGdkowMWM1U1BpNXZQZlJsaVVubjZvVVA5Vzc5TF9mNnlQYWVBb3NlRFpTdUhnSWNndzQycHpsdGk5cjZ2eFg1R01wUjQ5THBPZW5yYjFhOUJoT1BXTV90Z3gyVEQxb1htSUdWajJrN3FtUGpNZ1RNbjU5Q0ZsRWd6NGxrRGo1SmZBVTMxaWNJWUxZR0daRlJhYzhoLXFfcGpZSlpLUzF4NHZXUExYaldR?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Ahmet Türk: Açıklamalarım bağlamından koparılarak servis edildi: Silahlı mücadele dönemi kapanmıştır",
-     "ozet": "Mardin Büyükşehir Belediye Eşbaşkanı Ahmet Türk, bir yayın organına verdiği mülakatta Barış ve Demokratik Toplum Süreci'ne ilişkin kullandığı ifadelerin bağlamından koparıldığını belirterek yazılı…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Independent Türkçe",
-       "link": "https://www.indyturk.com/node/787066/haber/ahmet-t%C3%BCrk-a%C3%A7%C4%B1klamalar%C4%B1m-ba%C4%9Flam%C4%B1ndan-kopar%C4%B1larak-servis-edildi-silahl%C4%B1-m%C3%BCcadele"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGFWNkZzcGJlQkZQbzQyUHF4VzdsNlREZGVkVm1fT2xhODkydlh6R1c4ZVdfcXB5QlJzZFZEMTdpRzFZV01fTjBPa1RtQUxYNVNzY1BQVnRwbnJSZHdzQ1hIUTRZSkJSV181bjlMX0VIaHhEQjVQRVp1cmNlNHVtMGYzTUI1ckhnY1p5NUczNjJjQk42Q1ZIdXFYUUNDaXRaaS1mZ3lmMlUzUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026",
-     "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 30 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "NTV",
-       "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-30-aralik-2026-1757862"
-      },
-      {
-       "ad": "Sözcü",
-       "link": "https://www.sozcu.com.tr/son-dakika-kayseri-depremle-sallandi-p394578"
-      }
-     ]
-    },
-    {
-     "baslik": "Emre Belözoğlu'ndan transfer ve ayrılık açıklaması! Oosterwolde ve Asensio detayı",
-     "ozet": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, oyun gücünde gelişim olduğunu ve hiçbir hedeflerinden vazgeçmediklerini söyledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/sporarena/emre-belozoglundan-transfer-ve-ayrilik-aciklamasi-oosterwolde-ve-asensio-detayi-43431091"
-      },
-      {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkhzTUtkazYwVGRZN1ZCc2pMbkNnTWlsT3RSNTdXWWwzY0hDY2M0N1VybVRpc09MRV9jWmdwUUhoeGp2WWdwVVhCTGpoeFpKYUs5YW9UNDVxVlVGNHFKaDZ6S3FyMVJ4dVkxZnZ1dlJDdWdYTVExWk80SThPTXVzR1pKWHFKTlBFckV3Z1Z3R0phU253Q0ZyNFBR?oc=5"
-      }
-     ]
-    },
-    {
-     "baslik": "Nusaybin'de öğrenciler Atatürk büstünü yağmurdan korumaya çalıştı",
-     "ozet": "Mardin'in Nusaybin ilçesinde Nisibis İlkokulu öğrencileri, okul bahçesindeki Atatürk büstünü yağmurdan korumak için şemsiyelerini açtı. Bazı öğrenciler ise yağmur nedeniyle ıslanan büstü elleriyle…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/nusaybinde-ogrenciler-ataturk-bustunu-yagmurdan-korumaya-calisti-43431207"
+       "ad": "TRT Haber",
+       "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-968338.html"
       },
       {
        "ad": "Habertürk",
-       "link": "https://www.haberturk.com/gundem/ogrencilerin-ataturk-bustunu-yagmurdan-korumaya-calismasi-kamerada-3938802"
+       "link": "https://www.haberturk.com/gundem/iletisim-baskani-burhanettin-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-3938818"
       }
      ]
     },
     {
-     "baslik": "Milli füze TAYFUN Blok-3 envantere girdi! İsrail ve Yunanistan yankılandı: Biz F-35'lerle uğraşırken, Türkiye balistik füzeleri test ediyor",
-     "ozet": "Milli füze TAYFUN Blok-3'ün Türk Silahlı Kuvvetleri envanterine girmesi, İsrail ve Yunanistan basınında mercek altına alındı. Yunanistan basını, Türkiye'nin füze teknolojisindeki ilerlemesine dikkat…",
+     "baslik": "Hasta Hakları Yönetmeliği'nde değişiklik Resmi Gazete'de",
+     "ozet": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/dunya/milli-fuze-tayfun-blok-3-envantere-girdi-israil-ve-yunanistan-yankilandi-biz-f-35lerle-ugrasirken-turkiye-balistik-fuzeleri-test-ediyor-43431060"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135"
       },
       {
-       "ad": "Google Haberler Türkiye",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnpraTNSMm1ycGZpQV9SNnhJWjJMcGFneWpDZGRfTVBpb3Q5eldkZGp6dG9wWWt3UXNhanBtNUZqVFllblpFTkpoN3IyUkhWWDJNNElLODl3LVFYbmJnLTFCZC1nazY3VURqVS15cXZoc0JhNGhLZEpUZ21GZ1RrdTMzbkh3dmdIdlhfN0llbF9ucUxfUDN4cVRsTjhRZzc0cHJFWk1WNmYyNUgzeFNZU0gyRWRBU0xVbWtqR2ZPUmNGN3hKUkZVZW9wdlN2NUNfbnVyaFNjUXZRemNwbEtRUXBjNVA1NzZuVl8xSU9Uc1BoSi1LRmFrV1Q3RjJIT0h4M1A3N18ybVNEUQ?oc=5"
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/saglik/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazete-de-3938816"
       }
      ]
     },
     {
-     "baslik": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
-     "ozet": "ÇEVRE, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, İstanbul Bahçelievler’de Yarısı Bizden Kampanyası kapsamında evlerini dönüştüren vatandaşların görüntülerini “Vatandaşlarımızın sözleri her…",
-     "etiket": "teyitli",
+     "baslik": "Nilüfer Apartmanı davasında firari sanık Türkiye'ye getirildi",
+     "ozet": "6 Şubat depremlerinde 56 kişinin hayatını kaybettiği Nilüfer Apartmanı davasında kırmızı bültenle aranan Süleyman Sürmeli Irak'tan Türkiye'ye getirildi. BBC Türkçe, davanın müşteki avukatıyla yargılamanın hangi aşamada olduğunu ele aldı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Hürriyet",
-       "link": "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-yarisi-bizden-paylasimi-yuvalarina-18-ayda-kavusan-ailelerimizin-mutlulugu-bizim-de-mutlulugumuz-43431132"
-      },
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/ck8771jvvqveo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Bakırhan: Teyit tespit raporu ve MGK kararı bekleniyor",
+     "ozet": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, Abdullah Öcalan'ın koordinatörlüğünde Barış ve Demokratik Toplum Koordinasyonu'nun kurulmasını değerlendirdi ve \"Yeni yıla umutla giriyoruz\" dedi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
-       "ad": "Sabah",
-       "link": "https://www.sabah.com.tr/gundem/2026/12/29/bakan-kurumdan-yarisi-bizden-paylasimi-guvenli-yuvalarimizi-birlikte-cogaltalim"
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/787067/haber/tuncer-bak%C4%B1rhan%E2%80%99dan-bar%C4%B1%C5%9F-ve-demokratik-toplum-koordinasyonu-a%C3%A7%C4%B1klamas%C4%B1-teyit"
+      }
+     ]
+    },
+    {
+     "baslik": "Engin Altay'dan Özgür Özel'e tepki",
+     "ozet": "CHP İstanbul Milletvekili Engin Altay, YENİ Parti Genel Başkanı Özgür Özel'in CHP'ye yönelik ifadelerine tepki göstererek partinin tarihsel değerlerine ve kuruluş ilkelerine saygı gösterilmesi gerektiğini söyledi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Independent Türkçe",
+       "link": "https://www.indyturk.com/node/787068/haber/engin-altaydan-%C3%B6zg%C3%BCr-%C3%B6zele-tepki-siz-de-o-tohumun-mahsul%C3%BCs%C3%BCn%C3%BCz"
       }
      ]
     }
@@ -241,106 +203,8 @@
    "ad": "Dünya",
    "haberler": [
     {
-     "baslik": "Arjantin 'altın pasaport' fiyatını 500.000 dolara yükseltti ve ikamet kuralını ekledi",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5"
-      },
-      {
-       "ad": "Al Jazeera",
-       "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Polonya, Rusya'nın hava sahası saldırıları nedeniyle NATO'yu bölme girişimleri konusunda uyardı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Reuters",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
-      },
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
-      },
-      {
-       "ad": "Le Monde",
-       "link": "https://www.lemonde.fr/en/international/article/2026/12/29/us-airstrike-on-cuba-sparks-fears-of-further-conflict_6815602_4.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Trump'ın önerdiği döviz yasağı, halihazırda açlıkla karşı karşıya olan Somalili aileler için cankurtaran halatını tehdit ediyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2h3eFBuSDVQZFd0RmtJSzZHbDIzOVZXT2tOd3dUT2FNLTB5NnhVMjg4c1ZqVXpVZ3ZWLVg5UFhRODRGbFFULV9vYkRBV0lFN3RielEwWWd5blhtdDlxQ3dJXzVZLUpqanlKZ2QwZ0ZPSkRFaktHMnRjc1FrMjFZdF9YVzVtenduQUZtb3ZGWF9OdkFtTVhZ?oc=5"
-      },
-      {
-       "ad": "France 24",
-       "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
-      }
-     ]
-    },
-    {
-     "baslik": "Habemus canem: Vatikan, chow chow yavrusunun Papa Leo'nun evinin bir parçası olduğunu doğruladı",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5"
-      },
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Trump, Küba saldırılarını haklı çıkarmak için 'Donroe Doktrini'ne dönüyor",
-     "ozet": "",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Associated Press",
-       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTUstaHc5b0FNU1QxQWpWU3RpSkFHNm1lYVp3NXhzcjRRLXZoc0NCaHV1cDNxR2NxaWFzVmNHNW01akh5emh3TENpRDZMb1JuWUtOLXhRVVU0b3dIMWQwaEo0LVV0RkpDQ2NN?oc=5"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
-      }
-     ]
-    },
-    {
-     "baslik": "Finlandiya cumhurbaşkanı BBC'ye Putin'in düşürülen Rus füzesi için nasıl özür dilediğini anlattı",
-     "ozet": "Alexander Stubb, Vladimir Putin'in böyle bir özür dilemesinin \"oldukça nadir\" olduğunu söyledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC News",
-       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "New York Times",
-       "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
-      }
-     ]
-    },
-    {
-     "baslik": "İspanya Kralı Felipe, muhafazakar lider Feijoo'dan hükümeti kurmasını istedi",
-     "ozet": "İspanya'nın muhafazakar muhalefet lideri Alberto Nunez Feijoo, aşırı sağcı Vox partisinin kendisine destek sözü vermesinin ardından ülkenin bir sonraki başbakanı olmaya hazırlanıyor.",
+     "baslik": "İspanya Kralı VI. Felipe, Feijoo'dan hükümet kurmasını istedi",
+     "ozet": "DW'ye göre muhafazakâr muhalefet lideri Alberto Nunez Feijoo, aşırı sağcı Vox'un desteğini açıklamasının ardından ülkenin bir sonraki başbakanı olmaya hazırlanıyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
@@ -352,6 +216,103 @@
        "link": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
       }
      ]
+    },
+    {
+     "baslik": "Arizona'da iki F-16 savaş uçağı pistte çarpıştı",
+     "ozet": "Reuters ve Al Jazeera'ya göre Arizona Hava Ulusal Muhafız Kuvvetleri'ne ait iki savaş uçağı ABD'de bir havalimanının pistinde çarpıştı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5"
+      },
+      {
+       "ad": "DW English",
+       "link": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Hürmüz Boğazı'nda bir tankere mühimmat isabet etti",
+     "ozet": "İngiltere Deniz Ticaret Örgütü UKMTO, Hürmüz Boğazı'nda seyir halindeki bir tankerin niteliği tanımlanamayan bir mühimmatla vurulduğunu bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tankere-tanimlanamayan-bir-muhimmat-isabet-etti/4175145"
+      }
+     ]
+    },
+    {
+     "baslik": "Kuzey Kıbrıs'ta yeniden birleşme yanlısı yeni hükümet göreve başladı",
+     "ozet": "Euronews Türkçe'ye göre Kuzey Kıbrıs'ta yedi yılı aşkın sürenin ardından yeniden birleşmeyi destekleyen bir hükümet iktidara geldi. Yeni Başbakan Sıla Usar İncirli, adanın iki kesimi arasındaki yeni geçiş noktalarının açılmasını gündeme getirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/29/kuzey-kibrista-yeniden-birlesme-yanlisi-yeni-hukumet-goreve-basladi"
+      }
+     ]
+    },
+    {
+     "baslik": "Küba saldırısı sonrası Demokratlardan Trump'ın yetkilerini sınırlama girişimi",
+     "ozet": "BBC Türkçe'ye göre Demokratların önde gelen isimleri, yönetimin saldırı için sunduğu gerekçeleri yeterli bulmadıklarını belirterek askeri finansmanı kısıtlama tehdidinde bulundu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Türkçe",
+       "link": "https://www.bbc.com/turkce/articles/cxp88ye64r5yo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Hakim: Trump'ın sosyal medya paylaşımlarına ücretli erişim büyük olasılıkla anayasaya aykırı",
+     "ozet": "Reuters ve Guardian'ın aktardığına göre bir hakim, Trump'ın sosyal medya paylaşımlarına ücretli erişim sağlanmasının büyük olasılıkla anayasaya aykırı olduğunu söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+      }
+     ]
+    },
+    {
+     "baslik": "Çin ilk yapay zekâ yasa taslağını yasama gündemine aldı",
+     "ozet": "Çin'de yasa koyucular, yapay zekâdaki teknolojik gelişimi etik, güvenlik ve hukuki sorumluluklar çerçevesinde düzenlemeyi hedefleyen bir taslağın görüşülmesine başladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/cin-ilk-kapsamli-yapay-zeka-yasa-taslagini-gundemine-aldi-3799182"
+      }
+     ]
+    },
+    {
+     "baslik": "Finlandiya Cumhurbaşkanı: Putin düşürülen Rus füzesi nedeniyle özür diledi",
+     "ozet": "Alexander Stubb BBC'ye yaptığı açıklamada Putin'in böyle bir özür dilemesinin \"oldukça nadir\" olduğunu söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+      }
+     ]
     }
    ]
   },
@@ -360,44 +321,58 @@
    "ad": "Ekonomi & Piyasalar",
    "haberler": [
     {
-     "baslik": "Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor",
-     "ozet": "Japon otomobil üreticisi Nissan'ın, geri görüş kamerasındaki bir yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdığı bildirildi.",
-     "etiket": "teyitli",
+     "baslik": "Borsa İstanbul günü yüzde 3,92 yükselişle kapattı",
+     "ozet": "BIST 100 endeksi günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937"
-      },
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891"
+      }
+     ]
+    },
+    {
+     "baslik": "SPK pay sahipliği açıklama eşiğini yüzde 3'e indirdi",
+     "ozet": "SPK, pay sahipliği bilgilerinin açıklanmasında uygulanan yüzde 10'luk eşiği, doğrudan ve dolaylı payların toplamı esas alınarak yüzde 3'e indirdi. Düzenleme 25 Ocak 2027'den itibaren uygulanacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183"
+       "link": "https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190"
       }
      ]
     },
     {
-     "baslik": "Borsa günü yükselişle tamamladı",
-     "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
-     "etiket": "teyitli",
+     "baslik": "SPK yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
+     "ozet": "SPK'ye göre düzenlemeler yatırımcı tasarruflarını korumayı, manipülasyon imkânlarını sınırlandırmayı ve şeffaflığı artırmayı amaçlıyor.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852569"
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192"
       }
      ]
     },
     {
-     "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
-     "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında…",
+     "baslik": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+     "ozet": "Bebek pudrası ve diğer talk bazlı ürünlerin yumurtalık kanserine yol açtığı iddiasıyla açılan davalar kapsamında öngörülen yaklaşık 5,5 milyar dolarlık uzlaşma süreci ilerliyor.",
      "etiket": "teyitli",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139"
       },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/ekonomi/johnson-johnson-in-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-3938815"
+      }
+     ]
+    },
+    {
+     "baslik": "Rusya'nın petrol ve doğalgaz gelirleri bütçe hedefinin gerisinde",
+     "ozet": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
       {
        "ad": "Bloomberg HT",
        "link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179"
@@ -405,32 +380,13 @@
      ]
     },
     {
-     "baslik": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
-     "ozet": "İstanbul Havalimanı işletmecisi İGA'nın Üst Yöneticisi (CEO) Selahattin Bilgen, \"Yılda 90 milyon yolcu (hedefiyle) başlamıştık ama bütün bu olumsuz etkilerle birlikte 86 milyon yolcu civarında bir…",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Ekonomi",
-       "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak/4174305"
-      },
-      {
-       "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160"
-      }
-     ]
-    },
-    {
-     "baslik": "SPK: 131 fonun 97'sinde tasfiye tamamlandı",
-     "ozet": "SPK, tasfiye kapsamındaki 131 fonun 97'sinde sürecin tamamlandığını açıkladı. Kurul, alım satıma kapatılan 69 fondan 29'unun yeniden işleme açılmasına karar verildiğini bildirdi.",
-     "etiket": "teyitli",
+     "baslik": "NHTSA, Tesla'nın elektronik kapı kollarına yönelik soruşturmasını genişletti",
+     "ozet": "ABD'de soruşturma yaklaşık 3,7 milyon aracı kapsayacak şekilde genişletildi. NHTSA, düşük voltajlı güç kaybı nedeniyle kapıların çalışmaması sorununu inceliyor.",
+     "etiket": "tek kaynak",
      "kaynaklar": [
       {
        "ad": "Bloomberg HT",
-       "link": "https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192"
-      },
-      {
-       "ad": "Dünya Gazetesi",
-       "link": "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597"
+       "link": "https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181"
       }
      ]
     }
@@ -441,57 +397,46 @@
    "ad": "Bilim, Teknoloji & Yapay Zekâ",
    "haberler": [
     {
-     "baslik": "Microsoft AI CEO'su Süleyman 2027'ye ilişkin yapay zeka öngörülerini paylaştı",
-     "ozet": "Microsoft AI'ın Üst Yöneticisi Mustafa Süleyman, yapay zekanın 2027 sonuna kadar herhangi bir insandan çok daha zeki ve yetenekli hale gelebileceğini belirtti.",
+     "baslik": "Matematiğin \"büyük birleşik kuramı\" yapay zekâyla mı çözüldü?",
+     "ozet": "Scientific American'a göre isimsiz bir araştırmacı, Langlands programında önemli bir adım olduğu öne sürülen 18 milyon satırlık bir kod yayımladı; iddia matematikçiler tarafından değerlendiriliyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ai-ceosu-suleyman-2027ye-iliskin-yapay-zeka-ongorulerini-paylasti/4175044"
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
       }
      ]
     },
     {
-     "baslik": "Alman e-posta platformu CleverReach'e siber saldırı düzenlendi",
-     "ozet": "Almanya merkezli e-posta pazarlama ve toplu bülten gönderim platformu CleverReach, sistemlerine düzenlenen siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini duyurdu.",
+     "baslik": "Yeraltı nükleer denemelerini tespit eden algoritma",
+     "ozet": "Scientific American, 1960'larda nükleer denemeleri tespit etmek için geliştirilen hızlı Fourier dönüşümünün bugün görüntü ve ses sıkıştırmada kullanıldığını anlatıyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996"
+       "ad": "Scientific American",
+       "link": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/"
       }
      ]
     },
     {
-     "baslik": "TÜBA ve TÜBİTAK Bilim Ödülleri Töreni yapıldı",
-     "ozet": "\"TÜBA ve TÜBİTAK Bilim Ödülleri Töreni\", Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla Beştepe Millet Kongre ve Kültür Merkezi'nde yapıldı.",
+     "baslik": "Hubble, ötegezegenden kaçan hidrojeni görüntüledi",
+     "ozet": "Webtekno'ya göre DS Tucanae A b'den kaçan hidrojen saniyede 100 ila 400 kilometre hızla yıldızına doğru ilerliyor. Araştırmacılar bunu en iyi yıldızın manyetik alanının açıkladığını belirtiyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667"
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/hubble-teleskobu-daha-once-hic-gorulmemis-bir-olay-yakaladi-h231338.html"
       }
      ]
     },
     {
-     "baslik": "Savunmanın temelindeki çipler ASELSAN'dan",
-     "ozet": "ASELSAN, geliştirdiği çip tasarım ve üretim kabiliyetleriyle kritik savunma teknolojilerinde dışa bağımlılığın azaltılmasına ve Türkiye'nin yarı iletken ekosisteminin güçlenmesine katkı sağlıyor.",
+     "baslik": "Moleküler antenlerle yalıtkan nanoparçacıklardan saf ışık elde edildi",
+     "ozet": "ScienceDaily'ye göre bilim insanları, minik moleküler antenler kullanarak elektriksel olarak yalıtkan nanoparçacıkların çok saf ışık yaymasını sağladı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469"
-      }
-     ]
-    },
-    {
-     "baslik": "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi",
-     "ozet": "Microsoft Üst Yöneticisi (CEO) Satya Nadella, yapay zekadaki gelişmelere ilişkin, \"Bütün bunların insanların refahını gerçekten artırıp artırmayacağını zaman zaman merak ediyorum.\" dedi.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Bilim-Teknoloji",
-       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
       }
      ]
     }
@@ -502,35 +447,24 @@
    "ad": "Sağlık",
    "haberler": [
     {
-     "baslik": "Görüş: Amerikalılara sigarayı bırakmayı öğrettik. Aynısını uyuşturucu için de yapabiliriz",
-     "ozet": "Uyuşturucu önleme eğitimine erişim genellikle gencin hangi okula gittiğine bağlıdır.",
+     "baslik": "Moderna, COVID aşısı patent davasında 1,3 milyar dolarlık ödemeden kurtuldu",
+     "ozet": "Reuters'a göre Moderna, COVID-19 aşısına ilişkin patent davasında 1,3 milyar dolarlık bir ödeme yapmaktan kurtuldu.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss"
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5"
       }
      ]
     },
     {
-     "baslik": "STAT+: 2026'da sağlıkta yapay zeka patlaması yaşanırken, araştırmacılar bu anı kanıtlarla nasıl karşıladı?",
-     "ozet": "STAT, uzmanlara 2026'da yayınlanan klinik yapay zeka alanındaki en önemli araştırma hakkında sorular sordu. İşte aday gösterdikleri makaleler ve nedenleri.",
+     "baslik": "Eritritol: laboratuvar çalışması inme riskiyle ilişkilendirdi",
+     "ozet": "ScienceDaily'nin aktardığı laboratuvar araştırmasına göre yaygın kullanılan tatlandırıcı eritritol, kan damarı işlevini bozarak inme riskini artırabilir. Bulgular insan üzerinde değil laboratuvar çalışmasına dayanıyor.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss"
-      }
-     ]
-    },
-    {
-     "baslik": "Uyuşturucu ve bağımlılık politikası hakkında izlenecek 3 soru",
-     "ozet": "Aşırı dozlar salgın öncesi seviyelere geri döndü. Ancak bağımlılık uzmanları tedavi kesintileri ve uyuşturucu tedarikindeki yeni eğilimler konusunda endişeleniyor.",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "STAT News",
-       "link": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss"
+       "ad": "ScienceDaily",
+       "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
       }
      ]
     }
@@ -541,43 +475,35 @@
    "ad": "Spor",
    "haberler": [
     {
-     "baslik": "Tanınmış İngiliz kriket oyuncusunun smaçörlük ve cinsel saldırı iddialarıyla bağlantısı var",
-     "ozet": "İngiliz kriketinde tanınmış bir kişiyi ani artış ve cinsel saldırı iddiaları nedeniyle soruşturan polis, CPS'ye bir kanıt dosyası sundu.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations"
-      }
-     ]
-    },
-    {
-     "baslik": "'Sessiz kalmak hataydı' - Fofana Chelsea taraftarlarından özür diledi",
-     "ozet": "Chelsea defans oyuncusu Wesley Fofana, geçen ay bir YouTuber ile yaptığı tartışmalı röportajın ardından \"sessiz kalmanın bir hata\" olduğunu söyleyerek hayranlarından özür diledi.",
-     "etiket": "teyitli",
-     "kaynaklar": [
-      {
-       "ad": "BBC Sport",
-       "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "ad": "The Guardian Sport",
-       "link": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview"
-      }
-     ]
-    },
-    {
-     "baslik": "Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi",
-     "ozet": "Trendyol Süper Lig ekibi Eyüpspor'da sportif direktörlük görevine Zafer Turan getirildi.",
+     "baslik": "Fenerbahçe Tarfin, Panathinaikos'u 76-72 yendi",
+     "ozet": "Basketbol Avrupa Ligi'nin 20. haftasında Fenerbahçe Tarfin, sahasında Panathinaikos AKTOR'u 76-72 yendi.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Spor",
-       "link": "https://www.aa.com.tr/tr/spor/eyupsporda-sportif-direktorluge-zafer-turan-getirildi/4175088"
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083"
+      }
+     ]
+    },
+    {
+     "baslik": "Türk Telekom, London Lions'ı 92-69 yendi",
+     "ozet": "BKT Avrupa Kupası B Grubu'ndaki 12. maçında Türk Telekom, sahasında İngiliz ekibi London Lions'ı 92-69 mağlup etti.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043"
+      }
+     ]
+    },
+    {
+     "baslik": "Everton - Manchester City maçı golsüz bitti",
+     "ozet": "BBC Sport'a göre Manchester City kalecisi Geronimo Rulli, Premier League'deki ilk maçında gol yemedi; City, Arsenal üzerindeki baskıyı artıramadı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -588,23 +514,12 @@
    "ad": "Kültür & Sanat",
    "haberler": [
     {
-     "baslik": "Rap sanatçısı Ceza, Filistin için \"Mahcup\" şarkısını hazırladı",
-     "ozet": "Türkçe rap müziğin öncü isimlerinden Ceza, Filistin'de yaşananlara dikkati çekmek amacıyla \"Mahcup\" adlı yeni bir şarkı hazırladı.",
+     "baslik": "Zorlu PSM 2026'da 1300 etkinlikte 600 bine yakın sanatseveri ağırladı",
+     "ozet": "Zorlu Performans Sanatları Merkezi, 2026'da sekiz farklı mekânında düzenlediği 1300 etkinlikte 600 bine yakın izleyiciyi ağırladı; etkinliklerin yüzde 70'inde kapalı gişe oynandı.",
      "etiket": "tek kaynak",
      "kaynaklar": [
       {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
-       "link": "https://www.aa.com.tr/tr/kultur/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi/4175041"
-      }
-     ]
-    },
-    {
-     "baslik": "Zorlu PSM, 2026'da 1300 etkinlikte 600 bine yakın sanatseveri ağırladı",
-     "ozet": "Zorlu Performans Sanatları Merkezi (PSM), 2026 yılında 8 farklı mekanında düzenlediği 1300 etkinlikte 600 bine yakın sanatseveri ağırlarken, etkinliklerinin yüzde 70'inde kapalı gişe başarısı elde…",
-     "etiket": "tek kaynak",
-     "kaynaklar": [
-      {
-       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "ad": "Anadolu Ajansı",
        "link": "https://www.aa.com.tr/tr/kultur/zorlu-psm-2026da-1300-etkinlikte-600-bine-yakin-sanatseveri-agirladi/4174966"
       }
      ]
@@ -615,58 +530,58 @@
  "farkli_bakislar": [],
  "makaleler": [
   {
-   "pmid": "43252438",
-   "baslik_en": "Rare Functional Variants in FBN2 Are Major Genetic Determinants of Bicuspid Aortic Valve Disease.",
-   "baslik_tr": "FBN2'deki Nadir Fonksiyonel Varyantlar Biküspit Aort Kapak Hastalığının Başlıca Genetik Belirleyicileridir.",
-   "dergi": "Circulation",
+   "pmid": "43253169",
+   "baslik_en": "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial.",
+   "baslik_tr": "Çocuklarda akut ağrı için düşük ve standart doz damar içi ketorolak: randomize klinik çalışma",
+   "dergi": "JAMA network open",
    "yazarlar": [
-    "Koebbe LL",
-    "Al-Kassou B",
-    "Marcous F",
+    "Eltorki M",
+    "Ali S",
+    "Beattie K",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "BACKGROUND: A bicuspid aortic valve (BAV) is the most common congenital heart defect and a major precursor to serious cardiovascular complications. Given that the genetic basis of BAV remains incompletely understood, we aimed to identify novel risk genes and elucidate the underlying molecular mechanisms. METHODS: We performed germline whole-exome sequencing of 1030 European patients with BAV and conducted rare variant (RV) burden analyses. Replication and cardiovascular phenotyping were carried out using whole-exome sequencing data from >370 000 UK Biobank participants. Functional validation was conducted in patient-derived fibroblasts and in vivo zebrafish models.",
-   "ozet_tr": "AMAÇ: Biküspid aort kapağı (BAV), en sık görülen konjenital kalp defektidir ve ciddi kardiyovasküler komplikasyonların önemli bir öncüsüdür. BAV'ın genetik temelinin tam olarak anlaşılmadığı göz önüne alındığında, yeni risk genlerini tanımlamayı ve altta yatan moleküler mekanizmaları aydınlatmayı amaçladık. YÖNTEMLER: BAV'lı 1030 Avrupalı ​​hastanın germ hattı tam ekzom dizilimini gerçekleştirdik ve nadir varyant (RV) yük analizleri gerçekleştirdik. Çoğaltma ve kardiyovasküler fenotipleme, 370.000'den fazla Birleşik Krallık Biobank katılımcısından alınan tam ekzom dizileme verileri kullanılarak gerçekleştirildi. Hastadan türetilen fibroblastlarda ve in vivo zebra balığı modellerinde fonksiyonel doğrulama yapıldı.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43252438/",
-   "doi": "https://doi.org/10.1161/CIRCULATIONAHA.126.080610"
+   "tur": "Randomize kontrollü çalışma (eşdeğerlik)",
+   "ozet_en": "In a blinded Canadian emergency department trial, 180 children aged 6 to 17 with acute pain were randomized to standard-dose intravenous ketorolac or one of two lower-dose regimens. Mean 60-minute pain scores were 4.0 for standard dose, 4.8 for the low-cap dose and 4.3 for the low weight-based dose. The upper confidence limits exceeded the predefined margin, so noninferiority of the lower doses was not shown. No drug-related adverse event was serious, and the authors conclude that routine dose reduction is not supported.",
+   "ozet_tr": "Kanadalı bir acil serviste yürütülen, kör bir çalışmada akut ağrısı olan 6-17 yaş arası 180 çocuk, standart doz veya iki farklı düşük doz damar içi ketorolak almak üzere rastgele gruplara ayrıldı. 60. dakikadaki ortalama ağrı puanı standart dozda 4,0, düşük üst sınırlı dozda 4,8, düşük kilo bazlı dozda 4,3 oldu. Güven aralıklarının üst sınırı önceden belirlenen sınırı aştığı için düşük dozların standart doz kadar etkili olduğu gösterilemedi. İlaca bağlı hiçbir yan etki ciddi değildi; yazarlar rutin doz azaltmasını desteklemediklerini belirtiyor.",
+   "neden_onemli": "Çocuklarda ağrı kesici dozunun rastgele düşürülmesinin standart doz kadar etkili olduğu kanıtlanamadı; bu çalışma doz kararlarının hekim gözetiminde verilmesi gerektiğini hatırlatıyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253169/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50730"
   },
   {
-   "pmid": "43252410",
-   "baslik_en": "Polysaccharide Hemostat for Wound Hematomas Reduction in Cardiac Implantable Electronic Devices Procedures: A Randomized Clinical Trial.",
-   "baslik_tr": "Kardiyak İmplante Edilebilir Elektronik Cihaz Prosedürlerinde Yara Hematomlarının Azaltılması için Polisakkarit Hemostat: Randomize Bir Klinik Çalışma.",
-   "dergi": "Circulation",
+   "pmid": "43253167",
+   "baslik_en": "Physical Activity After Semaglutide or Tirzepatide Initiation in Routine Care.",
+   "baslik_tr": "Rutin bakımda semaglutid veya tirzepatid başlangıcı sonrası fiziksel aktivite",
+   "dergi": "JAMA network open",
    "yazarlar": [
-    "Kadhim K",
-    "Puvrez A",
-    "Kakarla S",
+    "Bhandari A",
+    "Le Q",
+    "Pancholy M",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "BACKGROUND: An estimated 1.5 million patients worldwide receive a cardiac implantable electronic device (CIED) each year. Although CIED procedures are generally safe, complications, including pocket hematomas, may occur. We examined whether the routine use of a topical, absorbable, hemostatic powder containing microporous polysaccharide hemospheres (MPH) could reduce the incidence of pocket hematoma.",
-   "ozet_tr": "AMAÇ: Dünya çapında tahminen 1,5 milyon hastaya, her yıl kardiyak implante edilebilir elektronik cihaz (CIED) verilmektedir. CIED prosedürleri genel olarak güvenli olmasına rağmen cep hematomları gibi komplikasyonlar ortaya çıkabilir. Mikro gözenekli polisakkarit hemosferleri (MPH) içeren topikal, emilebilir, hemostatik tozun rutin kullanımının cep hematomu insidansını azaltıp azaltamayacağını inceledik.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43252410/",
-   "doi": "https://doi.org/10.1161/CIRCULATIONAHA.126.083631"
+   "tur": "Eşleştirilmiş retrospektif kohort çalışması",
+   "ozet_en": "This matched cohort study linked health records with wearable-device data from the All of Us Research Program. It compared 539 adults with obesity who started semaglutide or tirzepatide with 950 matched controls over 12 months. Weight fell by about 5.2 kg more in the treated group, but daily step counts and moderate-to-vigorous activity did not change significantly relative to controls. The study is observational, so it shows association rather than causation.",
+   "ozet_tr": "Bu eşleştirilmiş kohort çalışması, All of Us Araştırma Programı'ndaki sağlık kayıtlarını giyilebilir cihaz verileriyle birleştirdi. Semaglutid veya tirzepatid başlayan obezite hastası 539 yetişkin, 12 ay boyunca eşleştirilmiş 950 kontrolle karşılaştırıldı. Tedavi grubunda kilo yaklaşık 5,2 kg daha fazla azaldı; ancak günlük adım sayısı ve orta-şiddetli aktivite kontrollere göre anlamlı değişmedi. Çalışma gözlemsel olduğu için nedensellik değil ilişki gösterir.",
+   "neden_onemli": "Kilo verme ilaçlarının tek başına fiziksel aktiviteyi artırmadığını; ilaç tedavisine yapılandırılmış egzersiz desteği eklemenin düşünülmesi gerektiğini öneriyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253167/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
   },
   {
-   "pmid": "43250283",
-   "baslik_en": "Association of Endoscopist Performance With Subsequent Colorectal Cancer Risk Across Baseline Colonoscopy Findings.",
-   "baslik_tr": "Başlangıçtaki Kolonoskopi Bulgularına Göre Endoskopist Performansının Sonraki Kolorektal Kanser Riskiyle İlişkisi.",
-   "dergi": "Annals of internal medicine",
+   "pmid": "43253168",
+   "baslik_en": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
+   "baslik_tr": "Menopoz yaşı ve Alzheimer hastalığında apolipoprotein E ε4",
+   "dergi": "JAMA network open",
    "yazarlar": [
-    "Lee J",
-    "Jensen CD",
-    "Merchant SA",
+    "Wood Alexander M",
+    "Nyman AJ",
+    "Casaletto KB",
     "et al."
    ],
-   "tur": "",
-   "ozet_en": "BACKGROUND: Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear. OBJECTIVE: To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas). DESIGN: Retrospective cohort study. SETTING: Kaiser Permanente Northern California. PATIENTS: Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal.",
-   "ozet_tr": "AMAÇ: Endoskopist adenom tespit oranı (ADR), kolorektal kanser (CRC) için kolonoskopi sonrası risk ile ters ilişkili bir kolonoskopi kalite ölçüsüdür. Bu ilişkinin başlangıçtaki kolonoskopi bulgularına göre değişip değişmediği açık değildir. AMAÇ: Endoskopist ADR ile kolonoskopi sonrası KRK insidansı arasındaki ilişkiyi, başlangıçtaki kolonoskopi bulgu gruplarında (yani, adenom yok ve düşük, orta ve yüksek riskli adenomlar) değerlendirmek. TASARIM: Retrospektif kohort çalışması. AYAR: Kaiser Permanente Kuzey Kaliforniya. HASTALAR: 2010-2017 yılları arasında 50 ila 75 yaş arası ortalama riskli hastalar olup, başlangıçta kolonoskopisi normal bulgular veya adenomun çıkarılmasıdır.",
-   "neden_onemli": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250283/",
-   "doi": "https://doi.org/10.7326/ANNALS-26-01108"
+   "tur": "Kohort çalışması",
+   "ozet_en": "Using two independent cohorts of postmenopausal women (2,625 and 512 participants), researchers tested whether age at menopause modifies the Alzheimer risk linked to APOE ε4. In both datasets, earlier menopause strengthened the association of APOE ε4 with memory decline and brain atrophy. In one cohort it also strengthened the link with amyloid burden on PET scans. Effect sizes were modest, and menopause age was self-reported.",
+   "ozet_tr": "Menopoz sonrası kadınlardan oluşan iki bağımsız kohortta (2.625 ve 512 katılımcı) araştırmacılar, menopoz yaşının APOE ε4 geni ile ilişkili Alzheimer riskini değiştirip değiştirmediğini inceledi. Her iki veri setinde de erken menopoz, APOE ε4 taşıyıcılığının bellek kaybı ve beyin atrofisiyle ilişkisini güçlendirdi; bir kohortta amiloid yükü ile ilişkiyi de artırdı. Etki büyüklükleri küçüktü ve menopoz yaşı kişilerin kendi beyanına dayanıyordu.",
+   "neden_onemli": "Kadınlarda Alzheimer riskinin orta yaş hormonal süreçleriyle bağlantılı olabileceğini ve önlemde bu dönemin önem taşıyabileceğini düşündürüyor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50783"
   }
  ]
 }
