@@ -1,0 +1,684 @@
+{
+ "tarih": "2027-01-01",
+ "donem": "sabah",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 60/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Dünyada yeni yıl: Türkiye 2027'ye merhaba dedi",
+   "ozet": "Dünyada yeni yıl: Asya ve Orta Doğu ülkelerinin ardından Türkiye 2027'ye merhaba dedi.",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cmgrrgdx8vqno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/dunya-2027ye-merhaba-diyor-yeni-zelanda-yeni-yila-girdi-43433197"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/gundem/turkiye-2027-yilina-merhaba-dedi-3939304"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/dunya/dunya-2027ye-merhaba-diyor-avustralya-yeni-yila-girdi-7733646"
+    },
+    {
+     "ad": "Anadolu Ajansı Ekonomi",
+     "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-2027de-enerji-ve-madencilikte-yeni-hedeflere-ulasacagini-belirtti/4177300"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Dünya 2027'yi havai fişeklerle ve barış umuduyla karşıladı",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Trump, Çin otomobillerinin ABD'den en az 15 yıl süreyle yasaklanmasını öngören yasa tasarısını imzalayarak zaferi ABD'li otomobil üreticilerine devretti",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Rusya ve Ukrayna, 700 savaş esiri değiş tokuş edilirken Yeni Yıl ateşkesini ihlal etmekle suçlanıyor",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İran, Trump'ın saldırılara yeniden başlamayı tartması nedeniyle yenilenen savaşa hazır olduğunu söyledi",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    },
+    {
+     "ad": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+     "ozet": "ABD'nin Virginia eyaletinde, artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/dunya/abd-nin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-3939291"
+      }
+     ]
+    },
+    {
+     "baslik": "Erzurum'daki facia: 23 kişinin öldüğü kazada neler biliniyor?",
+     "ozet": "Erzurum'da 23 kişinin öldüğü otobüs kazasında aşırı hız şüphesi üzerinde duruluyor. Şoförün kimliği ve yolcuların uyarılarına ilişkin iddialar araştırılırken yedi yaralının entübe edildiği açıklandı.…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/erzurum-da-23-kisinin-oldugu-otobusun-enkazi-kaldirildi-2569690"
+      }
+     ]
+    },
+    {
+     "baslik": "Macaristan'da 9 yaşındaki Roman kız cinayeti: Irkçı saldırı mı?",
+     "ozet": "Macaristan'da 9 yaşındaki Roman kız, komşusu tarafından öldürüldü. Şüphelinin daha önce ırkçı tehditlerde bulunduğu öne sürülüyor. Başbakan tatilini yarıda kesti, polisin ihmali de araştırılıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "DW Türkçe",
+       "link": "https://www.dw.com/tr/macaristan-da-9-yaşındaki-roman-kız-cinayeti-irkçı-saldırı-mı/a-80326741?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "ad": "Euronews Türkçe",
+       "link": "https://tr.euronews.com/2026/12/31/macaristanda-roman-kiz-cocugu-cinayeti-magyardan-itidal-cagrisi"
+      }
+     ]
+    },
+    {
+     "baslik": "İstanbul’un simgeleri kefiye kuşandı: Galata Köprüsü ve Kız Kulesi’nden Filistin’e destek",
+     "ozet": "1 Ocak’taki Filistin yürüyüşü öncesinde Galata Köprüsü ve Kız Kulesi’ne Filistin kefiyesi asıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/istanbulun-simgeleri-kefiye-kusandi-galata-koprusu-ve-kiz-kulesinden-filistine-destek-43433036"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmdtY2pwbnZWWENSZlpjOGJqdVZ5WlpvT3J4NVF3ZThkYmVMWUUzSWJSNktaQTlzNnNBUE5mb0x4c25TNEtUYkdnT01tV0p4ZGlYM2J0MndJUXNkdmNFTzFZRWE4dmJnc0tQVVZoV2FETE1KQUx2Vzg4eUgtdmd3X3QwT0NWaGtPMTZOMnYyd9IBlAFBVV95cUxOQlhNSnJOTHVic2NPSU5jeC1lZ1hzazVVRWNUUDdhZTNvY1VCZG1YRFpDMTZzLVpaT3VjMEV6N3pMWGIyT1g3NEtCcGpzMjE5NHY4d2F4TjVBR3JQeDFkcWdCOFJmMHUxb1J2d0tyNU84MXNmdjJNSzhtZFhoMC0wNlBfS1NkazJzVmsxOVlXR3kxakRC?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+     "ozet": "Milli Muharip Uçak KAAN P1, ikinci uçuşunu başarıyla gerçekleştirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473"
+      },
+      {
+       "ad": "Sabah",
+       "link": "https://www.sabah.com.tr/gundem/2026/12/31/son-dakika-i-gok-vatanda-milli-gurur-kaan-ikinci-ucusunu-tamamladi"
+      }
+     ]
+    },
+    {
+     "baslik": "Milli Piyango 1,5 milyon TL kazanan numaralar",
+     "ozet": "Milli Piyango 2027 Yılbaşı Özel çekilişinde 1,5 milyon TL ikramiye kazanacak numaralar, 31 Aralık akşamı gerçekleştirilen çekilişin ardından belli oldu. Yılbaşı gecesinin dikkat çeken ikramiye…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-1-5-milyon-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-1-5-milyon-tl-hangi-numaraya-hangi-bilete-cikti-3937984"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/2027-milli-piyango-yilbasi-cekilis-sonuclari-belli-oldu-iste-kazanan-numaralar-2569709"
+      }
+     ]
+    },
+    {
+     "baslik": "Erzurum'da katliam gibi kaza... 23 kişi hayatını kaybetti: Otobüsün o görüntüleri ortaya çıktı",
+     "ozet": "Erzurum’un Tortum ilçesinde 23 kişinin hayatını kaybettiği, 26 kişinin yaralandığı kazada tur otobüsünün kazadan saatler önce Bingöl’ün Karlıova ilçesinde seyir halindeyken çekilen görüntüleri ortaya…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/turkiye/erzurum-da-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-otobusun-o-goruntuleri-ortaya-cikti-2569679"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-1-kadin-ve-1-cocuk-hayatini-kaybetti-9-kisi-yaralandi/4177446"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "Pakistan, iki ayrı çatışmada 45 militan ve 23 askerin öldüğünü açıkladı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Fransa, veri ihlali sonrasında kimlik dairesinin çevrimiçi hizmetlerini Pazartesi gününe kadar askıya aldı",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/pixels/article/2026/12/31/france-suspends-id-card-and-passport-website-after-data-breach_6816843_13.html"
+      }
+     ]
+    },
+    {
+     "baslik": "El Cezire kameramanı Sudan'daki otele drone saldırısında öldürüldü",
+     "ozet": "Al Jazeera, Gedaref kentinde çok sayıda patlamanın yaşandığı raporlarının ortasında Al-Tayeb Hassan'ın bir otele düzenlenen saldırıda öldüğünü söyledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC News",
+       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Yeni Yılı iki kez kutluyoruz: 2027'de kalkış ve 2026'da iniş yapacak 37 uçuş planlanıyor",
+     "ozet": "Saat dilimi farklılıkları ve Uluslararası Tarih Çizgisi sayesinde, 18 tarifeli uçuştaki yolcular Yeni Yılı iki kez çalabildi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2026/12/31/celebrating-new-year-twice-37-flights-set-to-take-off-in-2027-and-land-in-2026"
+      },
+      {
+       "ad": "New York Times",
+       "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+      }
+     ]
+    },
+    {
+     "baslik": "Eski bakan, John Howard-Peter Costello liderlik 'anlaşmasının' ortaya çıkmasının 2006'da kabinede büyük tartışmaya yol açtığını söylüyor",
+     "ozet": "Kabine belgelerinin açıklanmasında konuşan Nick Minchin, Başbakan ve saymana, sızdırılan Kabine belgeleri hakkında konuşmadıkları için öfkeli olduğunu söyledi: Nick Minchin, 11 Eylül saldırıları konusunda şüphe uyandırıyor ve şunları söylüyor:",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Filistinli Amerikalı İsrail gözaltında açlık grevine başladı",
+     "ozet": "Hatem Mohtaseb, Doğu Kudüs'teki ailesini ziyaret ettikten sonra Batı Şeria'daki hapishanede tutuluyor Filistinli Amerikalı bir vatandaş, Kudüs'teki ailesini ziyaret ettikten sonra İsrail yetkilileri tarafından hiçbir suçlama olmadan alıkonuldu.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Ukraynalı Zelenskiy, eski komutan Zaluzhnyi'yi İngiltere büyükelçiliği görevinden aldı",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
+     "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/avrupa-borsalari-yili-karisik-seyirle-tamamladi-haberi-852802"
+      }
+     ]
+    },
+    {
+     "baslik": "Bazı mükelleflerin elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+     "ozet": "Ticari kazançları basit usulde tespit edilenler ile işletme hesabı esasına göre defter tutan mükellefler bakımından e-arşiv fatura düzenleme zorunluluğunun ertelenmesi kararlaştırıldı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/bazi-mukelleflerin-elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-/4177309"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+     "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 2026 yılında İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki dijital para varlığına el koyduğunu açıkladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu/4177324"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407"
+      }
+     ]
+    },
+    {
+     "baslik": "Genel KDV uygulamalarında düzenleme yapıldı",
+     "ozet": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı (GİB) genel KDV uygulamalarına ilişkin esasları yeniden düzenledi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/genel-kdv-uygulamalarinda-duzenleme-yapildi/4177308"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/kdv-uygulamalarina-iliskin-yeni-duzenleme-3799400"
+      }
+     ]
+    },
+    {
+     "baslik": "2026 yılında yatırım araçları arasında en fazla kazandıran dolar oldu",
+     "ozet": "2026 yılında yatırım araçları arasında en fazla kazandıran yüzde 21,09 ile dolar/TL olurken, BIST 100 endeksi yüzde 4,45 ve avro/TL yüzde 9,24 arttı ve Cumhuriyet altını yüzde 1,73 azalış gösterdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/2026-yilinda-yatirim-araclari-arasinda-en-fazla-kazandiran-dolar-oldu/4177291"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/bakan-bak-milli-sporcularin-2026-yilinda-7027-madalya-kazandigini-acikladi/4177327"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "ASELSAN 2026'da ilklere imza attı",
+     "ozet": "Türk savunma sanayisinin lider şirketlerinden ASELSAN, 2026 yılında bir dizi ilke imza attı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-2026da-ilklere-imza-atti/4177497"
+      }
+     ]
+    },
+    {
+     "baslik": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+     "ozet": "Uzun menzilli hava ve füze savunma sistemi SİPER, seri üretim kabul atışını başarıyla tamamladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi/4177325"
+      }
+     ]
+    },
+    {
+     "baslik": "Getty Images'ın yeniden yapılandırma planı mahkeme tarafından onaylandı",
+     "ozet": "Dünyanın önde gelen görsel içerik sağlayıcılarından Getty Images, yeniden yapılandırma planının mahkeme tarafından onaylandığını, böylece şirketin iflas koruma sürecinden Ocak 2027'nin başında…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/getty-imagesin-yeniden-yapilandirma-plani-mahkeme-tarafindan-onaylandi/4177334"
+      }
+     ]
+    },
+    {
+     "baslik": "TAYFUN füzesinde seri üretimin ikinci dönemi için imzalar atıldı",
+     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, milli balistik füze TAYFUN için ROKETSAN ile Seri Üretim Dönem-2 Sözleşmesi'nin imzalandığını bildirdi.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi/4177113"
+      }
+     ]
+    },
+    {
+     "baslik": "Güney Kore'de gelişmiş yapay zeka modeli geliştirmek için milyarlık yatırım yapılacak",
+     "ozet": "Güney Kore'de yapay zeka modeli geliştirmek amacıyla kamu ile özel sektör ortaklığında kurulacak şirkete 7 milyar dolara yakın yatırım yapılması planlanıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-gelismis-yapay-zeka-modeli-gelistirmek-icin-milyarlik-yatirim-yapilacak/4177011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "Vakalardaki düşüşe rağmen Noel buluşmalarından sonra yeni yıl gribinde artış yaşanabilir",
+     "ozet": "Uzmanlar, İngiltere'de geçen hafta grip nedeniyle daha az kişinin hastaneye kaldırıldığını ancak vakaların bayram kutlamalarından sonra yeniden artabileceğini söylüyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "STAT+: Bir doktorun kayıp makat doğum sanatını koruma çabaları içinde",
+     "ozet": "ABD'de makattan bebeği olan kadınlara sezaryen yerine alternatif sunan son doktorlardan biri emekli olmayı planlıyor. Onun yerini kim alacak?",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Görüş: 2026'nın En Çok Okunan İlk Görüşleri",
+     "ozet": "STAT'ın 2026'nın en çok okunan İlk Görüş makalesi sürpriz olmadı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "STAT News",
+       "link": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Şampiyona transfer dönemi - kulüp bazında rehberiniz",
+     "ozet": "Şampiyonadaki 24 kulübün tamamını kapsayan BBC Spor muhabirleri, Ocak transfer dönemine ilişkin umutlarını ve korkularını tartışıyor.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal"
+      }
+     ]
+    },
+    {
+     "baslik": "Arsenalli Dowman ilk profesyonel sözleşmeyi imzaladı",
+     "ozet": "Max Dowman, Arsenal'de ilk profesyonel sözleşmesini imzaladı ve sözleşme 2029'a kadar devam edecek.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal"
+      }
+     ]
+    },
+    {
+     "baslik": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu",
+     "ozet": "NBA'de Houston Rockets'te forma giyen milli oyuncu Alperen Şengün, 2026 yılının en iyi Avrupalı oyuncusu oldu.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu/4177295"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Dijital sanatın öncü isimleri \"Essentia\" sergisinde bir araya geldi",
+     "ozet": "İstanbul Alışveriş Merkezi, yerli ve yabancı 8 sanatçı ve stüdyonun eserlerinden oluşan \"Essentia: Değerin Yeni Anlamı / Rethinking Value\" sergisine ev sahipliği yapıyor.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/dijital-sanatin-oncu-isimleri-essentia-sergisinde-bir-araya-geldi/4177368"
+      }
+     ]
+    },
+    {
+     "baslik": "Yılın ilk haftasında 6 film vizyona girecek",
+     "ozet": "Türkiye'deki sinema salonlarında yılın ilk haftasında komediden drama, aksiyondan gerilime 6 film sinemaseverlerle buluşacak.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/yilin-ilk-haftasinda-6-film-vizyona-girecek/4176985"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": [
+  {
+   "pmid": "43258584",
+   "baslik_en": "HIF-2α inhibitors in renal cell carcinoma: efficacy, safety, and practical management of treatment-related toxicities.",
+   "baslik_tr": "Böbrek hücreli karsinomda HIF-2α inhibitörleri: tedaviye bağlı toksisitelerin etkinliği, güvenliği ve pratik yönetimi.",
+   "dergi": "The Lancet. Oncology",
+   "yazarlar": [
+    "Ayanambakkam A",
+    "Balkhi SS",
+    "Chen YW",
+    "et al."
+   ],
+   "tur": "Review",
+   "ozet_en": "Hypoxia-inducible factor 2α (HIF-2α) is a therapeutically actionable regulator of hypoxia signalling in renal cell carcinoma and other von Hippel-Lindau disease-associated tumours. The clinical role of HIF-2α inhibitors has expanded rapidly across multiple US Food and Drug Administration-approved indications, with continued integration into combination and adjuvant strategies in renal cell carcinoma. As these agents enter routine oncology practice across disease settings, clinicians must recognise a distinct, mechanism-based safety profile dominated by anaemia and hypoxia.",
+   "ozet_tr": "Hipoksi ile indüklenebilir faktör 2a (HIF-2a), renal hücreli karsinom ve diğer von Hippel-Lindau hastalığı ile ilişkili tümörlerde hipoksi sinyalinin terapötik olarak etkili bir düzenleyicisidir. HIF-2a inhibitörlerinin klinik rolü, renal hücreli karsinomda kombinasyon ve adjuvan stratejilere entegrasyonun devam etmesiyle birlikte, ABD Gıda ve İlaç İdaresi tarafından onaylanmış birçok endikasyonda hızla genişlemiştir. Bu ajanlar hastalık ortamlarında rutin onkoloji pratiğine girdikçe, klinisyenlerin anemi ve hipoksinin hakim olduğu farklı, mekanizmaya dayalı bir güvenlik profilini tanıması gerekir.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258584/",
+   "doi": "https://doi.org/10.1016/S1470-2045(26)00389-X"
+  },
+  {
+   "pmid": "43258586",
+   "baslik_en": "Cancer control planning in the Asia-Pacific region: benchmarking against global metrics and associations with cancer outcomes.",
+   "baslik_tr": "Asya-Pasifik bölgesinde kanser kontrol planlaması: küresel ölçümlere ve kanser sonuçlarıyla ilişkilere göre kıyaslama.",
+   "dergi": "The Lancet. Oncology",
+   "yazarlar": [
+    "Batumalai V",
+    "Liao A",
+    "Chitapanarux I",
+    "et al."
+   ],
+   "tur": "Review",
+   "ozet_en": "Global recognition of cancer and non‑communicable diseases (NCDs) as major and growing health burdens has underscored the importance of comprehensive national cancer control plans (NCCPs). Although international efforts have emphasised the need for implementable, person‑centred cancer strategies in all countries, the quality and scope of such plans in the Asia‑Pacific region have not been systematically assessed. This Policy Review provides the first comprehensive regional evaluation of NCCP and NCD plan quality across 34 Asia‑Pacific countries, benchmarking performance against global metrics.",
+   "ozet_tr": "Kanserin ve bulaşıcı olmayan hastalıkların (BOH'lar) büyük ve büyüyen sağlık sorunları olarak küresel düzeyde tanınması, kapsamlı ulusal kanser kontrol planlarının (NCCP'ler) öneminin altını çizmiştir. Uluslararası çabalar tüm ülkelerde uygulanabilir, kişi merkezli kanser stratejilerine olan ihtiyacı vurgulamış olsa da, Asya Pasifik bölgesindeki bu tür planların kalitesi ve kapsamı sistematik olarak değerlendirilmemiştir. Bu Politika İncelemesi, 34 Asya-Pasifik ülkesinde NCCP ve BOH planı kalitesine ilişkin ilk kapsamlı bölgesel değerlendirmeyi sunmakta ve performansı küresel ölçümlerle karşılaştırmaktadır.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258586/",
+   "doi": "https://doi.org/10.1016/S1470-2045(26)00544-9"
+  },
+  {
+   "pmid": "43258555",
+   "baslik_en": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+   "baslik_tr": "Amyotrofik lateral skleroz için çok dokulu bir genomik kaynak.",
+   "dergi": "Cell",
+   "yazarlar": [
+    "Humphrey J",
+    "Oku A",
+    "Byrska-Bishop M",
+    "et al."
+   ],
+   "tur": "",
+   "ozet_en": "Amyotrophic lateral sclerosis (ALS) is a progressively fatal neurodegenerative disease with substantial genetic and clinical heterogeneity that impedes therapeutic development. Large-scale multi-tissue genomic resources have transformed the study of neuropsychiatric and neurodegenerative diseases, necessitating a similar resource for ALS. Here, we present the full New York Genome Center (NYGC) ALS Consortium dataset, combining whole-genome sequencing from 4,746 donors and bulk RNA sequencing (RNA-seq) from 2,574 samples across 8 brain and spinal cord regions from 695 donors.",
+   "ozet_tr": "Amyotrofik lateral skleroz (ALS), terapötik gelişimi engelleyen önemli genetik ve klinik heterojeniteye sahip, ilerleyici ölümcül bir nörodejeneratif hastalıktır. Büyük ölçekli çok dokulu genomik kaynaklar, nöropsikiyatrik ve nörodejeneratif hastalıklarla ilgili çalışmaları dönüştürdü ve ALS için benzer bir kaynağın kullanılmasını gerektirdi. Burada, 4.746 donörden alınan tam genom dizilimini ve 695 donörden alınan 8 beyin ve omurilik bölgesinden 2.574 örnekten elde edilen toplu RNA dizilimini (RNA-seq) birleştiren tam New York Genom Merkezi (NYGC) ALS Konsorsiyumu veri setini sunuyoruz.",
+   "neden_onemli": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258555/",
+   "doi": "https://doi.org/10.1016/j.cell.2026.11.039"
+  }
+ ]
+}
