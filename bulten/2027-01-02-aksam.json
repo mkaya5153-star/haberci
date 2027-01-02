@@ -1,0 +1,618 @@
+{
+ "tarih": "2027-01-02",
+ "donem": "aksam",
+ "giris": "Bu bülten yapay zekâ kullanılmadan, 59/62 kaynaktan otomatik derlendi. Haberler kaç bağımsız kaynakta geçtiğine göre sıralanır; yabancı kaynaklı başlıklar makine çevirisidir, ayrıntı için kaynak bağlantısına gidin.",
+ "one_cikanlar": [
+  {
+   "baslik": "Reaction to renewed US and Israeli strikes on Iran",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5"
+    },
+    {
+     "ad": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW English",
+     "link": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "ad": "Financial Times",
+     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "ozet": "ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cgjzzqjx4nwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "Sözcü",
+     "link": "https://www.sozcu.com.tr/son-dakika-trump-mucteba-hamaney-70-oldu-p395565"
+    },
+    {
+     "ad": "Medyascope",
+     "link": "https://medyascope.tv/2027/01/02/iran-in-dini-lideri-mucteba-hamaney-kimdir/"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarında ülkenin eski nükleer müzakerecileri Said Celili ve Ali Bakıri Keni ile eski Bilim, Araştırma ve Teknoloji Bakanı Kemran Danişcu'nun hayatını kaybettiği…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu/4179826"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html"
+    },
+    {
+     "ad": "BBC Türkçe",
+     "link": "https://www.bbc.com/turkce/articles/cjg44v094wyxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "ad": "DW Türkçe",
+     "link": "https://www.dw.com/tr/abd-ve-i̇srail-yeniden-i̇ran-ı-vurdu/a-80334560?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-3939533"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "DMM, İran'a yönelik saldırılarda Türk hava sahasının kullanıldığı iddialarını yalanladı",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), İsrail ve ABD tarafından İran'a düzenlenen hava saldırılarında Türkiye'nin hava sahasının kullanıldığı iddialarını…",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/dmm-irana-yonelik-saldirilarda-turk-hava-sahasinin-kullanildigi-iddialarini-yalanladi/4179788"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/gundem/msb-kaynaklarindan-abd-ucaklari-turkiye-hava-sahasini-kullandi-iddialarina-net-aciklama-gorseller-gercegi-yansitmiyor-43435124"
+    },
+    {
+     "ad": "Google Haberler Türkiye",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWlSQk9Uelp5WC1qMU5QS1cxVGxYTUxycUJJaWtpdWxaQkRsYlBRb1VFOXN6VDUtbmRMTVNiQVppVnhxcjM2UUZKbVBJVDZGM053VXdmYjFnSTVrcnpLMC1WTnRCblNjazZWaVFBV2hBMjJQcmV5NlpudlV6WG14R3RqQnJ2OUtldW1KT3Yxd01jTFVLSzBvME5aOW9YdlZoeVNpQjVmSEJ0MzZad1RFcVh6c3p0eDVQYzRnTDY5a2MzNjFRcUpfRnZOYlZLVU9h?oc=5"
+    },
+    {
+     "ad": "Habertürk",
+     "link": "https://www.haberturk.com/dunya/abd-nin-iran-saldirisinda-kimler-hedef-alindi-hamaney-olduruldu-mu-3939551"
+    }
+   ],
+   "neden_onemli": ""
+  },
+  {
+   "baslik": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
+   "ozet": "",
+   "etiket": "teyitli",
+   "kaynaklar": [
+    {
+     "ad": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5"
+    },
+    {
+     "ad": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss"
+    },
+    {
+     "ad": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5"
+    }
+   ],
+   "neden_onemli": ""
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "gundem_tr",
+   "ad": "Türkiye",
+   "haberler": [
+    {
+     "baslik": "Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e bir rakam söyledik!'",
+     "ozet": "Ankara Keçiörengücü Kulübü Başkanı Sedat Tahiroğlu, milli futbolcu Barış Alper Yılmaz'ın olası transferi konusunda Galatasaray Kulübü Başkanı Dursun Özbek ile görüştüklerini belirterek, \"Galatasaray…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/keciorengucu-baskani-sedat-tahiroglundan-baris-alper-yilmaz-aciklamasi-dursun-ozbeke-bir-rakam-soyledik-43435125"
+      },
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/spor/keciorengucu-baskani-acikladi-galatasaray-ile-baris-alper-yilmaz-gorusmesi-2570049"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/galatasaray-baris-alper-yilmaz-ile-ilgili-keciorengucu-yonetimiyle-gorustu/4179383"
+      }
+     ]
+    },
+    {
+     "baslik": "Aşure vermek için gittiği komşusunu öldürmüştü! Tutuklu sanıktan kan donduran ifade: 'Gözüm döndü, öl be kadın'",
+     "ozet": "Bursa’nın Mudanya ilçesinde evinde boğazı kesilmiş halde cesedi bulunan Faize Karaca’yı (79) öldüren komşusu Şengül Demir’in (52) ağırlaştırılmış müebbet ve 20 yıl hapsi istendi. İfadesinde, aşure…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/asure-vermek-icin-gittigi-komsusunu-oldurmustu-tutuklu-saniktan-kan-donduran-ifade-gozum-dondu-ol-be-kadin-43434944"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1FDVjFpd3BXNm1PUmJxN01UclFyU3VfTU55NlFHSTJBN2FDajB2UHZ4dG1WTDJ2WURtQ2VKNEJRaE4xQ1ViNjJ6T0l0akQyWlZIYTA3WVpQNW5tektHa2dYWTdQM2Z1dGF0OHR5NzVJdXZrVFdzMlo4bGxfTkg5NEdUdmZLSDFFVzM2clRERXQ0aE1SMWR4Ql9BdDRrZjhRNEg4YVFfTmtINHZnRklBQUdtbjQ0T0Ri?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "Süper Kupa yarı final maçlarının hakemleri açıklandı!",
+     "ozet": "Süper Kupa'da oynanacak Galatasaray-Konyaspor ve Trabzonspor-Fenerbahçe maçlarının hakemleri açıklandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/sporarena/super-kupa-yari-final-maclarinin-hakemleri-aciklandi-43435095"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmduX3hxV19iRGxmOHpzNUlvWUVCQWdZcld1MXNLSUhnT09acEwwZ3BDRXVyaXd6ODJSU3AyTl8tUXY0T2g3WjhKWWFhbVFEeDNGakdfU2N4SWZaUGJJd01NLWtJSXFCZmJTTDlLU1ZYM3RuUmlWd05la29PZkk4RHlFWGlMTGhTZzdDZzNXOXJMaHJWMHQ1amxtVGJVdnUy?oc=5"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/turkcell-super-kupada-yari-final-maclarini-yonetecek-hakemler-aciklandi/4179552"
+      }
+     ]
+    },
+    {
+     "baslik": "Sarıyer'de yürek yakan kaza: ATV duvara çarptı, 1'i çocuk 2 kişi hayatını kaybetti",
+     "ozet": "Sarıyer'de site içerisinde Orhan Tutal’ın (56) kullandığı ATV duvara çarptı. Kazada Tutal ve ATV'de bulunan Emir Öztürk (5) hayatını kaybederken, E.Ö.(5) ağır yaralandı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Hürriyet",
+       "link": "https://www.hurriyet.com.tr/gundem/sariyerde-yurek-yakan-kaza-atv-duvara-carpti-1i-cocuk-2-kisi-hayatini-kaybetti-43434988"
+      },
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/gundem/istanbul-da-atv-faciasi-1-i-cocuk-2-kisi-oldu-3939574"
+      }
+     ]
+    },
+    {
+     "baslik": "Alzheimer'ın erken uyarı işaretleri kadınlarda ve erkeklerde farklılık gösterebilir",
+     "ozet": "Yeni bir araştırma, kadınların ve erkeklerin Alzheimer hastalığının erken uyarı işaretlerini farklı şekillerde gösterebileceğini ortaya koydu. Böylece cinsiyetler arasındaki olası farklılıkları…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Habertürk",
+       "link": "https://www.haberturk.com/saglik/alzheimer-in-erken-uyari-isaretleri-kadinlarda-ve-erkeklerde-farklilik-gosterebilir-3939561"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGR0UDd4V2pTeGZYLWU4bVM1UXZGOUxLTEZuRy1JMVQ0M2RLekVDdnJCZW1vcVNuUm1Bb2JFUXd5Z2o4R0d0YTNkVzBmT0VjQzhrbEtFWVFFN3lhcWNsWlF5bEtPZVpraHhWRkxzb1NFYTUyZkpGMUNaa3NQbzdzdGhXMHczWHRZa0syUTVNVE1IelFBVGJwYXBBNkxfcUtuRmY5NldvRnlmblBYUHZKMFFhSGg4WjBlN2s5bXZudjl2QQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "TV8'de 14 yıllık dönem sona erdi: Furkan Dede resmen veda etti",
+     "ozet": "Survivor 2027'nin sunucu kadrosundaki değişikliklerin ardından Acun Ilıcalı'nın ekibinde bir ayrılık daha yaşandı. Furkan Dede, 2013 yılından bu yana görev yaptığı TV8 ile yollarını ayırdığını…",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Cumhuriyet",
+       "link": "https://www.cumhuriyet.com.tr/yasam/tv8-de-14-yillik-donem-sona-erdi-furkan-dede-resmen-veda-etti-2570057"
+      },
+      {
+       "ad": "Google Haberler Türkiye",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzk3MXIwMTQ4NXgxaWt1VU5RY2toczZNMVNyVzFiLVNyVEJvS1RVWWdnMlYyYjNPd2F4dkRBczdKMTdTSjlaV3RuRzhpX3BrMmtKZUQyLTY4LXBISDIzMGR4bWM2VnFrdmotU1dnMC1CeFhoVTdoTmZpbjRuajZZbGFYSW0zVWFRdklrcnlyQllNN3d6blBWalN4bXNwOElhSWF1TGlYUUU?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "İstanbul Başakşehir, stoper Arda Ünyay'ı kadrosuna kattı",
+     "ozet": "Trendyol Süper Lig ekiplerinden İstanbul Başakşehir, Galatasaray'ın 19 yaşındaki stoperi Arda Ünyay'ı renklerine bağladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı",
+       "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-stoper-arda-unyayi-kadrosuna-katti/4179806"
+      },
+      {
+       "ad": "Anadolu Ajansı Spor",
+       "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-stoper-arda-unyayi-kadrosuna-katti/4179806"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "ad": "Dünya",
+   "haberler": [
+    {
+     "baslik": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5"
+      },
+      {
+       "ad": "The Guardian",
+       "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+      }
+     ]
+    },
+    {
+     "baslik": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran"
+      }
+     ]
+    },
+    {
+     "baslik": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5"
+      },
+      {
+       "ad": "France 24",
+       "link": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran"
+      },
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+     "ozet": "",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Associated Press",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5"
+      },
+      {
+       "ad": "Le Monde",
+       "link": "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html"
+      }
+     ]
+    },
+    {
+     "baslik": "31 killed in Colombian military strike on drug-trafficking group",
+     "ozet": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Euronews",
+       "link": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
+      },
+      {
+       "ad": "Al Jazeera",
+       "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+      }
+     ]
+    },
+    {
+     "baslik": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+     "ozet": "",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Reuters",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi & Piyasalar",
+   "haberler": [
+    {
+     "baslik": "MTV'nin bu yıla ait ilk taksit ödeme dönemi başladı",
+     "ozet": "Motorlu Taşıtlar Vergisi'nin (MTV) bu yıla ilişkin ilk taksit ödeme dönemi başladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/mtvnin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi/4179572"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/mtv-nin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi-3799441"
+      }
+     ]
+    },
+    {
+     "baslik": "İstanbul'daki gıda toptancıları ramazan ayı boyunca fiyatları sabitledi",
+     "ozet": "İstanbul'daki gıda toptancıları ramazan ayında temel gıda maddelerinin fiyatlarında artış yapmayacaklarını açıkladı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi/4179365"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/ekonomi/gida-toptancilarindan-ramazan-karari-fiyatlar-sabitlendi-haberi-852910"
+      }
+     ]
+    },
+    {
+     "baslik": "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı",
+     "ozet": "ABD'de gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Tasarısı yasalaştı.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Ekonomi",
+       "link": "https://www.aa.com.tr/tr/ekonomi/abdde-gelismis-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-tasari-yasalasti/4179498"
+      },
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/abd-de-cip-ihracati-kisitlamalarini-sikilastiran-tasari-yasalasti-3799442"
+      }
+     ]
+    },
+    {
+     "baslik": "Trump gambles against battle-hardened Iran",
+     "ozet": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Financial Times",
+       "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
+      },
+      {
+       "ad": "CNBC",
+       "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+      }
+     ]
+    },
+    {
+     "baslik": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı",
+     "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını bildirdi.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "Bloomberg HT",
+       "link": "https://www.bloomberght.com/iran-korfez-deki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladi-3799435"
+      },
+      {
+       "ad": "Dünya Gazetesi",
+       "link": "https://www.dunya.com/enerji/korfezde-enerji-alarmi-irandan-tankerlere-yasak-qatarenergyden-faaliyetleri-durdurma-karari-haberi-852919"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim_teknoloji",
+   "ad": "Bilim, Teknoloji & Yapay Zekâ",
+   "haberler": [
+    {
+     "baslik": "Türkiye'nin veri merkezi ve bulut bilişim pazarında 2027'de büyümesi bekleniyor",
+     "ozet": "Bilişim Sanayicileri Derneği Yönetim Kurulu Başkanı Mehmet Ali Tombalak, \"2027'de yatırımların somutlaşmasını, uluslararası yatırım girişimlerinin artmasını ve veri merkezi ile bulut bilişim…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-veri-merkezi-ve-bulut-bilisim-pazarinda-2027de-buyumesi-bekleniyor/4179374"
+      }
+     ]
+    },
+    {
+     "baslik": "Türkiye'de 5 yılda yaklaşık 6,6 milyon yeni abone \"fiberle\" tanıştı",
+     "ozet": "Türkiye'nin fiber internet abone sayısı 5 yılda yaklaşık 6,6 milyon kişi artarak 2026'nın üçüncü çeyreğinde 11,2 milyona ulaştı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyede-5-yilda-yaklasik-6-6-milyon-yeni-abone-fiberle-tanisti/4179370"
+      }
+     ]
+    },
+    {
+     "baslik": "AKINCI'dan MORFOZ XR ile tam isabet",
+     "ozet": "Baykar tarafından milli ve özgün olarak geliştirilen AKINCI Taarruzi İnsansız Hava Aracı (TİHA), yeni yıla kuvvet çarpanı olacak kritik bir test başarısıyla başladı.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Bilim-Teknoloji",
+       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300"
+      }
+     ]
+    },
+    {
+     "baslik": "Buzunun Altında Okyanus Saklıyor Olabilecek 7 Gök Cismi Hangileridir?",
+     "ozet": "Güneş Sistemi'nde buzunun altında okyanus bulunan ya da bulunabilecek gök cisimleri arasında farklı kanıt düzeylerinden seçilmiş yedi örnek olarak Enceladus, Europa, Ganymede, Mimas, Callisto, Titan…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Evrim Ağacı",
+       "link": "https://evrimagaci.org/buzunun-altinda-okyanus-sakliyor-olabilecek-7-gok-cismi-hangileridir-24593"
+      }
+     ]
+    },
+    {
+     "baslik": "Casper Excalibur G920 vs Casper Excalibur G915: Aradaki Fark Ne?",
+     "ozet": "Casper Excalibur G915 taşınabilirlik ve pilde, Casper Excalibur G920 ekran ve performansta önde. FPS, pil, ekran ve fiyat karşılaştırması.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Webtekno",
+       "link": "https://www.webtekno.com/casper-excalibur-g920-vs-casper-excalibur-g915-aradaki-fark-ne-h231310.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "haberler": [
+    {
+     "baslik": "My best friend tried to be my surrogate three times after cancer left me infertile",
+     "ozet": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "baslik": "Charity gives advice on loneliness over new year",
+     "ozet": "Islanders are urged to look out for lonely people and respect their boundaries.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Health",
+       "link": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spor",
+   "ad": "Spor",
+   "haberler": [
+    {
+     "baslik": "Raducanu helps GB win on her return from injury",
+     "ozet": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury"
+      }
+     ]
+    },
+    {
+     "baslik": "Littler to face Humphries in titanic semi-final tie",
+     "ozet": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries"
+      }
+     ]
+    },
+    {
+     "baslik": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+     "ozet": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+     "etiket": "teyitli",
+     "kaynaklar": [
+      {
+       "ad": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "ad": "The Guardian Sport",
+       "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür & Sanat",
+   "haberler": [
+    {
+     "baslik": "Bakan Ersoy, kütüphanecilik ve yayıncılık alanlarındaki 2026 yılı çalışmalarını değerlendirdi",
+     "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelindeki halk kütüphanelerinde kitap sayısının 27,6 milyona, üye sayısının 7,5 milyona ulaştığını, geçen yıl yeni inşa edilen ve yenilenen 50…",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "Anadolu Ajansı Kültür-Sanat",
+       "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-kutuphanecilik-ve-yayincilik-alanlarindaki-2026-yili-calismalarini-degerlendirdi/4179502"
+      }
+     ]
+    },
+    {
+     "baslik": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+     "ozet": "The opener of the latest series has attracted positive reviews from critics.",
+     "etiket": "tek kaynak",
+     "kaynaklar": [
+      {
+       "ad": "BBC Culture & Arts",
+       "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "farkli_bakislar": [],
+ "makaleler": []
+}
